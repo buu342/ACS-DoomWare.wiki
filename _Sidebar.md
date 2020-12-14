@@ -19,7 +19,7 @@
 
  [1v1 TieBreakers List](1v1-TieBreakers-List)
 
- [1vM TieBreakers List](1vM TieBreakers List)
+ [1vM TieBreakers List](1vM-TieBreakers-List)
 
  [Wacky Modifiers](Wacky-Modifiers)
 
