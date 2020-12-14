@@ -3,24 +3,26 @@
 
  [How to play DoomWare](How-to-play-DoomWare)
 
- [How to host a server](How-to-host-a-server)
+ [Player Stats](Player-Stats)
 
 # Configuring DoomWare
  [Clientside Configuration](Clientside-Configuration)
 
  [Serverside Configuration](Serverside-Configuration)
 
+ [How to host a server](How-to-host-a-server)
+
 # Minigames
  [Minigame List](Minigame-List)
 
-# DoomWare Modding	
+# DoomWare Modding
  [How does DoomWare Work](How-does-DoomWare-Work)
 
  [DoomWare API](DoomWare-API)
 
  [Step by Step new Minigame Tutorial](Step-by-Step-new-Minigame-Tutorial)
 
-# Other	
+# Other
  [Known Bugs](Known-Bugs)
 
   
