@@ -1,5 +1,5 @@
 # Home
- [What is DoomWare](What-is-DoomWare%3F)	
+ [What is DoomWare](What-is-DoomWare%3F)
 
  [How to play DoomWare](How-to-play-DoomWare)
 
@@ -18,7 +18,7 @@
 
  [DoomWare API](DoomWare-API)
 
- [Step by Step new Minigame Tutorial](Step by Step new Minigame Tutorial)	
+ [Step by Step new Minigame Tutorial](Step-by-Step-new-Minigame-Tutorial)
 
 # Other	
  [Known Bugs](Known-Bugs)
