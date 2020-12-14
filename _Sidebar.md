@@ -17,6 +17,12 @@
 # Minigames
  [Minigame List](Minigame-List)
 
+ [1v1 TieBreakers List](1v1-TieBreakers-List)
+
+ [1vM TieBreakers List](1vM TieBreakers List)
+
+ [Wacky Modifiers](Wacky-Modifiers)
+
 
 # DoomWare Modding
  [How does DoomWare Work](How-does-DoomWare-Work)
