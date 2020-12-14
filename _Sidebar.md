@@ -1,29 +1,21 @@
-# Overview
-### [Quick start](Quick-start)	 
+# Home
+ [What is DoomWare](DoomWare-Intro)	
 
- [Examples](Examples)	
+ [How to play DoomWare](Play-Tutorial)
 
- [Features](Features)	
+ [How to host a server](Server-Hosting)
 
-# Test Design	
- [Interfaces](Interfaces)
+# Minigames
+ [Minigame List](Minigame-List)
 
- [XML specification](XML-specification)	
+# DoomWare Modding	
+ [How does DoomWare Work](DoomWare-Engine)
 
- [Test_create tool](Test_create-tool)	
+ [DoomWare API](DoomWare-API)
 
-# Running a test	
- [Local test](Local-test)	
-
- [Remote test](Remote-test)	
-
- [Pooling tests](Pooling-tests)	
-
- [Sample rate](Sample-rate)	
+ [Step by Step new Minigame Tutorial](Minigame-HowTo)	
 
 # Other	
- [Analysis and diagnostics](Analysis-and-diagnostics)	
-
- [Troubleshooting](Troubleshooting)
+ [Known Bugs](Known-Bugs)
 
   
