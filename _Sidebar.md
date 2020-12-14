@@ -5,6 +5,11 @@
 
  [How to host a server](Server-Hosting)
 
+# Configuring DoomWare
+ [Clientside Configuration](Clientside-Config)
+
+ [Serverside Configuration](Serverside-Config)
+
 # Minigames
  [Minigame List](Minigame-List)
 
