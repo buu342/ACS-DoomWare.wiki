@@ -1,24 +1,24 @@
 # Home
- [What is DoomWare](DoomWare-Intro)	
+ [What is DoomWare](What-is-DoomWare%3F)	
 
- [How to play DoomWare](Play-Tutorial)
+ [How to play DoomWare](How-to-play-DoomWare)
 
- [How to host a server](Server-Hosting)
+ [How to host a server](How-to-host-a-server)
 
 # Configuring DoomWare
- [Clientside Configuration](Clientside-Config)
+ [Clientside Configuration](Clientside-Configuration)
 
- [Serverside Configuration](Serverside-Config)
+ [Serverside Configuration](Serverside-Configuration)
 
 # Minigames
  [Minigame List](Minigame-List)
 
 # DoomWare Modding	
- [How does DoomWare Work](DoomWare-Engine)
+ [How does DoomWare Work](How-does-DoomWare-Work)
 
  [DoomWare API](DoomWare-API)
 
- [Step by Step new Minigame Tutorial](Minigame-HowTo)	
+ [Step by Step new Minigame Tutorial](Step by Step new Minigame Tutorial)	
 
 # Other	
  [Known Bugs](Known-Bugs)
