@@ -21,7 +21,7 @@
 
  [1vM TieBreakers List](1vM-TieBreakers-List)
 
- [Wacky Modifiers](Wacky-Modifiers)
+ [Wacky Modifiers List](Wacky-Modifiers-List)
 
 
 # DoomWare Modding
