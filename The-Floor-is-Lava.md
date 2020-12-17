@@ -1,3 +1,9 @@
+## Information
+**Internal number:** 1  
+**Available in:** MAP01  
+**Version added:** doomware_testbeta1.wad
+<br><br>
+
 ## Description
 The light pillars lower, and the main floor of the arena turns into either water or lava.  
 If the floor is lava, make sure you're not stepping on the main floor.  
