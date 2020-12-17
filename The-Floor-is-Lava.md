@@ -11,7 +11,7 @@ If the air is lava, the main floor turns into water and you must **fully submerg
 <br><br>
 
 ## Tips and Tricks
-Stay off the main floor of the arena before the round starts. This should give you enough time to move before the floor transforms into lava. If it instead turns to water, run straight into it and **dive deep**.
+Stay off the main floor of the arena before the round starts, as this should give you enough time to move before the floor transforms into lava. If it instead turns to water, run straight into it and **dive deep**.
 <br><br>
 
 ## Credits
