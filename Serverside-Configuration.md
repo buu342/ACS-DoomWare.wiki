@@ -7,6 +7,8 @@ DoomWare supports the following serverside console commands for customizing your
 |doomware_wackymodschance|integer|`5`    |The chance for a wacky modifier to occur at the start of a new game. Higher the number, the less chance of occurring. `0` makes it always happen.|
 
 </br></br>
+
+
 DoomWare also provides you with the following pukable scripts (called via the `pukename` console command):
 |Script Name|Arguments|Explanation|
 |-----------|---------|-----------|
