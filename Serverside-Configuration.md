@@ -1,0 +1,15 @@
+DoomWare supports the following serverside console commands for customizing your server:
+|CVar                    |Value  |Default|Explanation|
+|------------------------|-------|-------|-----------|
+|doomware_mode           |string |`""`   |Allows you to set a seasonal skin to the main arena. Accepted values are currently only `"halloween"` or `""`|
+|doomware_duplicates     |bool   |`false`|Allows for duplicate minigames to occur   |
+|doomware_wackymods      |bool   |`true` |Allows for [wacky modifiers](../Wacky-Modifiers-List) to occur at the start of each new game.|
+|doomware_wackymodschance|integer|`5`    |The chance for a wacky modifier to occur at the start of a new game. Higher the number, the less chance of occurring. `0` makes it always happen.|
+
+</br></br>
+DoomWare also provides you with the following pukable scripts (called via the `pukename` console command):
+|Script Name|Arguments|Explanation|
+|-----------|---------|-----------|
+|DoomWare_Console_ListPlayers| |Lists all the players and their playernumbers|
+|DoomWare_Console_AssignRole|int plynum<br />int role |Assigns a player with a given playernumber a database role with number `role`. Don't use unless you know what you're doing|
+|DoomWare_Console_ForceEnd| |Forces a game to end|
