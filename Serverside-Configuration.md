@@ -8,7 +8,7 @@ DoomWare supports the following serverside console commands for customizing your
 
 </br></br>
 
-
+## Pukable scripts
 DoomWare also provides you with the following pukable scripts (called via the `pukename` console command):
 |Script Name|Arguments|Explanation|
 |-----------|---------|-----------|
