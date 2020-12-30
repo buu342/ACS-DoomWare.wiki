@@ -1,4 +1,4 @@
-DoomWare supports the following serverside console commands for customizing your server:
+DoomWare supports the following serverside console commands for customizing your game experience:
 |CVar                    |Value  |Default|Explanation|
 |------------------------|-------|-------|-----------|
 |doomware_mode           |string |`""`   |Allows you to set a seasonal skin to the main arena. Accepted values are currently only `"halloween"` or `""`|
