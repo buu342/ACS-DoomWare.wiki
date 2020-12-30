@@ -32,7 +32,7 @@ My preferred settings are:
 <br><br>
 
 ## Databases
-DoomWare supports [databases](https://zandronum.com/forum/viewtopic.php?t=6993) for player stats and achievement tracking. If manually configuring a server, simply add `authhostname auth.zandronum.com:16666` and `databasefile DATABASEFILENAMEHERE` to your config to enable databases. If using an automatic server host, they might just have a database input box, and all you probably need to do is fill that in with a name (please consult with your host). As for the file name, I typically use the name `doomwaredb` for my database file. More information on DoomWare's stat tracking available [here](../Player-Stats).
+DoomWare supports [databases](https://zandronum.com/forum/viewtopic.php?t=6993) for player stats and achievement tracking. If manually configuring a server, simply add `authhostname auth.zandronum.com:16666` and `databasefile DATABASEFILENAMEHERE` to your config to enable databases. If using an automatic server host, they might just have a database input box, and all you probably need to do is fill that in with a name (please consult with your host). As for the file name, I typically use the name `doomwaredb` for my database file. More information on DoomWare's stat tracking available [here](Player-Stats).
 <br><br>
 
 ## Other DoomWare configurations
