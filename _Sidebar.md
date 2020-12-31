@@ -7,9 +7,9 @@
 
 
 # Configuring DoomWare
- [Clientside Configuration](Clientside-Configuration)
+ [Clientside CVars](Clientside-CVars)
 
- [Serverside Configuration](Serverside-Configuration)
+ [Serverside CVars](Serverside-CVars)
 
  [Player Stats](Player-Stats)
 
