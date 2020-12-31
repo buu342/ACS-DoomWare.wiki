@@ -36,4 +36,4 @@ DoomWare supports [databases](https://zandronum.com/forum/viewtopic.php?t=6993) 
 <br><br>
 
 ## Other DoomWare configurations
-DoomWare comes with a bunch of server customization settings. Check the [Serverside Configuration](Serverside-Configuration) page for more info.
+DoomWare comes with a bunch of server customization settings. Check the [Serverside CVars](Serverside-CVars) page for more info.
