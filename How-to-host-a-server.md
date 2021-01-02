@@ -24,6 +24,7 @@ Other important server settings:
 * Force respawn enabled (`SV_ForceRespawn true`) to prevent issues with some minigames.
 * Same spot respawning disabled (`SV_SameSpawnSpot false`) to prevent issues with some minigames.
 * Crouching disabled (`SV_NoCrouch true`) to prevent exploits.
+* Optinally, I'd recommend enabling chasecam (`sv_chasecam true`), as they can be helpful for some minigames.
 
 My preferred settings are:
 * `dmflags 1610613056`
