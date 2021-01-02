@@ -8,7 +8,7 @@ DoomWare runs on [Zandronum](https://zandronum.com/). This page will not show yo
 <br><br>
 
 ## Required WADs
-Doomware is self contained. The latest public release of DoomWare is available [here in the repository](../../), but older versions are available in the [releases page](../../releases/). An **optional** PK3 with a collection of curated player skins to use in servers is also provided.
+Doomware is self contained. The latest public release of DoomWare is available [here in the repository](../), but older versions are available in the [releases page](../../releases/). An **optional** PK3 with a collection of curated player skins to use in servers is also provided.
 <br><br>
 
 ## Required Server Settings
