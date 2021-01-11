@@ -1,4 +1,4 @@
-DoomWare supports the following clientside console commands for customizing your game experience. These same commands are also accessible via the [DoomWare ingame menu](Menu), if you don't want to use the console:
+DoomWare supports the following clientside console commands for customizing your game experience. These same commands are also accessible via the [DoomWare ingame menu](Menu) if you don't want to use the console:
 |CVar                     |Value  |Default|Explanation|
 |-------------------------|-------|-------|-----------|
 |doomware_hudscale        |bool   |`false`|Scales the HUD to 800x600. Makes it more visible on larger resolutions|
