@@ -1,7 +1,7 @@
 DoomWare supports the following serverside console commands for customizing your game experience:
 |CVar                    |Value  |Default|Explanation|
 |------------------------|-------|-------|-----------|
-|doomware_mode           |string |`""`   |Allows you to set a seasonal skin to the main arena. Accepted values are currently only `"halloween"` or `""`|
+|doomware_mode           |string |`""`   |Allows you to set a seasonal skin on the main arena. Accepted values are currently only `"halloween"` or `""`|
 |doomware_duplicates     |bool   |`false`|Allows for duplicate minigames to occur |
 |doomware_bouncywalls    |bool   |`true` |Allows the main arena walls to bounce people off as opposed to being just a solid wall.|
 |doomware_wackymods      |bool   |`true` |Allows for [wacky modifiers](../Wacky-Modifiers-List) to occur at the start of each new game.|
