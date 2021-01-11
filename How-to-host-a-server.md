@@ -12,13 +12,13 @@ Doomware is self contained. The latest public release of DoomWare is available [
 <br><br>
 
 ## Required Server Settings
-While DoomWare is a custom game mode, it relies on the server running **Deathmatch** to function properly. It is recommended that the skill level be set to Ultra Violent (usually skill number 3). The game runs entirely in **MAP01**. 
+While DoomWare is a custom game mode, it relies on the server running **Deathmatch** to function properly. It is recommended that the skill level be set to Ultra Violence (usually skill number 3). The game runs entirely in **MAP01**. 
 
 Other important server settings:
 * Player collisions disabled (`SV_UnblockPlayers true`) to prevent telefragging.
-* Jumping enabled (`SV_NoJump false`) due to a minigame requirements.
-* Shared keys disabled (`SV_ShareKeys false`) due to a minigame requirements.
-* Rocket jumping enabled (`SV_NoRocketJumping false`) due to a minigame requirements.
+* Jumping enabled (`SV_NoJump false`) due to minigame requirements.
+* Shared keys disabled (`SV_ShareKeys false`) due to minigame requirements.
+* Rocket jumping enabled (`SV_NoRocketJumping false`) due to minigame requirements.
 * Degeneration disabled (`SV_Degeneration false`) due to minigame requirements.
 * Monsters enabled (`SV_NoMonsters false`) due to minigame requirements.
 * Force respawn enabled (`SV_ForceRespawn true`) to prevent issues with some minigames.
