@@ -1,11 +1,11 @@
 ## Information
 **Internal number:** 1  
 **Available in:** MAP01  
-**Version added:** Pre 1.6 TestBeta
+**Version added:** Pre TestBeta 1.6
 <br><br>
 
 ## Description
-The light pillars lower, and the main floor of the arena turns into either water or lava.  
+The light pillars lower, and the main floor of the arena turns into **either** water or lava.  
 If the floor is lava, make sure you're not stepping on the main floor.  
 If the air is lava, the main floor turns into water and you must **fully submerge your body** or risk getting killed.
 <br><br>
