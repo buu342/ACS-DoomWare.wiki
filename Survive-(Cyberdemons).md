@@ -1,7 +1,7 @@
 ## Information
 **Internal number:** 2  
 **Available in:** MAP01  
-**Version added:** doomware_testbeta1.wad
+**Version added:** Pre 1.6 TestBeta
 <br><br>
 
 ## Description
