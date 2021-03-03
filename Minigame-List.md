@@ -11,4 +11,4 @@ This page contains a full list of minigames currently available in DoomWare, wit
 | 7               | [Destroy a Barrel](Destroy-a-Barrel)                 |                                           |
 | 8               | [Hit a Target](Hit-a-Target)                         |                                           |
 | 9               | [Survive (Kamikazi)](Survive-(Kamikazi))             |                                           |
-| 10              | [Survive (Super Shotguns)](Survive-(Super Shotguns)) |                                           |
+| 10              | [Survive (Super Shotguns)](Survive-(Super-Shotguns)) |                                           |
