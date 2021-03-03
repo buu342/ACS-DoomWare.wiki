@@ -12,7 +12,7 @@ Doomware is self contained. The latest public release of DoomWare is available [
 <br><br>
 
 ## Required Server Settings
-While DoomWare is a custom game mode, it relies on the server running **Deathmatch** to function properly. It is recommended that the skill level be set to Ultra Violence (usually skill number 3). The game runs entirely in **MAP01**. 
+While DoomWare is a custom game mode, it relies on the server running **Deathmatch** to function properly. It is recommended that the skill level be set to Ultra Violence (usually skill number 3). The game runs entirely in **MAP01**, with a special event happening in **MAP30**. 
 
 Other important server settings:
 * Player collisions disabled (`SV_UnblockPlayers true`) to prevent telefragging.
@@ -24,6 +24,7 @@ Other important server settings:
 * Force respawn enabled (`SV_ForceRespawn true`) to prevent issues with some minigames.
 * Same spot respawning disabled (`SV_SameSpawnSpot false`) to prevent issues with some minigames.
 * Crouching disabled (`SV_NoCrouch true`) to prevent exploits.
+* Disable same level (`SV_SameLevel false`) to allow for the special MAP30 event to happen.
 * Optinally, I'd recommend enabling chasecam (`sv_chasecam true`), as it can be helpful for some minigames.
 
 My preferred settings are:
