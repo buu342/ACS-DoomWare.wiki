@@ -1,7 +1,7 @@
 ## Information
 **Internal number:** 2  
 **Available in:** MAP01  
-**Version added:** Pre 1.6 TestBeta
+**Version added:** Pre TestBeta 1.6
 <br><br>
 
 ## Description
