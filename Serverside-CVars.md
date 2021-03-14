@@ -5,7 +5,7 @@ DoomWare supports the following serverside console commands for customizing your
 |doomware_duplicates     |bool   |`false`|Allows for duplicate minigames to occur |
 |doomware_bouncywalls    |bool   |`true` |Allows the main arena walls to bounce people off as opposed to being just a solid wall.|
 |doomware_wackymods      |bool   |`true` |Allows for [wacky modifiers](Wacky-Modifiers-List) to occur at the start of each new game.|
-|doomware_wackymodschance|integer|`5`    |The chance for a wacky modifier to occur at the start of a new game. Higher the number, the less chance of occurring. `0` makes it always happen.|
+|doomware_wackymodschance|integer|`4`    |The chance for a wacky modifier to occur at the start of a new game. Higher the number, the less chance of occurring. `0` makes it always happen.|
 |doomware_bossfight      |bool   |`true` |Allows the Boss Fight wacky modifier to occur |
 |doomware_unsafedb       |bool   |`false`|Allows database tracking without logging in (Using ingame player names)|
 
