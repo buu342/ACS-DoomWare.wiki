@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/buu342/ACS-DoomWare/master/wiki_assets/mg1_1.png" width="400" height="225"> <img src="https://raw.githubusercontent.com/buu342/ACS-DoomWare/master/wiki_assets/mg1_2.png" width="400" height="225">
+
 ## Information
 **Internal number:** 1  
 **Available in:** MAP01  
