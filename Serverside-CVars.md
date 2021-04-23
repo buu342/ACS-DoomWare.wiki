@@ -9,7 +9,7 @@ DoomWare supports the following serverside console commands for customizing your
 |doomware_wackymods       |bool   |`true` |Allows for [wacky modifiers](Wacky-Modifiers-List) to occur at the start of each new game.|
 |doomware_wackymodschance |integer|`3`    |The chance for a wacky modifier to occur at the start of a new game. Higher the number, the less chance of occurring. `0` makes it always happen.|
 |doomware_bossfight       |bool   |`true` |Allows the Boss Fight wacky modifier to occur.|
-|doomware_bossfightrespawn|bool   |`false`|Allows people to respawn after a minigame happens in a boss fight.|
+|doomware_bossfightrespawn|bool   |`false`|Allows players to respawn after a minigame in a boss fight.|
 |doomware_unsafedb        |bool   |`false`|Allows database tracking without logging in (Using ingame player names).|
 
 </br></br>
