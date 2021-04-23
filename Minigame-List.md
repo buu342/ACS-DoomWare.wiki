@@ -7,8 +7,10 @@ This page contains a full list of minigames currently available in DoomWare, wit
 | 3               | [Survive (Forest)](Survive-(Forest))                 |                                                      |
 | 4               | [Survive (Archviles)](Survive-(Archviles))           |                                                      |
 | 5               | [Stop Moving](Stop-Moving)                           | [Don't Stop Moving](Stop-Moving)                     |
-| 6               | [Kill Ned Flanders](Kill-Ned-Flanders)               |                                                      |
-| 7               | [Destroy a Barrel](Destroy-a-Barrel)                 |                                                      |
-| 8               | [Hit a Target](Hit-a-Target)                         |                                                      |
-| 9               | [Survive (Kamikazi)](Survive-(Kamikazi))             |                                                      |
-| 10              | [Survive (Super Shotguns)](Survive-(Super-Shotguns)) |                                                      |
+| 6               | [Reach The End (Corridor 7)](Reach-End-C7)           |                                                      |
+| 7               | [Kill Ned Flanders](Kill-Ned-Flanders)               |                                                      |
+| 8               | [Destroy a Barrel](Destroy-a-Barrel)                 |                                                      |
+| 9               | [Hit a Target](Hit-a-Target)                         |                                                      |
+| 10              | [Survive (Kamikazi)](Survive-(Kamikazi))             |                                                      |
+| 11              | [Survive (Super Shotguns)](Survive-(Super-Shotguns)) |                                                      |
+| 12              | [Blow Your Brains Out](Blow-Brains)                  | [Don't Blow Your Brains Out](Blow-Brains)            |
