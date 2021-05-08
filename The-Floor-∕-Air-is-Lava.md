@@ -18,7 +18,7 @@ Stay off the main floor of the arena before the round starts, as this should giv
 
 ## Credits
 **Created by:** Buu342  
-**Air Is Lava Idea:** Ichor
+**Air Is Lava Idea:** Ichor  
 **Music:** Bowser in the Fire Sea - Super Mario 64
 <br><br>
 
