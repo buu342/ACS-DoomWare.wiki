@@ -1,10 +1,26 @@
 ## Prerequisite knowledge
+* As explained before, it is expected that you have a strong understanding of [ACS](https://zdoom.org/wiki/ACS), and preferably [DECORATE](https://zdoom.org/wiki/DECORATE) if you intend on doing something more complex.
+* Familiarize yourself with the list of macros and global variables at the very top of the code. These will come in handy.
 
 ## How a minigame works
+DoomWare uses three main "threads" to handle the game logic. These threads are essentially three ACS main scripts which are always running in the background:
+* A purely CLIENTSIDE script, which handles the actual drawing of HUD elements.
+* A CLIENT script, which runs an individual copy for each player. Said player is the activator of the script. These scripts are best used for things which are going to affect a player individually.
+* A SERVER script, which has no activator and typically handles things which affect all players and/or the map.
+
+When a minigame starts, every single player in the game is placed in a global array called `
+
+## Steps to take before making a new minigame
+
+## Basic minigame script
 
 ## Teleporting players
 
 ## Timers
+
+## Observers
+
+## Cleaning up after a minigame ends
 
 ## 10 Commandments for good minigame design
 These are Buu342's rules when making minigames for DoomWare. You don't need to follow them, but I would recommend you trust my personal experience with playtesting this WAD with many people over the course of its 5+ year development.
