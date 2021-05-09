@@ -31,6 +31,8 @@ In order to make your life easier, the functions `Player_Win()` and `Player_Lose
 
 ## Observers
 
+## Wacky Mods
+
 ## Cleaning up after a minigame ends
 
 ## 10 Commandments for good minigame design
