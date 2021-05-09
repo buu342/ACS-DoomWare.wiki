@@ -25,8 +25,6 @@
 
 
 # DoomWare Modding
- [How does DoomWare Work](How-does-DoomWare-Work)
-
  [DoomWare API](DoomWare-API)
 
  [Step by Step new Minigame Tutorial](Step-by-Step-new-Minigame-Tutorial)
