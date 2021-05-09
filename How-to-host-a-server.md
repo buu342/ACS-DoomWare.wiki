@@ -22,6 +22,7 @@ Other important server settings:
 * Degeneration disabled (`SV_Degeneration false`) due to minigame requirements.
 * Monsters enabled (`SV_NoMonsters false`) due to minigame requirements.
 * Force respawn enabled (`SV_ForceRespawn true`) to prevent issues with some minigames.
+* Force respawn after 1 second (`sv_forcerespawntime 1`) if `SV_ForceRespawn` isn't working for some reason.
 * Same spot respawning disabled (`SV_SameSpawnSpot false`) to prevent issues with some minigames.
 * Crouching disabled (`SV_NoCrouch true`) to prevent exploits.
 * Disable same level (`SV_SameLevel false`) to allow for the special MAP30 event to happen.
