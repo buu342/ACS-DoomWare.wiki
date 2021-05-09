@@ -5,19 +5,19 @@
 
 ## How a minigame works
 DoomWare uses three main "threads" to handle the game logic. These threads are essentially three ACS main scripts which are always running in the background:
-* A purely CLIENTSIDE script, which handles the actual drawing of HUD elements.
-* A CLIENT script, which runs an individual copy for each player. Said player is the activator of the script. These scripts are best used for things which are going to affect a player individually.
+* A purely CLIENTSIDE script, which handles the actual drawing of HUD elements. You will probably never need to touch these.
+* A CLIENT script, which runs an individual copy for each player, where said player is the activator of the script. These scripts are best used for things which are going to affect a player individually.
 * A SERVER script, which has no activator and typically handles things which affect all players and/or the map.
 
-When a minigame starts, every player in the game is placed in a global array called `player_midround[]`. Players have two ways of winning minigames. Either they:
-A) Are moved from the `player_midround[]` array to the `player_wonround[]`.
-B) They're inside the `player_midround[]` when the global variable `round_winifmid` is set to true.
+When a minigame starts, every player in the game is placed in a global array called `player_midround[]`. Players have two ways of winning minigames, either they:
+1. Are moved from the `player_midround[]` array to the `player_wonround[]`.
+2. They're inside the `player_midround[]` when the global variable `round_winifmid` is set to true.
 
-Similarly, a player will lose the game if they
-A) Are inside the `player_lostround[]` array
-B) They're inside the `player_midround[]` when the global variable `round_winifmid` is set to **false** (which it is by default).
+Similarly, a player will lose the game if they:
+1. Are inside the `player_lostround[]` array.
+2. They're inside the `player_midround[]` when the global variable `round_winifmid` is set to **false** (which it is by default).
 
-In order to make your life easier, the functions `Player_Win()` and `Player_Lose()` exist. For more information on their arguments, check the [DoomWare API](DoomWare-API) page.
+In order to make your life easier, the functions `Player_Win()` and `Player_Lose()` exist to move people between the arrays. For more information on their arguments, check the [DoomWare API](DoomWare-API) page.
 
 :warning: Remember, every player is running their own copy of the CLIENT script. This means that, if you need to your CLIENT script to call another, make sure you use `ACS_ExecuteAlways`! On the SERVER script, you can use `ACS_Execute` like normal.
 
