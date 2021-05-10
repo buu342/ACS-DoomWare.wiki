@@ -1,3 +1,16 @@
+## Table of Contents
+[Prerequisite knowledge](#prerequisite-knowledge)  
+[How a minigame works](#how-a-minigame-works)  
+[Steps to take before making a new minigame](#steps-to-take-before-making-a-new-minigame)  
+[Basic minigame script](#basic-minigame-script)  
+[Timers](#timers)  
+[Teleporting Players](#teleporting-players)  
+[Observers](#observers)  
+[Morphing Players](#morphing-players)  
+[Wacky Mods](#wacky-mods)  
+[Cleaning up after a minigame ends](#cleaning-up-after-a-minigame-ends)  
+[10 Commandments for good minigame design](#10-commandments-for-good-minigame-design)  
+
 ## Prerequisite knowledge
 * As explained before, it is expected that you have a strong understanding of [ACS](https://zdoom.org/wiki/ACS), and preferably [DECORATE](https://zdoom.org/wiki/DECORATE) if you intend on doing something more complex.
 * Familiarize yourself with the list of macros and global variables at the very top of the code. These will come in handy.
