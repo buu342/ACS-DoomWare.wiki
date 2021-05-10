@@ -35,13 +35,11 @@ In order to make your life easier, the functions `Player_Win()` and `Player_Lose
 :warning: Remember, every player is running their own copy of the CLIENT script. This means that, if you need to your CLIENT script to call another, make sure you use `ACS_ExecuteAlways`! On the SERVER script, you can use `ACS_Execute` like normal.
 
 ## Steps to take before making a new minigame
-
 The number of minigames currently in DoomWare is based on the hardcoded value `NUMBEROFGAMES`. Simply increase this number by 1 and, preferably, change the value of `DEBUG_GAME` from `-1` to the number of your new minigame (So if you changed `NUMBEROFGAMES` from `100` to `101`, your minigame will be using the number `101`) so that your minigame will run every round when you playtest. 
 
 Now, create two new named scripts called `DoomWare_Client_Minigame#` and `DoomWare_Server_Minigame#` (replacing `#` with your minigame number). You are ready to start making your minigame!
 
 ## Basic minigame script
-
 The following is a basic CLIENT and SERVER minigame script:
 ```c
 Script "DoomWare_Client_Minigame101" (void)
@@ -86,6 +84,45 @@ A full list of color codes is available on the [ZDoom Wiki](https://zdoom.org/wi
 :bulb: Because the `minigame_instruction#` variables are arrays, it means you can make the instructions on the center of the screen specific per player.
 
 ## Timers
+In the example SERVER script in the last section, the duration of the minigame itself was dictated by the single `delay`. This is fine, but unless a very specific set of sequences happen in your minigame (for instance, in the [The Floor is Lava](The-Floor-∕-Air-is-Lava) minigame, the map goes through a very specific sequence where: the lights lower, the floor turns to lava for a second, and then the lights raise back up) it shouldn't be used. DoomWare instead provides a script called `"DoomWare_Server_GameWait"`, which is better because:
+- It allows the minigame timer to display on the player's HUD during the game, letting them know exactly how much time they have left to complete the objective.
+- It allows the minigame to finish early if all players either won or lost, meaning players won't need to wait for the full length of the minigame timer.
+
+The script can be called with either `ACS_NamedExecuteWait` or `ACS_NamedExecute`. The former will pause the execution of the minigame SERVER thread until the timer ends (or everyone dies/finishes):
+```c
+Script "DoomWare_Server_Minigame101" (void)
+{
+    // Stuff happens here
+
+    // Start a timer
+    ACS_NamedExecuteWait("DoomWare_Server_GameWait", 0, SECOND);
+
+    // Any code below will only execute after the SECOND passes, similar to a Delay()
+}
+```
+
+While the latter will let the minigame script continue while the timer "thread" runs in the background. This allows for extra logic to be added as the game executes, but requires a loop like this:
+```c
+Script "DoomWare_Server_Minigame101" (void)
+{
+    // Stuff happens here
+
+    // Start a timer, but don't wait this time!
+    ACS_NamedExecute("DoomWare_Server_GameWait", 0, SECOND);
+
+    // Start a while loop to run extra logic every tick
+    do
+    {
+        // Extra minigame logic here
+
+        // Delay one tick to prevent a runaway script
+        delay(1);
+    }
+    while (minigame_timer != TIMER_OFF);
+
+    // Any code here will execute after the minigame timer ends
+}
+```
 
 ## Teleporting Players
 
