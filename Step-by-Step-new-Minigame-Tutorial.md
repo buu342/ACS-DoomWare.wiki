@@ -23,7 +23,7 @@ In order to make your life easier, the functions `Player_Win()` and `Player_Lose
 
 ## Steps to take before making a new minigame
 
-The number of minigames currently in DoomWare is based on the hardcoded value `NUMBEROFGAMES`. Simply increase this number by 1 and, preferably, change the value of `DEBUG_GAME` from `-1` to the number of your new minigame (So if you changed `NUMBEROFGAMES` from `100` to `101`, your minigame will be using the number `101`). 
+The number of minigames currently in DoomWare is based on the hardcoded value `NUMBEROFGAMES`. Simply increase this number by 1 and, preferably, change the value of `DEBUG_GAME` from `-1` to the number of your new minigame (So if you changed `NUMBEROFGAMES` from `100` to `101`, your minigame will be using the number `101`) so that your minigame will run every round when you playtest. 
 
 Now, create two new named scripts called `DoomWare_Client_Minigame#` and `DoomWare_Server_Minigame#` (replacing `#` with your minigame number). You are ready to start making your minigame!
 
@@ -54,9 +54,10 @@ Script "DoomWare_Server_Minigame101" (void)
 ```
 
 Taking a quick look at the code, you should understand that the SERVER script is what actually dictates the length of the minigame, while the CLIENT script is to keep running in a loop until the minigame finishes on the SERVER. You might've also noticed that SERVER minigames have an extra HUDMessage at the start. This extra HUDMessage is not necessary, all it simply does is print the current minigame to the console logs (in order to make it easier to tell what happened when server administrators are reading the logs):
+
 ![image](https://raw.githubusercontent.com/buu342/ACS-DoomWare/master/wiki_assets/ConsoleHUDMessage.png)
 
-The actual printing of the minigame instructions in the center of the player's screen are handled by the `minigame_instruction1` array. If you wish to print more instructions, you can use the `minigame_instruction2` and `minigame_instruction3` arrays respectively. The former is typically used for extra minigame specific controls, while the latter is only used in the swapping boxes minigame for the onscreen timer (frankly, it's unlikely you'll need to ever use it).
+The actual printing of the minigame instructions in the center of the player's screen are handled by the `minigame_instruction1` array. If you wish to print more instructions, you can use the `minigame_instruction2` and `minigame_instruction3` arrays respectively. The former is typically used for extra minigame specific controls, while the latter is only used in the swapping boxes minigame for the onscreen timer (frankly, it's unlikely you'll ever need to use it).
 
 To make instructions easier to read, I color code button prompts like so:
 
@@ -67,9 +68,9 @@ To make instructions easier to read, I color code button prompts like so:
 | Jump   | Blue  | `"\chJump\cg"`  |
 | Strafe | Yellow| `"\ckShoot\cg"` |
 
-A full list of color codes is available on the [ZDoom Wiki](https://zdoom.org/wiki/Print).
+A full list of color codes is available on the [ZDoom Wiki](https://zdoom.org/wiki/Print#Colors).
 
-Because the `minigame_instruction#` variables are arrays, it means you can make the instructions on the center of the screen specific per player.
+:bulb: Because the `minigame_instruction#` variables are arrays, it means you can make the instructions on the center of the screen specific per player.
 
 ## Timers
 
@@ -82,6 +83,8 @@ Because the `minigame_instruction#` variables are arrays, it means you can make 
 ## Wacky Mods
 
 ## Cleaning up after a minigame ends
+
+:warning: Also, if you changed the value of `DEBUG_GAME`, make sure you change it back to `-1` before shipping your final product!
 
 ## 10 Commandments for good minigame design
 These are Buu342's rules when making minigames for DoomWare. You don't need to follow them, but I would recommend you trust my personal experience with playtesting this WAD with many people over the course of its 5+ year development.
