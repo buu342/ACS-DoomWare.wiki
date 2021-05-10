@@ -5,6 +5,7 @@
 [Basic minigame script](#basic-minigame-script)  
 [Timers](#timers)  
 [Teleporting Players](#teleporting-players)  
+[Winning and Losing](#winning-and-losing)  
 [Observers](#observers)  
 [Morphing Players](#morphing-players)  
 [Wacky Mods](#wacky-mods)  
@@ -125,6 +126,28 @@ Script "DoomWare_Server_Minigame101" (void)
 ```
 
 ## Teleporting Players
+When you want your minigame to occur in a special arena, you'll need to teleport players to it. This sounds like it should just be a matter of calling a function like [Thing_Move](https://zdoom.org/wiki/Thing_Move) or [TeleportInSector](https://zdoom.org/wiki/TeleportInSector), but the reality is that ZDoom/Zandronum loves to make life difficult by introducing random problems (Like choosing to arbitrarily not teleport a single player to the arena). As a result, provides a script called `"DoomWare_Server_TeleportPlayers"` which allows you to teleport players to an arena without much trouble (as it has plenty of safety checks in place to make sure people *actually get to the arena*). 
+
+There are two main methods that DoomWare uses to teleport players to the arena:
+1. Teleporting players to a sector.
+2. Teleporting players to individual TID's.
+
+The `"DoomWare_Server_TeleportPlayers"` script takes three arguments:
+1. 
+2. 
+3. 
+
+:warning: The direction which the teleport destination TID is facing is very important as the player's view will be modified to face the same direction as the destination!
+
+You can also use the `"DoomWare_Server_TeleportSingle"` if you ever need to teleport a single player to a very specific spot, but this is only used in Tie Breaker games.
+
+Once your minigame is finished, you can call the script `"DoomWare_Server_ReturnPlayers"` to move players back to the main arena. This function takes two arguments:
+1. 
+2. 
+
+Here is an example script:
+
+## Winning and Losing
 
 ## Observers
 
