@@ -4,7 +4,7 @@
 * Having the [DoomWare API](DoomWare-API) open on a separate page helps.
 
 ## How a minigame works
-DoomWare uses three main "threads" to handle the game logic. These threads are essentially three ACS main scripts which are always running in the background:
+DoomWare uses three main "threads" to handle the game logic. These threads are essentially three ACS scripts which are always running in the background:
 * A purely CLIENTSIDE script, which handles the actual drawing of HUD elements. You will probably never need to touch these.
 * A CLIENT script, which runs an individual copy for each player, where said player is the activator of the script. These scripts are best used for things which are going to affect a player individually.
 * A SERVER script, which has no activator and typically handles things which affect all players and/or the map.
@@ -23,13 +23,61 @@ In order to make your life easier, the functions `Player_Win()` and `Player_Lose
 
 ## Steps to take before making a new minigame
 
+The number of minigames currently in DoomWare is based on the hardcoded value `NUMBEROFGAMES`. Simply increase this number by 1 and, preferably, change the value of `DEBUG_GAME` from `-1` to the number of your new minigame (So if you changed `NUMBEROFGAMES` from `100` to `101`, your minigame will be using the number `101`). 
+
+Now, create two new named scripts called `DoomWare_Client_Minigame#` and `DoomWare_Server_Minigame#` (replacing `#` with your minigame number). You are ready to start making your minigame!
+
 ## Basic minigame script
 
-## Teleporting players
+The following is a basic CLIENT and SERVER minigame script:
+```c
+Script "DoomWare_Client_Minigame101" (void)
+{
+    // Tell the player what to do
+    minigame_instruction1[PlayerNumber()] = "Do something!";
+
+    // Wait until the minigame is over
+    while (game_status == STATUS_MINIGAME)
+        delay(1);
+}
+
+Script "DoomWare_Server_Minigame101" (void)
+{
+    HUDMessage(s:"Do something!"; HUDMSG_LOG, MSGID_CONSOLE, CR_BLACK, 2.0, 2.0, 0);
+
+    // Set the music
+    SetMusic("D_MUSIC");
+
+    // Minigame lasts for a second
+    delay(SECOND);
+}
+```
+
+Taking a quick look at the code, you should understand that the SERVER script is what actually dictates the length of the minigame, while the CLIENT script is to keep running in a loop until the minigame finishes on the SERVER. You might've also noticed that SERVER minigames have an extra HUDMessage at the start. This extra HUDMessage is not necessary, all it simply does is print the current minigame to the console logs (in order to make it easier to tell what happened when server administrators are reading the logs):
+![image](https://raw.githubusercontent.com/buu342/ACS-DoomWare/master/wiki_assets/ConsoleHUDMessage.png)
+
+The actual printing of the minigame instructions in the center of the player's screen are handled by the `minigame_instruction1` array. If you wish to print more instructions, you can use the `minigame_instruction2` and `minigame_instruction3` arrays respectively. The former is typically used for extra minigame specific controls, while the latter is only used in the swapping boxes minigame for the onscreen timer (frankly, it's unlikely you'll need to ever use it).
+
+To make instructions easier to read, I color code button prompts like so:
+
+| Button | Color |     String      |
+|--------|-------|-----------------|
+| Shoot  | Green | `"\cdShoot\cg"` |
+| Use    | Gray  |  `"\ccUse\cg"`  |
+| Jump   | Blue  | `"\chJump\cg"`  |
+| Strafe | Yellow| `"\ckShoot\cg"` |
+
+A full list of color codes is available on the [ZDoom Wiki](https://zdoom.org/wiki/Print).
+
+Because the `minigame_instruction#` variables are arrays, it means you can make the instructions on the center of the screen specific per player.
 
 ## Timers
 
+## Teleporting Players
+
 ## Observers
+
+## Morphing Players
 
 ## Wacky Mods
 
