@@ -12,7 +12,7 @@
 [Cleaning up after a minigame ends](#cleaning-up-after-a-minigame-ends)  
 [Other Useful Notes](#other-useful-notes)  
 [10 Commandments for good minigame design](#10-commandments-for-good-minigame-design)  
-[What about adding more tie breakers?](#what-about-adding-more-tie-breakers?)  
+[What about adding more tie breakers?](#what-about-adding-more-tie-breakers)  
 
 
 ## Prerequisite knowledge
