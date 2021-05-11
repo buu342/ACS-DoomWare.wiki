@@ -278,12 +278,12 @@ For the most part, any global variable that you changed does not need to be rese
 * Be careful with TID's and Sector ID's. Because all the minigames occur in one map, there's a lot of TID and Sector Tags's that are currently being used. Typically, if you press the "New" or "Unused" button, that ID should be safe to use (though I typically trust "New" more). If you're using Doom Builder, you can use the `Find and Replace` function (F3 by default) to check if the TID or Sector Tag is being used. Also, remember that teleport method two requires **16 consecutive TID's**. 
 * Also related to above, some actions in Doom Builder can only use ID's as high as 255. For these cases, you'll need to either swap out the ID of something else in the map (be careful to change the ACS as well to ensure you don't break anything), or you use the ACS equivalent of that function (which should support values larger than 8-bits).
 * Upon spawning/respawning, all players are assigned a TID with value `TID_PLAYER` plus their `PlayerNumber()`, so the first player will have TID with a value of `TID_PLAYER`, the second will have `TID_PLAYER+1`, etc...
-* Freezing players
-* minigame_fragpoints
-* Solo deathmatch minigames
-* minigame_invisiblehats
-* player_answer1
-* player_viewsprite
+* If you need to freeze players totally, use the `Player_FreezeTotally` function as opposed to `SetPlayerProperty` to ensure you don't break freezing when players are using the DoomWare Menu (among other things). Similarly, use `Player_UnFreezeTotally` to unfreeze them.
+* If you want your minigame to award 1ups for frags, set the global variable `minigame_fragpoints` to `true`.
+* Because DoomWare features Solo play, deathmatch games are a bit awkward since they're not really playable. You can prevent these games from being available during solo play by adding them to the ban list string in the `SoloBanList` function.
+* The hats that appear above players (like who's in the lead) can sometimes block people's views. You can turn them invisible by setting the global variable `minigame_invisiblehats` to true.
+* You can use the `player_answer1` and `player_answer2` global arrays to store data player data for minigames, which you can use to sync values between the SERVER and CLIENT scripts.
+* If you want to display a fake weapon sprite, you can do so by changing the value of the string array `player_viewsprite` to the lump name of the weapon sprite. 
 
 
 ## 10 Commandments for good minigame design
