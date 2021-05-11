@@ -153,7 +153,7 @@ The `"DoomWare_Server_TeleportPlayers"` script takes three arguments:
 2. **bool** - Use telesector method?
 3. **bool** - Create teleport effect?
 
-:warning: The direction which the teleport destination TID is facing is very important as the player's view will be modified to face the same direction as the destination!
+:warning: The direction which the teleport destination TID is facing is very important as the player's view will be modified to face the same direction as the destination!  
 :warning: When players are teleported using method two, they will be teleported to a **random** TID. Don't expect `PlayerNumber()` with value `0` to end up on the first destination TID.
 
 You can also use the `"DoomWare_Server_TeleportSingle"` if you ever need to teleport a single player to a very specific spot, but this is only used in Tie Breaker games.
