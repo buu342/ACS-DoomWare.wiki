@@ -12,6 +12,7 @@
 [Cleaning up after a minigame ends](#cleaning-up-after-a-minigame-ends)  
 [Other Useful Notes](#other-useful-notes)  
 [10 Commandments for good minigame design](#10-commandments-for-good-minigame-design)  
+[What about adding more tie breakers?](#what-about-adding-more-tie-breakers?)  
 
 
 ## Prerequisite knowledge
@@ -299,3 +300,7 @@ These are Buu342's rules when making minigames for DoomWare. You don't need to f
 8. Avoid games which require pre-requisite knowledge to beat. Everything should be as self-contained as possible.
 9. Color blind people exist! As do deaf people! If your game requires colors, at least try to make it possible for people with red-green color blindness (Deuteranopia and Deuteranomaly) which affects 8% of males. Use [this tool](https://www.color-blindness.com/coblis-color-blindness-simulator/) to help you out. For minigames with sound cues, make sure some visual cue exists as well (also side note, many competitive players don't play with music).
 10. Personal preference, but minigames which allow you to see and interact with other playes (as opposed to just looking at a GUI) are much more interesting.
+
+
+## What about adding more tie breakers?
+If you've read this Wiki page in its entirety, you should have a pretty good grasp on what to do to make more tie breakers. I recommend you look at how some of the pre-existing ones are made for more in-depth information.
