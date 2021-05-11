@@ -236,6 +236,30 @@ If your minigame requires that players watch through a camera at all times (like
 
 
 ## Morphing Players
+Much like teleporting players, morphing players seems like it should be pretty simple, but once again ZDoom/Zandronum loves to make life difficult. Therefore, the `Player_Morph` function exists, where the first argument is the `PlayerNumber()` of the player to morph, and the second argument a string with the name of the Actor to morph into (which you should have created in DECORATE beforehand). Because this is a function, it can't have any delays inside it, so I recommend calling it in a loop to ensure the player actually morphed (it's not a script because those can't have string arguments). Once a minigame finished, it's recommended to call `UnMorphActor` to turn them back to normal.
+
+Here is an example script:
+```c
+Script "DoomWare_Client_Minigame101" (void) 
+{
+    minigame_instruction1[PlayerNumber()] = "Do something";
+
+    // Morph the player into something
+    str class = "MorphActorName";
+    while (StrCmp(GetActorClass(TID_PLAYER+PlayerNumber()), class) != 0)
+    {
+        Player_Morph(PlayerNumber(), class);
+        delay(1);
+    }
+
+    // Wait until the game's over
+    while (game_status == STATUS_MINIGAME)
+        delay(1);
+		
+    // Unmorph the player back
+    UnMorphActor(TID_PLAYER+PlayerNumber(), true);
+}
+```
 
 ## Wacky Mods
 
