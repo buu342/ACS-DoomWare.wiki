@@ -267,7 +267,9 @@ Sometimes, [wacky modifiers](Wacky-Modifiers-List) can have an impact on how a g
 
 
 ## Cleaning up after a minigame ends
-AAAAAAAA.  
+For the most part, any global variable that you changed does not need to be reset, as they're cleared once the minigame ends. For entities which you created, anything with a Thing ID value of `TID_REMOVE` will be automatically removed after the minigame finishes. Player inventories, health, and invulnerability state will be reset as well. If you modified the map in some way, you must manually put it back to its initial state. Observers are also automatically cleared, so there is no need to manually call the `"DoomWare_Server_ClearObservers"` script.
+
+:warning: It is important that you test your minigame multiple times to ensure it works when played multiple times in a row. This is because server owners can enable the `doomware_duplicates` CVar, which results in the possibility of duplicate games.  
 :warning: Also, if you changed the value of `DEBUG_GAME`, make sure you change it back to `-1` before shipping your final product!
 
 
@@ -281,6 +283,7 @@ AAAAAAAA.
 * minigame_invisiblehats
 * player_answer1
 * player_viewsprite
+
 
 ## 10 Commandments for good minigame design
 These are Buu342's rules when making minigames for DoomWare. You don't need to follow them, but I would recommend you trust my personal experience with playtesting this WAD with many people over the course of its 5+ year development.
