@@ -87,7 +87,7 @@ To make instructions easier to read, I color code button prompts like so:
 
 A full list of color codes is available on the [ZDoom Wiki](https://zdoom.org/wiki/Print#Colors).
 
-:bulb: Because the `minigame_instruction#` variables are arrays, it means you can make the instructions on the center of the screen specific per player.
+:bulb: Because the `minigame_instruction#` variables are arrays, it means you can make the instructions on the center of the screen specific per player.  
 :bulb: You can use the `minigame_wincondition#` global variables to synchronize extra logic between the SERVER and CLIENT script.
 
 ## Timers
