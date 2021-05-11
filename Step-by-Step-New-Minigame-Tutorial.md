@@ -75,7 +75,7 @@ Taking a quick look at the code, you should understand that the SERVER script is
 
 ![image](https://raw.githubusercontent.com/buu342/ACS-DoomWare/master/wiki_assets/ConsoleHUDMessage.png)
 
-The actual printing of the minigame instructions in the center of the player's screen are handled by the `minigame_instruction1` array. If you wish to print more instructions, you can use the `minigame_instruction2` and `minigame_instruction3` arrays respectively. The former is typically used for extra minigame specific controls, while the latter is only used in the swapping boxes minigame for the onscreen timer (frankly, it's unlikely you'll ever need to use it).
+The actual printing of the minigame instructions in the center of the player's screen are handled by the `minigame_instruction1[]` array. If you wish to print more instructions, you can use the `minigame_instruction2[]` and `minigame_instruction3[]` arrays respectively. The former is typically used for extra minigame specific controls, while the latter is only used in the swapping boxes minigame for the onscreen timer (frankly, it's unlikely you'll ever need to use it).
 
 To make instructions easier to read, I color code button prompts like so:
 
@@ -88,7 +88,7 @@ To make instructions easier to read, I color code button prompts like so:
 
 A full list of color codes is available on the [ZDoom Wiki](https://zdoom.org/wiki/Print#Colors).
 
-:bulb: Because the `minigame_instruction#` variables are arrays, it means you can make the instructions on the center of the screen specific per player.  
+:bulb: Because the `minigame_instruction#[]` variables are arrays, it means you can make the instructions on the center of the screen specific per player.  
 :bulb: You can use the `minigame_wincondition#` global variables to synchronize extra logic between the SERVER and CLIENT script.
 
 ## Timers
@@ -178,14 +178,14 @@ Script "DoomWare_Server_Minigame101" (void)
 }
 ```
 
-:warning: Before players are teleported to the arena, their positions in the lobby are stored in the `player_position` array. When you call either `"DoomWare_Server_TeleportPlayers"` or `"DoomWare_Server_ReturnPlayers"`, their positions are stored before teleporting them to the arena. Once the minigame finishes, they're teleported back to that specific position (which should be where they last were before the game started). Players will not be teleported if their position is invalidated, which will only typically happen when they die (because it wouldn't make sense to teleport them back to the lobby, given that they respawn there). If you need to have more control over these positions (for instance, a minigame where players will be teleported out of the arena if they complete a specific task, like the [Enter The Door](Enter-The-Door) minigame), you can use the `Player_SavePosition` and `Player_InvalidatePosition` functions to assist you.
+:warning: Before players are teleported to the arena, their positions in the lobby are stored in the `player_position[]` array. When you call either `"DoomWare_Server_TeleportPlayers"` or `"DoomWare_Server_ReturnPlayers"`, their positions are stored before teleporting them to the arena. Once the minigame finishes, they're teleported back to that specific position (which should be where they last were before the game started). Players will not be teleported if their position is invalidated, which will only typically happen when they die (because it wouldn't make sense to teleport them back to the lobby, given that they respawn there). If you need to have more control over these positions (for instance, a minigame where players will be teleported out of the arena if they complete a specific task, like the [Enter The Door](Enter-The-Door) minigame), you can use the `Player_SavePosition()` and `Player_InvalidatePosition()` functions to assist you.
 
 
 ## Winning and Losing
 
-As mentioned in a previous section, players will win if they're in the `player_midround` array and the global variable `round_winifmid` is set to `true`, or if they're manually placed in the `player_wonround` array by calling the function `Player_Win`. However, because this is a function, there's no way to call it in the map or in DECORATE. Due to this, you must have a separate script that calls `Player_Win` internally to allow players to win when they interact with the map by activating linedefs, entering sectors, killing monsters, etc... Same goes for `Player_Lose`. In MAP01, you can use Script `12` (it needs to be a number since linedef specials don't support named scripts).
+As mentioned in a previous section, players will win if they're in the `player_midround[]` array and the global variable `round_winifmid` is set to `true`, or if they're manually placed in the `player_wonround[]` array by calling the function `Player_Win`. However, because this is a function, there's no way to call it in the map or in DECORATE. Due to this, you must have a separate script that calls `Player_Win` internally to allow players to win when they interact with the map by activating linedefs, entering sectors, killing monsters, etc... Same goes for `Player_Lose`. In MAP01, you can use Script `12` (it needs to be a number since linedef specials don't support named scripts).
 
-Outside of the aforementioned `Player_Win` and `Player_Lose` functions, there are other methods to handle win states. There exists a DECORATE actor called `WonRoundItem`, which you can give to players. To check whether players have obtained this item, you can use the existing `Check_WonRoundItem` function which iterates through all players and automatically calls `Player_Win` if they're holding the item. This should be used in conjunction with a while loop like this:
+Outside of the aforementioned `Player_Win()` and `Player_Lose()` functions, there are other methods to handle win states. There exists a DECORATE actor called `WonRoundItem`, which you can give to players. To check whether players have obtained this item, you can use the existing `Check_WonRoundItem()` function which iterates through all players and automatically calls `Player_Win()` if they're holding the item. This should be used in conjunction with a while loop like this:
 ```c
 Script "DoomWare_Server_Minigame101" (void)
 {
@@ -201,9 +201,9 @@ Script "DoomWare_Server_Minigame101" (void)
     while (minigame_timer != TIMER_OFF);
 }
 ```
-:bulb: There is also a `Check_FailRoundItem` function, which should hopefully be obvious regarding how it works...
+:bulb: There is also a `Check_FailRoundItem()` function, which should hopefully be obvious regarding how it works...
 
-In deathmatch games, once there's a single player left, the minigame can be considered finished (because there's no one left to kill/get killed by). So if you want to stop the minigame early, you can use the `Check_LMS` function:
+In deathmatch games, once there's a single player left, the minigame can be considered finished (because there's no one left to kill/get killed by). So if you want to stop the minigame early, you can use the `Check_LMS()` function:
 ```c
 Script "DoomWare_Server_Minigame101" (void)
 {
@@ -227,17 +227,17 @@ If for some reason you want players to win if they die, then set the global vari
 
 
 ## Observers
-If you want people to be able to observe the minigame after they died, you can do so by placing an `Aiming Camera` actor in the map with a specific TID. Afterwards, call the `Add_Observer` function, supplying the TID of this camera as the first argument of the function. If you want more cameras, place more actors and make more consecutive calls of the `Add_Observer` function. The order of the cameras will be in the order of the `Add_Observer` function calls.
+If you want people to be able to observe the minigame after they died, you can do so by placing an `Aiming Camera` actor in the map with a specific TID. Afterwards, call the `Add_Observer()` function, supplying the TID of this camera as the first argument of the function. If you want more cameras, place more actors and make more consecutive calls of the `Add_Observer()` function. The order of the cameras will be in the order of the `Add_Observer()` function calls.
 
 :warning: DoomWare supports 8 cameras per minigame. If you need more cameras than that, then increment the value of the `NUMOBSERVERS` macro.
 
-If your minigame requires that players watch through a camera at all times (like sidescrolling minigames), you can forcefully make people view the camera by calling the `Force_Observe` function, with the first argument being the `PlayerNumber()` of the player to look at the camera. For this function to work, the camera needs to be added to the observers list beforehand!
+If your minigame requires that players watch through a camera at all times (like sidescrolling minigames), you can forcefully make people view the camera by calling the `Force_Observe()` function, with the first argument being the `PlayerNumber()` of the player to look at the camera. For this function to work, the camera needs to be added to the observers list beforehand!
 
 :warning: Because solo play disables the observer camera system (since there's no other players to observe once a player loses), minigames that require players to look through a camera to play must have the `round_forceobservers` global variable set to `true`. If this is missing, the camera will not be used during solo play, which will probably break the minigame.
 
 
 ## Morphing Players
-Much like teleporting players, morphing players seems like it should be pretty simple, but once again ZDoom/Zandronum loves to make life difficult. Therefore, the `Player_Morph` function exists, where the first argument is the `PlayerNumber()` of the player to morph, and the second argument a string with the name of the Actor to morph into (which you should have created in DECORATE beforehand). Because this is a function, it can't have any delays inside it, so I recommend calling it in a loop to ensure the player actually morphed (it's not a script because those can't have string arguments). Once a minigame finished, it's recommended to call `UnMorphActor` to turn them back to normal.
+Much like teleporting players, morphing players seems like it should be pretty simple, but once again ZDoom/Zandronum loves to make life difficult. Therefore, the `Player_Morph()` function exists, where the first argument is the `PlayerNumber()` of the player to morph, and the second argument a string with the name of the Actor to morph into (which you should have created in DECORATE beforehand). Because this is a function, it can't have any delays inside it, so I recommend calling it in a loop to ensure the player actually morphed (it's not a script because those can't have string arguments). Once a minigame finished, it's recommended to call `UnMorphActor()` to turn them back to normal.
 
 Here is an example script:
 ```c
@@ -280,12 +280,12 @@ For the most part, any global variable that you changed does not need to be rese
 * Be careful with TID's and Sector ID's. Because all the minigames occur in one map, there's a lot of TID and Sector Tags's that are currently being used. Typically, if you press the "New" or "Unused" button, that ID should be safe to use (though I typically trust "New" more). If you're using Doom Builder, you can use the `Find and Replace` function (F3 by default) to check if the TID or Sector Tag is being used. Also, remember that teleport method two requires **16 consecutive TID's**. 
 * Also related to above, some actions in Doom Builder can only use ID's as high as 255. For these cases, you'll need to either swap out the ID of something else in the map (be careful to change the ACS as well to ensure you don't break anything), or you use the ACS equivalent of that function (which should support values larger than 8-bits).
 * Upon spawning/respawning, all players are assigned a TID with value `TID_PLAYER` plus their `PlayerNumber()`, so the first player will have TID with a value of `TID_PLAYER`, the second will have `TID_PLAYER+1`, etc...
-* If you need to freeze players totally, use the `Player_FreezeTotally` function as opposed to `SetPlayerProperty` to ensure you don't break freezing when players are using the DoomWare Menu (among other things). Similarly, use `Player_UnFreezeTotally` to unfreeze them.
+* If you need to freeze players totally, use the `Player_FreezeTotally()` function as opposed to `SetPlayerProperty` to ensure you don't break freezing when players are using the DoomWare Menu (among other things). Similarly, use `Player_UnFreezeTotally` to unfreeze them.
 * If you want your minigame to award 1ups for frags, set the global variable `minigame_fragpoints` to `true`.
-* Because DoomWare features Solo play, deathmatch games are a bit awkward since they're not really playable. You can prevent these games from being available during solo play by adding them to the ban list string in the `SoloBanList` function.
+* Because DoomWare features Solo play, deathmatch games are a bit awkward since they're not really playable. You can prevent these games from being available during solo play by adding them to the ban list string in the `SoloBanList()` function.
 * The hats that appear above players (like who's in the lead) can sometimes block people's views. You can turn them invisible by setting the global variable `minigame_invisiblehats` to true.
-* You can use the `player_answer1` and `player_answer2` global arrays to store data player data for minigames, which you can use to sync values between the SERVER and CLIENT scripts.
-* If you want to display a fake weapon sprite, you can do so by changing the value of the string array `player_viewsprite` to the lump name of the weapon sprite. 
+* You can use the `player_answer1[]` and `player_answer2[][]` global arrays to store data player data for minigames, which you can use to sync values between the SERVER and CLIENT scripts.
+* If you want to display a fake weapon sprite, you can do so by changing the value of the string array `player_viewsprite[]` to the lump name of the weapon sprite. 
 
 
 ## 10 Commandments for good minigame design
