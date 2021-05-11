@@ -10,7 +10,7 @@
 [Morphing Players](#morphing-players)  
 [Wacky Mods](#wacky-mods)  
 [Cleaning up after a minigame ends](#cleaning-up-after-a-minigame-ends)  
-[Other Important Notes](#other-important-notes)  
+[Other Useful Notes](#other-useful-notes)  
 [10 Commandments for good minigame design](#10-commandments-for-good-minigame-design)  
 
 
@@ -88,7 +88,7 @@ To make instructions easier to read, I color code button prompts like so:
 A full list of color codes is available on the [ZDoom Wiki](https://zdoom.org/wiki/Print#Colors).
 
 :bulb: Because the `minigame_instruction#` variables are arrays, it means you can make the instructions on the center of the screen specific per player.
-
+:bulb: You can use the `minigame_wincondition#` global variables to synchronize extra logic between the SERVER and CLIENT script.
 
 ## Timers
 In the example SERVER script in the last section, the duration of the minigame itself was dictated by the single `delay`. This is fine, but unless a very specific set of sequences happen in your minigame (for instance, in the [The Floor is Lava](The-Floor-∕-Air-is-Lava) minigame, the map goes through a very specific sequence where: the lights lower, the floor turns to lava for a second, and then the lights raise back up) it shouldn't be used. DoomWare instead provides a script called `"DoomWare_Server_GameWait"`, which is better because:
@@ -131,6 +131,7 @@ Script "DoomWare_Server_Minigame101" (void)
 }
 ```
 
+:bulb: You can prevent premature round termination by setting `round_noforceend` to `true`.  
 :bulb: The `game_speed` variable stores the current game speed, being a value between 0 (slow) and 4 (fast). You can use this to make minigames durations vary depending on the game speed, for example:
 ```c
 ACS_NamedExecuteWait("DoomWare_Server_GameWait", 0, SECOND*10 - game_speed*SECOND);
@@ -138,7 +139,6 @@ ACS_NamedExecuteWait("DoomWare_Server_GameWait", 0, SECOND*10 - game_speed*SECON
 Will make the game last 10 second by default, but 6 seconds at the fastest game speed.
 
 :warning: Remember that ACS uses [fixed point numbers](https://zdoom.org/wiki/Fixed_point_number)! So `SECOND*1.5` actually means `SECOND*98304`.
-
 
 ## Teleporting Players
 When you want your minigame to occur in a special arena, you'll need to teleport players to it. This sounds like it should just be a matter of calling a function like [Thing_Move](https://zdoom.org/wiki/Thing_Move) or [TeleportInSector](https://zdoom.org/wiki/TeleportInSector), but the reality is that ZDoom/Zandronum loves to make life difficult by introducing random problems (Like choosing to arbitrarily not teleport a single player to the arena). As a result, DoomWare provides a script called `"DoomWare_Server_TeleportPlayers"` which allows you to teleport players to an arena without much trouble (as it has plenty of safety checks in place to make sure people *actually get to the arena*). 
@@ -182,6 +182,48 @@ Script "DoomWare_Server_Minigame101" (void)
 
 ## Winning and Losing
 
+As mentioned in a previous section, players will win if they're in the `player_midround` array and the global variable `round_winifmid` is set to `true`, or if they're manually placed in the `player_wonround` array by calling the function `Player_Win`. However, because this is a function, there's no way to call it in the map or in DECORATE. Due to this, you must have a separate script that calls `Player_Win` internally to allow players to win when they interact with the map by activating linedefs, entering sectors, killing monsters, etc... Same goes for `Player_Lose`. In MAP01, you can use Script `12` (it needs to be a number since linedef specials don't support named scripts).
+
+Outside of the aforementioned `Player_Win` and `Player_Lose` functions, there are other methods to handle win states. There exists a DECORATE actor called `WonRoundItem`, which you can give to players. To check whether players have obtained this item, you can use the existing `Check_WonRoundItem` function which iterates through all players and automatically calls `Player_Win` if they're holding the item. This should be used in conjunction with a while loop like this:
+```c
+Script "DoomWare_Server_Minigame101" (void)
+{
+    // Start a timer (But don't wait!)
+    ACS_NamedExecute("DoomWare_Server_GameWait", 0, SECOND*4-(10*game_speed));
+
+    // Check for winners
+    do
+    {
+        Check_WonRoundItem();
+        delay(1);
+    }
+    while (minigame_timer != TIMER_OFF);
+}
+```
+
+In deathmatch games, once there's a single player left, the minigame can be considered finished (because there's no one left to kill/get killed by). So if you want to stop the minigame early, you can use the `Check_LMS` function:
+```c
+Script "DoomWare_Server_Minigame101" (void)
+{
+    round_winifmid = true;     // NEEDED!!! Since this is a deathmatch game, a player wins if they don't die.
+    minigame_fragpoints = true // Gives points with frags
+
+    // Start a timer (But don't wait!)
+    ACS_NamedExecute("DoomWare_Server_GameWait", 0, SECOND*4-(10*game_speed));
+
+    // Stop the minigame when there's one player left
+    do
+    {
+        Check_LMS();
+        delay(1);
+    }
+    while (minigame_timer != TIMER_OFF);
+}
+```
+
+If for some reason you want players to win if they die, then set the global variable `round_winifsuicide` to `true`.
+
+
 ## Observers
 
 ## Morphing Players
@@ -192,7 +234,14 @@ Script "DoomWare_Server_Minigame101" (void)
 
 :warning: Also, if you changed the value of `DEBUG_GAME`, make sure you change it back to `-1` before shipping your final product!
 
-## Other Important Notes
+## Other Useful Notes
+* TID_PLAYER
+* Freezing players
+* minigame_fragpoints
+* Solo deathmatch minigames
+* minigame_invisiblehats
+* player_answer1
+* player_viewsprite
 
 ## 10 Commandments for good minigame design
 These are Buu342's rules when making minigames for DoomWare. You don't need to follow them, but I would recommend you trust my personal experience with playtesting this WAD with many people over the course of its 5+ year development.
