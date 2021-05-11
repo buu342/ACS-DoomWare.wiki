@@ -261,11 +261,15 @@ Script "DoomWare_Client_Minigame101" (void)
 }
 ```
 
+
 ## Wacky Mods
+Sometimes, [wacky modifiers](Wacky-Modifiers-List) can have an impact on how a game works. The global variable `game_wackymod` lets you check if there's an active wackymod, with its return value being one of the `WACKYMOD_#` macro number values. With that, you should be able to accommodate for any potential game breaking bugs caused by wacky mods (which is incredibly unlikely, but it's there just in case).
+
 
 ## Cleaning up after a minigame ends
-
+AAAAAAAA.  
 :warning: Also, if you changed the value of `DEBUG_GAME`, make sure you change it back to `-1` before shipping your final product!
+
 
 ## Other Useful Notes
 * CLIENT scripts are called one tick after SERVER scripts.
