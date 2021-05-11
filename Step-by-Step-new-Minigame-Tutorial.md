@@ -12,10 +12,12 @@
 [Cleaning up after a minigame ends](#cleaning-up-after-a-minigame-ends)  
 [10 Commandments for good minigame design](#10-commandments-for-good-minigame-design)  
 
+
 ## Prerequisite knowledge
 * As explained before, it is expected that you have a strong understanding of [ACS](https://zdoom.org/wiki/ACS), and preferably [DECORATE](https://zdoom.org/wiki/DECORATE) if you intend on doing something more complex.
 * Familiarize yourself with the list of macros and global variables at the very top of the code. These will come in handy.
 * Having the [DoomWare API](DoomWare-API) open on a separate page helps.
+
 
 ## How a minigame works
 DoomWare uses three main "threads" to handle the game logic. These threads are essentially three ACS scripts which are always running in the background:
@@ -35,10 +37,12 @@ In order to make your life easier, the functions `Player_Win()` and `Player_Lose
 
 :warning: Remember, every player is running their own copy of the CLIENT script. This means that, if you need to your CLIENT script to call another, make sure you use `ACS_ExecuteAlways`! On the SERVER script, you can use `ACS_Execute` like normal.
 
+
 ## Steps to take before making a new minigame
 The number of minigames currently in DoomWare is based on the hardcoded value `NUMBEROFGAMES`. Simply increase this number by 1 and, preferably, change the value of `DEBUG_GAME` from `-1` to the number of your new minigame (So if you changed `NUMBEROFGAMES` from `100` to `101`, your minigame will be using the number `101`) so that your minigame will run every round when you playtest. 
 
 Now, create two new named scripts called `DoomWare_Client_Minigame#` and `DoomWare_Server_Minigame#` (replacing `#` with your minigame number). You are ready to start making your minigame!
+
 
 ## Basic minigame script
 The following is a basic CLIENT and SERVER minigame script:
@@ -84,6 +88,7 @@ A full list of color codes is available on the [ZDoom Wiki](https://zdoom.org/wi
 
 :bulb: Because the `minigame_instruction#` variables are arrays, it means you can make the instructions on the center of the screen specific per player.
 
+
 ## Timers
 In the example SERVER script in the last section, the duration of the minigame itself was dictated by the single `delay`. This is fine, but unless a very specific set of sequences happen in your minigame (for instance, in the [The Floor is Lava](The-Floor-∕-Air-is-Lava) minigame, the map goes through a very specific sequence where: the lights lower, the floor turns to lava for a second, and then the lights raise back up) it shouldn't be used. DoomWare instead provides a script called `"DoomWare_Server_GameWait"`, which is better because:
 - It allows the minigame timer to display on the player's HUD during the game, letting them know exactly how much time they have left to complete the objective.
@@ -125,27 +130,54 @@ Script "DoomWare_Server_Minigame101" (void)
 }
 ```
 
+:bulb: The `game_speed` variable stores the current game speed, being a value between 0 (slow) and 4 (fast). You can use this to make minigames durations vary depending on the game speed, for example:
+```c
+ACS_NamedExecuteWait("DoomWare_Server_GameWait", 0, SECOND*10 - game_speed*SECOND);
+```
+Will make the game last 10 second by default, but 6 seconds at the fastest game speed.
+
+:warning: Remember that ACS uses [fixed point numbers](https://zdoom.org/wiki/Fixed_point_number)! So `SECOND*1.5` actually means `SECOND*98304`.
+
+
 ## Teleporting Players
-When you want your minigame to occur in a special arena, you'll need to teleport players to it. This sounds like it should just be a matter of calling a function like [Thing_Move](https://zdoom.org/wiki/Thing_Move) or [TeleportInSector](https://zdoom.org/wiki/TeleportInSector), but the reality is that ZDoom/Zandronum loves to make life difficult by introducing random problems (Like choosing to arbitrarily not teleport a single player to the arena). As a result, provides a script called `"DoomWare_Server_TeleportPlayers"` which allows you to teleport players to an arena without much trouble (as it has plenty of safety checks in place to make sure people *actually get to the arena*). 
+When you want your minigame to occur in a special arena, you'll need to teleport players to it. This sounds like it should just be a matter of calling a function like [Thing_Move](https://zdoom.org/wiki/Thing_Move) or [TeleportInSector](https://zdoom.org/wiki/TeleportInSector), but the reality is that ZDoom/Zandronum loves to make life difficult by introducing random problems (Like choosing to arbitrarily not teleport a single player to the arena). As a result, DoomWare provides a script called `"DoomWare_Server_TeleportPlayers"` which allows you to teleport players to an arena without much trouble (as it has plenty of safety checks in place to make sure people *actually get to the arena*). 
 
 There are two main methods that DoomWare uses to teleport players to the arena:
 1. Teleporting players to a sector.
 2. Teleporting players to individual TID's.
 
+Method one requires that the destination have the same size as the lobby (a 640x640 square), but only requires a single Teleport Destination TID placed in the center of the square. You should avoid detailing the floor of this square as you can run the risk of players potentially getting stuck when teleported in. The second method allows for a lot more flexibility, but requires that your destination have 16 Teleport Destination's. Each teleport destination should have a different TID, and their TID's **should be consecutive** (So for instance, the first Teleport Destination can have a TID of `70`, the next one should have `71`, etc... until the last one which should have `85`).
+
 The `"DoomWare_Server_TeleportPlayers"` script takes three arguments:
-1. 
-2. 
-3. 
+1. **int** - The Thing ID of the teleport destination. If using the second teleport method, it's the Thing ID of the **first** destination.
+2. **bool** - Use telesector method?
+3. **bool** - Create teleport effect?
 
 :warning: The direction which the teleport destination TID is facing is very important as the player's view will be modified to face the same direction as the destination!
+:warning: When players are teleported using method two, they will be teleported to a **random** TID. Don't expect `PlayerNumber()` with value `0` to end up on the first destination TID.
 
 You can also use the `"DoomWare_Server_TeleportSingle"` if you ever need to teleport a single player to a very specific spot, but this is only used in Tie Breaker games.
 
-Once your minigame is finished, you can call the script `"DoomWare_Server_ReturnPlayers"` to move players back to the main arena. This function takes two arguments:
-1. 
-2. 
+Once your minigame is finished, you can call the script `"DoomWare_Server_ReturnPlayers"` to move players back to the main arena. Its single argument is whether to create the teleport effect.
 
-Here is an example script:
+Here is an example script demonstrating how to use the teleport functions in a minigame:
+
+```c
+Script "DoomWare_Server_Minigame101" (void)
+{
+    // Move all the players to the arena, using the individual TID method and with a teleport effect
+    ACS_NamedExecute("DoomWare_Server_TeleportPlayers", 0, 70, false, true);
+
+    // Start a three second timer
+    ACS_NamedExecuteWait("DoomWare_Server_GameWait", 0, SECOND*3);
+
+    // Return players back to the main arena
+    ACS_NamedExecute("DoomWare_Server_ReturnPlayers", 0, true);
+}
+```
+
+:warning: Before players are teleported to the arena, their positions in the lobby are stored in the `player_position` array. When you call either `"DoomWare_Server_TeleportPlayers"` or `"DoomWare_Server_ReturnPlayers"`, their positions are stored before teleporting them to the arena. Once the minigame finishes, they're teleported back to that specific position (which should be where they last were before the game started). Players will not be teleported if their position is invalidated, which will only typically happen when they die (because it wouldn't make sense to teleport them back to the lobby, given that they respawn there). If you need to have more control over these positions (for instance, a minigame where players will be teleported out of the arena if they complete a specific task, like the [Enter The Door](Enter-The-Door) minigame), you can use the `Player_SavePosition` and `Player_InvalidatePosition` functions.
+
 
 ## Winning and Losing
 
