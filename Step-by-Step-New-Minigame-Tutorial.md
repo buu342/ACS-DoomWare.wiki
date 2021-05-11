@@ -156,7 +156,7 @@ The `"DoomWare_Server_TeleportPlayers"` script takes three arguments:
 :warning: The direction which the teleport destination TID is facing is very important as the player's view will be modified to face the same direction as the destination!  
 :warning: When players are teleported using method two, they will be teleported to a **random** TID. Don't expect `PlayerNumber()` with value `0` to end up on the first destination TID.
 
-You can also use the `"DoomWare_Server_TeleportSingle"` if you ever need to teleport a single player to a very specific spot, but this is only used in Tie Breaker games.
+You can also use the `"DoomWare_Server_TeleportSingle"` script if you ever need to teleport a single player to a very specific spot, but this is only used in Tie Breaker games.
 
 Once your minigame is finished, you can call the script `"DoomWare_Server_ReturnPlayers"` to move players back to the main arena. Its single argument is whether to create the teleport effect.
 
