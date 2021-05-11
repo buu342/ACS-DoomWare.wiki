@@ -274,9 +274,10 @@ For the most part, any global variable that you changed does not need to be rese
 
 
 ## Other Useful Notes
-* CLIENT scripts are called one tick after SERVER scripts.
-* Be careful with TID's and Sector ID's
-* TID_PLAYER
+* CLIENT minigame scripts are called **at least** one tick after the SERVER minigame scripts, so you can trust that any logic in the beginning of the SERVER minigame script will be executed first.
+* Be careful with TID's and Sector ID's. Because all the minigames occur in one map, there's a lot of TID and Sector Tags's that are currently being used. Typically, if you press the "New" or "Unused" button, that ID should be safe to use (though I typically trust "New" more). If you're using Doom Builder, you can use the `Find and Replace` function (F3 by default) to check if the TID or Sector Tag is being used. Also, remember that teleport method two requires **16 consecutive TID's**. 
+* Also related to above, some actions in Doom Builder can only use ID's as high as 255. For these cases, you'll need to either swap out the ID of something else in the map (be careful to change the ACS as well to ensure you don't break anything), or you use the ACS equivalent of that function (which should support values larger than 8-bits).
+* Upon spawning/respawning, all players are assigned a TID with value `TID_PLAYER` plus their `PlayerNumber()`, so the first player will have TID with a value of `TID_PLAYER`, the second will have `TID_PLAYER+1`, etc...
 * Freezing players
 * minigame_fragpoints
 * Solo deathmatch minigames
