@@ -200,6 +200,7 @@ Script "DoomWare_Server_Minigame101" (void)
     while (minigame_timer != TIMER_OFF);
 }
 ```
+:bulb: There is also a `Check_FailRoundItem` function, which should hopefully be obvious regarding how it works...
 
 In deathmatch games, once there's a single player left, the minigame can be considered finished (because there's no one left to kill/get killed by). So if you want to stop the minigame early, you can use the `Check_LMS` function:
 ```c
@@ -225,6 +226,14 @@ If for some reason you want players to win if they die, then set the global vari
 
 
 ## Observers
+If you want people to be able to observe the minigame after they died, you can do so by placing an `Aiming Camera` actor in the map with a specific TID. Afterwards, call the `Add_Observer` function, supplying the TID of this camera as the first argument of the function. If you want more cameras, place more actors and make more consecutive calls of the `Add_Observer` function. The order of the cameras will be in the order of the `Add_Observer` function calls.
+
+:warning: DoomWare supports 8 cameras per minigame. If you need more cameras than that, then increment the value of the `NUMOBSERVERS` macro.
+
+If your minigame requires that players watch through a camera at all times (like sidescrolling minigames), you can forcefully make people view the camera by calling the `Force_Observe` function, with the first argument being the `PlayerNumber()` of the player to look at the camera. For this function to work, the camera needs to be added to the observers list beforehand!
+
+:warning: Because solo play disables the observer camera system (since there's no other players to observe once a player loses), minigames that require players to look through a camera to play must have the `round_forceobservers` global variable set to `true`. If this is missing, the camera will not be used during solo play, which will probably break the minigame.
+
 
 ## Morphing Players
 
@@ -235,6 +244,8 @@ If for some reason you want players to win if they die, then set the global vari
 :warning: Also, if you changed the value of `DEBUG_GAME`, make sure you change it back to `-1` before shipping your final product!
 
 ## Other Useful Notes
+* CLIENT scripts are called one tick after SERVER scripts.
+* Be careful with TID's and Sector ID's
 * TID_PLAYER
 * Freezing players
 * minigame_fragpoints
