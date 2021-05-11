@@ -10,6 +10,7 @@
 [Morphing Players](#morphing-players)  
 [Wacky Mods](#wacky-mods)  
 [Cleaning up after a minigame ends](#cleaning-up-after-a-minigame-ends)  
+[Other Important Notes](#other-important-notes)  
 [10 Commandments for good minigame design](#10-commandments-for-good-minigame-design)  
 
 
@@ -190,6 +191,8 @@ Script "DoomWare_Server_Minigame101" (void)
 ## Cleaning up after a minigame ends
 
 :warning: Also, if you changed the value of `DEBUG_GAME`, make sure you change it back to `-1` before shipping your final product!
+
+## Other Important Notes
 
 ## 10 Commandments for good minigame design
 These are Buu342's rules when making minigames for DoomWare. You don't need to follow them, but I would recommend you trust my personal experience with playtesting this WAD with many people over the course of its 5+ year development.
