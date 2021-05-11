@@ -27,7 +27,7 @@
 # DoomWare Modding
  [DoomWare API](DoomWare-API)
 
- [Step by Step new Minigame Tutorial](Step-by-Step-new-Minigame-Tutorial)
+ [Step by Step New Minigame Tutorial](Step-by-Step-New-Minigame-Tutorial)
 
 
 # Other
