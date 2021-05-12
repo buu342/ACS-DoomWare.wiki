@@ -4,13 +4,14 @@
 The following contains a list of scripts and functions which you can use to assist you during the development of new minigames for DoomWare
 
 <details><summary><b>Minigame Functions</b></summary>
+The following functions are to be used to handle basic Minigame logic.
 
-| Name                            | Type   | Arguments    | Return | Description |
-|---------------------------------|--------|--------------|--------|-------------|
-| DoomWare_Server_GameWait        | Script | **int** time | -      | |
-| DoomWare_Server_TeleportPlayers | Script | **int** tid<br />**bool** telesector<br />**bool** fog | - | |
-| DoomWare_Server_TeleportSingle  | Script | **int** plynum<br />**int** destination | - | |
-| DoomWare_Server_ReturnPlayers   | Script | **int** fog  | -      | |
+| Name                            | Type   | Arguments     | Return | Description |
+|---------------------------------|--------|---------------|--------|-------------|
+| DoomWare_Server_GameWait        | Script | **int** time  | -      | Sets the minigame timer to `time`.|
+| DoomWare_Server_TeleportPlayers | Script | **int** tid<br />**bool** telesector<br />**bool** fog | - | Teleports all the players to `tid`.<br />If `telesector` is enabled, the [TeleportInSector](https://zdoom.org/wiki/TeleportInSector) method will be used. Otherwise, players will be teleported to individual TID's.<br />Enabling `fog` will enable the teleport effect+sound  |
+| DoomWare_Server_TeleportSingle  | Script | **int** plynum<br />**int** destination | - | Teleports a player with PlayerNumber `plynum` to the destination with ThingID `destination` |
+| DoomWare_Server_ReturnPlayers   | Script | **bool** fog  | -     | Returns all teleported players back to the main lobby.<br />If `fog` is enabled, then a teleport effect+sound will be emitted. |
 </details>
 
 <details><summary><b>Player Manipulation</b></summary>
@@ -68,6 +69,8 @@ The following contains a list of scripts and functions which you can use to assi
 
 ## Global Variables
 The following contains a list of global variables which you can modify during the execution of your minigame.
+
+TODO
 
 
 ## Internal Functions and Scripts
@@ -190,3 +193,5 @@ This section contains a list of internal functions and scripts used by DoomWare.
 
 ## Internal Global Variables
 This section contains a list of internal global variables used by DoomWare. Modifying these variables during gameplay can cause problems with the gamemode, therefore they should be treated as **READ ONLY**.
+
+TODO
