@@ -1,92 +1,192 @@
+## Table of Contents
+
 ## Scripts and Functions
 The following contains a list of scripts and functions which you can use to assist you during the development of new minigames for DoomWare
 
-### Player Related
-| Name                            | Type | Arguments | Return | Description |
-|---------------------------------|------|-----------|--------|-------------|
-| Player_Win                      | | | | |
-| Player_Lose                     | | | | |
-| Player_SavePosition             | | | | |
-| Player_InvalidatePosition       | | | | |
-| Check_LMS                       | | | | |
-| Check_LMS_MVMTie                | | | | |
-| DoomWare_Server_GameWait        | | | | |
-| DoomWare_Server_TeleportPlayers | | | | |
-| DoomWare_Server_TeleportSingle  | | | | |
-| DoomWare_Server_ReturnPlayers   | | | | |
-| Add_Observer                    | | | | |
-| Force_Observe                   | | | | |
-| Check_Player_Won                | | | | |
-| Check_Player_Lost               | | | | |
-| Give_Achievement                | | | | |
-| Player_Morph                    | | | | |
-| Player_FreezeTotally            | | | | |
-| Player_UnFreezeTotally          | | | | |
-| Calc_Speed                      | | | | |
-| Distance                        | | | | |
-| Check_WonRoundItem              | | | | |
-| Check_FailRoundItem             | | | | |
-| Max                             | | | | |
-| AToI                            | | | | |
-| DoomWare_Entity_MarkCleanup     | | | | |
+<details><summary><b>Minigame Functions</b></summary>
+
+| Name                            | Type   | Arguments    | Return | Description |
+|---------------------------------|--------|--------------|--------|-------------|
+| DoomWare_Server_GameWait        | Script | **int** time | -      | |
+| DoomWare_Server_TeleportPlayers | Script | **int** tid<br />**bool** telesector<br />**bool** fog | - | |
+| DoomWare_Server_TeleportSingle  | Script | **int** plynum<br />**int** destination | - | |
+| DoomWare_Server_ReturnPlayers   | Script | **int** fog  | -      | |
+</details>
+
+<details><summary><b>Player Manipulation</b></summary>
+
+| Name                            | Type     | Arguments | Return | Description |
+|---------------------------------|----------|-----------|--------|-------------|
+| Player_Win                      | Function | | | |
+| Player_Lose                     | Function | | | |
+| Player_SavePosition             | Function | | | |
+| Player_InvalidatePosition       | Function | | | |
+| Player_Morph                    | Function | | | |
+| Player_FreezeTotally            | Function | | | |
+| Player_UnFreezeTotally          | Function | | | |
+| Give_Achievement                | Function | | | |
+</details>
+
+<details><summary><b>Information</b></summary>
+
+| Name                            | Type     | Arguments | Return | Description |
+|---------------------------------|----------|-----------|--------|-------------|
+| Check_LMS                       | Function | | | |
+| Check_LMS_MVMTie                | Function | | | |
+| Check_Player_Won                | Function | | | |
+| Check_Player_Lost               | Function | | | |
+| Check_WonRoundItem              | Function | | | |
+| Check_FailRoundItem             | Function | | | |
+</details>
+
+<details><summary><b>Observer System</b></summary>
+
+| Name                            | Type     | Arguments | Return | Description |
+|---------------------------------|----------|-----------|--------|-------------|
+| Add_Observer                    | Function | | | |
+| Force_Observe                   | Function | | | |
+</details>
+
+<details><summary><b>Miscellaneous</b></summary>
+
+| Name                            | Type     | Arguments | Return | Description |
+|---------------------------------|----------|-----------|--------|-------------|
+| Calc_Speed                      | Function | | | |
+| Distance                        | Function | | | |
+| Max                             | Function | | | |
+| AToI                            | Function | | | |
+</details>
+
+<details><summary><b>DECORATE</b></summary>
+
+| Name                            | Type   | Arguments | Return | Description |
+|---------------------------------|--------|-----------|--------|-------------|
+| DoomWare_Entity_MarkCleanup     | Script | | | |
+| DoomWare_Entity_CheckCleanup    | Script | | | |
+</details>
+
 
 ## Global Variables
 The following contains a list of global variables which you can modify during the execution of your minigame.
 
+
 ## Internal Functions and Scripts
 This section contains a list of internal functions and scripts used by DoomWare. You should have very little reason to use them, but they're here for documentation's sake.
 
-| Name                                 | Type | Arguments | Return | Description |
-|--------------------------------------|------|-----------|--------|-------------|
-| DoomWare_Server_Boot                 | | | | |
-| DoomWare_Client_Join                 | | | | |
-| DoomWare_Server_Initialize           | | | | |
-| DoomWare_Server_InitMap              | | | | |
-| DoomWare_Server_InitHints            | | | | |
-| SoloBanList                          | | | | |
-| DoomWare_Server_InitRounds           | | | | |
-| DoomWare_Server_InitHighscores       | | | | |
-| DoomWare_Server_Wackymod             | | | | |
-| DoomWare_Client_Initialize           | | | | |
-| Should_Speedup                       | | | | |
-| ShouldTieBreak                       | | | | |
-| Is_1v1_TieBreaker                    | | | | |
-| DoomWare_Server_GameLogic            | | | | |
-| No_MidRound_Array                    | | | | |
-| Player_SetWackymod                   | | | | |
-| DoomWare_Server_UpdateDB             | | | | |
-| DoomWare_Server_InitGlobals          | | | | |
-| DB_NetworkStats                      | | | | |
-| DoomWare_Server_SyncGlobals          | | | | |
-| Player_SetCVar                       | | | | |
-| Player_SetCVarString                 | | | | |
-| Player_SetCVarStringPacked           | | | | |
-| Pack_Global_Array                    | | | | |
-| Unpack_CVar_Array                    | | | | |
-| Unpack_CVar_Array_String             | | | | |
-| DoomWare_Client_Death                | | | | |
-| DoomWare_Client_Disconnect           | | | | |
-| DoomWare_Client_Respawn              | | | | |
-| DoomWare_Client_GameLogic            | | | | |
-| DoomWare_Client_DrawHUD              | | | | |
-| 257                                  | | | | |
-| DoomWare_Server_CalcHighscore        | | | | |
-| DoomWare_Client_DrawHighscore        | | | | |
-| DoomWare_Server_ClearObservers       | | | | |
-| 998                                  | | | | |
-| 999                                  | | | | |
-| DoomWare_Client_DrawMenu             | | | | |
-| Handle_Menu_Option                   | | | | |
-| Handle_Menu_Achievement              | | | | |
-| IsBetaTester                         | | | | |
-| DoomWare_Server_Hats                 | | | | |
-| DoomWare_WackyMod_DoubleJump         | | | | |
-| DoomWare_Entity_Cleanup              | | | | |
-| DoomWare_Entity_CheckCleanup         | | | | |
-| DoomWare_DoLightning                 | | | | |
-| DoomWare_AchievementLog              | | | | |
-| DoomWare_Entity_SetPlayerTranslation | | | | |
-| Load_PlayerDB                        | | | | |
+<details><summary><b>Server Logic</b></summary>
+
+| Name                                 | Type     | Arguments | Return | Description |
+|--------------------------------------|----------|-----------|--------|-------------|
+| DoomWare_Server_Boot                 |  Script  | | | |
+| DoomWare_Server_Initialize           |  Script  | | | |
+| DoomWare_Server_InitMap              |  Script  | | | |
+| DoomWare_Server_InitHints            |  Script  | | | |
+| SoloBanList                          | Function | | | |
+| DoomWare_Server_InitRounds           |  Script  | | | |
+| DoomWare_Server_InitHighscores       |  Script  | | | |
+| DoomWare_Server_InitGlobals          |  Script  | | | |
+| DoomWare_Server_GameLogic            |  Script  | | | |
+| DoomWare_Server_UpdateDB             |  Script  | | | |
+| DoomWare_Server_SyncGlobals          |  Script  | | | |
+</details>
+
+<details><summary><b>Client Logic</b></summary>
+
+| Name                                 | Type   | Arguments | Return | Description |
+|--------------------------------------|--------|-----------|--------|-------------|
+| DoomWare_Client_Join                 | Script | | | |
+| DoomWare_Client_Initialize           | Script | | | |
+| DoomWare_Client_Death                | Script | | | |
+| DoomWare_Client_Disconnect           | Script | | | |
+| DoomWare_Client_Respawn              | Script | | | |
+| DoomWare_Client_GameLogic            | Script | | | |
+| DoomWare_Client_DrawHUD              | Script | | | |
+</details>
+
+<details><summary><b>Checking Functions</b></summary>
+
+| Name                                 | Type     | Arguments | Return | Description |
+|--------------------------------------|----------|-----------|--------|-------------|
+| Should_Speedup                       | Function | | | |
+| ShouldTieBreak                       | Function | | | |
+| Is_1v1_TieBreaker                    | Function | | | |
+| No_MidRound_Array                    | Function | | | |
+</details>
+
+<details><summary><b>Wackymods</b></summary>
+
+| Name                                 | Type     | Arguments | Return | Description |
+|--------------------------------------|----------|-----------|--------|-------------|
+| DoomWare_Server_Wackymod             |  Script  | | | |
+| Player_SetWackymod                   | Function | | | |
+| DoomWare_WackyMod_DoubleJump         |  Script  | | | |
+</details>
+
+<details><summary><b>Data Networking</b></summary>
+
+| Name                                 | Type     | Arguments | Return | Description |
+|--------------------------------------|----------|-----------|--------|-------------|
+| Player_SetCVar                       | Function | | | |
+| Player_SetCVarString                 | Function | | | |
+| Player_SetCVarStringPacked           | Function | | | |
+| Pack_Global_Array                    | Function | | | |
+| Unpack_CVar_Array                    | Function | | | |
+| Unpack_CVar_Array_String             | Function | | | |
+</details>
+
+<details><summary><b>Database Handling</b></summary>
+
+| Name                                 | Type     | Arguments | Return | Description |
+|--------------------------------------|----------|-----------|--------|-------------|
+| DB_NetworkStats                      | Function | | | |
+| Load_PlayerDB                        | Function | | | |
+</details>
+
+<details><summary><b>Highscore Table</b></summary>
+
+| Name                                 | Type   | Arguments | Return | Description |
+|--------------------------------------|--------|-----------|--------|-------------|
+| 257                                  | Script | | | |
+| DoomWare_Server_CalcHighscore        | Script | | | |
+| DoomWare_Client_DrawHighscore        | Script | | | |
+</details>
+
+<details><summary><b>Observer System</b></summary>
+
+| Name                                 | Type   | Arguments | Return | Description |
+|--------------------------------------|--------|-----------|--------|-------------|
+| 988                                  | Script | | | |
+| DoomWare_Server_ClearObservers       | Script | | | |
+</details>
+
+<details><summary><b>DoomWare Menu</b></summary>
+
+| Name                                 | Type     | Arguments | Return | Description |
+|--------------------------------------|----------|-----------|--------|-------------|
+| 999                                  |  Script  | | | |
+| DoomWare_Client_DrawMenu             |  Script  | | | |
+| Handle_Menu_Option                   | Function | | | |
+| Handle_Menu_Achievement              | Function | | | |
+</details>
+
+<details><summary><b>Player Hats</b></summary>
+
+| Name                                 | Type     | Arguments | Return | Description |
+|--------------------------------------|----------|-----------|--------|-------------|
+| IsBetaTester                         | Function | | | |
+| DoomWare_Server_Hats                 |  Script  | | | |
+</details>
+
+<details><summary><b>Miscellaneous</b></summary>
+
+| Name                                 | Type   | Arguments | Return | Description |
+|--------------------------------------|--------|-----------|--------|-------------|
+| DoomWare_Entity_Cleanup              | Script | | | |
+| DoomWare_Entity_SetPlayerTranslation | Script | | | |
+| DoomWare_DoLightning                 | Script | | | |
+| DoomWare_AchievementLog              | Script | | | |
+</details>
+
 
 ## Internal Global Variables
 This section contains a list of internal global variables used by DoomWare. Modifying these variables during gameplay can cause problems with the gamemode, therefore they should be treated as **READ ONLY**.
