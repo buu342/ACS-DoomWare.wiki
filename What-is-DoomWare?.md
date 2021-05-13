@@ -1,1 +1,10 @@
-TODO
+DoomWare is a fast paced, competitive multiplayer WAD for Zandronum. Similar to Nintendo's [WarioWare](https://www.mariowiki.com/WarioWare_(series)) series, the player is thrust into an arena where they are faced with a random selection of minigames that test all sorts of skills. As the game progresses, the minigames get faster and harder. But the games themselves are not your only obstacles, as you're competing against other players for the high score.
+
+## Features
+* Over 100 minigames
+* Fully playable in singleplayer and multiplayer
+* 2 Team support
+* Wacky game modifiers
+* Stat tracking
+* Achievements
+* Fully documented source code and Wiki
