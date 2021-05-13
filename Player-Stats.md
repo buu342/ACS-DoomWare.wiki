@@ -8,7 +8,7 @@ DoomWare has player stat tracking built in. By default, DoomWare will only track
 * Bosses killed
 
 ## How to view stats
-A player can view their own stats, as well as the global stats, in the built in DoomWare Menu:
+A player can view their own stats and achievements, as well as the global stats, in the built in DoomWare Menu:
 
 ![image](https://raw.githubusercontent.com/buu342/ACS-DoomWare/master/wiki_assets/StatsMenu.png)
 
