@@ -4,7 +4,7 @@ DoomWare is easy to pickup, but hard to master! You will die, a lot, but so will
 
 ## Features
 * Over 100 minigames
-* Fully playable in singleplayer and multiplayer
+* Fully playable in singleplayer and multiplayer (up to 16 players)
 * 2 Team support
 * Wacky game modifiers
 * Stat tracking
