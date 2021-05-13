@@ -244,20 +244,21 @@ This section contains a list of internal global variables used by DoomWare. Modi
 
 The following global variables contain information about the gamemode's state.
 
-| Name                        | Type     | Description |
-|-----------------------------|----------|-------------|
-| game_score[MAXPLAYERS]      | **int**  | A list of each player's score. |
-| game_scoreteams[MAXTEAMS]   | **int**  | A list of each team's score. |
-| game_highscores[MAXPLAYERS] | **int**  | The global highscore table sorted by winner first. |
-| game_highnames[MAXPLAYERS]  | **int**  | The global highscore table of player names sorted by winner first. |
-| game_roundnum               | **int**  | A number containing the current round. |
-| game_status                 | **int**  | A number containing the status of the gamemode's logic, typically one of the `STATUS_` macros. |
-| game_speed                  | **int**  | A value that represents how fast the gamemode is going, ranging from 0 to `MAXSPEEDUPS`. |
-| game_over                   | **int**  | The reason the game ended, typically one of the `OVER_` macros. |
-| game_solo                   | **bool** | Is someone playing alone? |
-| game_wackymod               | **int**  | The currently active wacky modifier, usually one of the `WACKYMOD_` number macros. |
-| game_skin                   | **int**  | The currently active map seasonal skin, typically one of the `MAPSKIN_` macros. |
-| game_teams                  | **bool** | Whether a team game is happening. |
+| Name                            | Type     | Description |
+|---------------------------------|----------|-------------|
+| game_score[MAXPLAYERS]          | **int**  | A list of each player's score. |
+| game_scoreteams[MAXTEAMS]       | **int**  | A list of each team's score. |
+| game_extrascoreteams[MAXTEAMS+1]| **int**  | A list of each team's extra score (in case a team member disconnected). |
+| game_highscores[MAXPLAYERS]     | **int**  | The global highscore table sorted by winner first. |
+| game_highnames[MAXPLAYERS]      | **int**  | The global highscore table of player names sorted by winner first. |
+| game_roundnum                   | **int**  | A number containing the current round. |
+| game_status                     | **int**  | A number containing the status of the gamemode's logic, typically one of the `STATUS_` macros. |
+| game_speed                      | **int**  | A value that represents how fast the gamemode is going, ranging from 0 to `MAXSPEEDUPS`. |
+| game_over                       | **int**  | The reason the game ended, typically one of the `OVER_` macros. |
+| game_solo                       | **bool** | Is someone playing alone? |
+| game_wackymod                   | **int**  | The currently active wacky modifier, usually one of the `WACKYMOD_` number macros. |
+| game_skin                       | **int**  | The currently active map seasonal skin, typically one of the `MAPSKIN_` macros. |
+| game_teams                      | **bool** | Whether a team game is happening. |
 </details>
 
 <details><summary><b>Round State</b></summary>
