@@ -1,0 +1,1 @@
+Playing DoomWare is easy, as the only thing you need is the [latest DoomWare WAD](../releases). 
