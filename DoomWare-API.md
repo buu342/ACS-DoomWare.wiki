@@ -178,8 +178,8 @@ The following scripts are related to the DoomWare menu.
 |--------------------------|----------|-----------|--------|-------------|
 | 999                      |  Script  | -         | -      | Called when the player presses their observe minigame bind. |
 | DoomWare_Client_DrawMenu |  Script  | -         | -      | Draws the DoomWare menu for the activator. |
-| Handle_Menu_Option       | Function | **int** number<br />**str** command<br />**str** desc<br />**int** plynum<br />**int** mouse_x<br />**int** mouse_y<br />**int** w<br />**int** h | - | Handles the pressing of the menu option linked to the CVar `command`. |
-| Handle_Menu_Achievement  | Function | **int** achieve_data<br />**int** number<br />**str** name<br />**str** desc<br />**str** sprite<br />**int** plynum<br />**int** mouse_x<br />**int** mouse_y<br />**int** w<br />**int** h| - | Handles the drawing of the achievement with ID `number`. |
+| Handle_Menu_Option       | Function | **int** number<br />**str** command<br />**str** desc<br />**int** plynum<br />**int** mouse_x<br />**int** mouse_y<br />**int** w<br />**int** h | - | Handles drawing and clicking of the menu option linked to the CVar `command`.<br />`number` is the number of the option.<br />`desc` is the description of the CVar.<br />`plynum` is the PlayerNumber of the activator.<br />`mouse_x` and `mouse_y` is the mouse's X and Y position.<br />`w`and `h` is the button's size.|
+| Handle_Menu_Achievement  | Function | **int** achieve_data<br />**int** number<br />**str** name<br />**str** desc<br />**str** sprite<br />**int** plynum<br />**int** mouse_x<br />**int** mouse_y<br />**int** w<br />**int** h| - | Handles the drawing of the achievement with ID `number`.<br />`achieve_data` is the players' achievement bit field.<br />`name` and `desc` is the name and description of the achievement.<br />`sprite` is the achievement sprite lump name.<br />`plynum` is the PlayerNumber of the activator.<br />`mouse_x` and `mouse_y` is the mouse's X and Y position.<br />`w`and `h` is the button's size. |
 </details>
 
 <details><summary><b>Player Hats</b></summary>
