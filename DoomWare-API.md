@@ -1,35 +1,35 @@
 ## Table of Contents
-[Scripts and Functions](#scripts-and-functions)  
-- [Minigame Functions](#minigame-functions)
-- [Player Manipulation](#player-manipulation)
-- [Player Information](#player-information)
-- [Observer System](#observer-system)
-- [Miscellaneous](#miscellaneous)
-- [DECORATE](#decorate)
+[Scripts and Functions](#scripts-and-functions)
+* Minigame Functions
+* Player Manipulation
+* Player Information
+* Observer System
+* Miscellaneous
+* DECORATE
 
 [Global Variables](#global-variables)  
-- [Minigame Settings](#minigame-settings)
-- [Player Specific](#player-specific)
+* Minigame Settings
+* Player Specific
 
 [Internal Scripts and Functions](#internal-scripts-and-functions)  
-- [Server Logic](#server-logic)
-- [Client Logic](#client-logic)
-- [Checking Functions](#checking-functions)
-- [Wackymods](#wackymods)
-- [Data Networking](#data-networking)
-- [Database Handling](#database-handling)
-- [Highscore Table](#highscore-table)
-- [Observer System](#observer-system-1)
-- [DoomWare Menu](#doomware-menu)
-- [Player Hats](#player-hats)
-- [Miscellaneous](#miscellaneous-1)
+* Server Logic  
+* Client Logic  
+* Checking Functions  
+* Wackymods  
+* Data Networking
+* Database Handling
+* Highscore Table
+* Observer System
+* DoomWare Menu
+* Player Hats
+* Miscellaneous
 
 [Internal Global Variables](#internal-global-variables)  
-- [Gamemode State](#gamemode-state)
-- [Round State](#round-state)
-- [Minigame State](#minigame-state)
-- [Player Specific](#player-specific-1)
-- [Database](#database)
+* Gamemode State
+* Round State
+* Minigame State
+* Player Specific
+* Database
 
 ## Scripts and Functions
 The following contains a list of scripts and functions which you can use to assist you during the development of new minigames for DoomWare.
