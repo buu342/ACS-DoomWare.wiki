@@ -7,6 +7,7 @@ DoomWare is a fast paced, competitive multiplayer WAD for Zandronum. Similar to 
 * Wacky game modifiers
 * Stat tracking
 * Achievements
+* Seasonal map skins
 * Plenty of CVars for both players and servers
 * Fully documented source code and Wiki
 * Attempts at comedy
