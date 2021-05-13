@@ -74,7 +74,34 @@ The following scripts are solely used in DECORATE.
 ## Global Variables
 The following contains a list of global variables which you can modify during the execution of your minigame.
 
-TODO
+<details><summary><b>Minigame Settings</b></summary>
+These global variables should be used to modify minigame settings. Best used in a SERVER script and treated as **READ ONLY** on CLIENT scripts.
+
+| Name                   | Type     | Default | Description |
+|------------------------|----------|---------|-------------|
+| round_winifmid         | **bool** | `false` | Do players win if they're in the midround array? See [How a Minigame Works](Step-by-Step-New-Minigame-Tutorial#how-a-minigame-works) for more information. |
+| round_winifsuicide     | **bool** | `false` | Do players win by dying? |
+| round_noforceend       | **bool** | `false` | Should this game not end early if everyone won/lost? |
+| round_forceobservers   | **bool** | `false` | Does this game **require** observation (like sidescrolling games)? Used to ensure compatibility with solo play. |
+| minigame_wincondition1 | **int**  | `0`     | Generic variable for minigames. |
+| minigame_wincondition2 | **int**  | `0`     | Generic variable for minigames. |
+| minigame_wincondition3 | **int**  | `0`     | Generic variable for minigames. |
+| minigame_fragpoints    | **bool** | `false` | Can you get points for frags? |
+| minigame_invisiblehats | **bool** | `false` | Should this minigame hide the player hats? |
+</details>
+
+<details><summary><b>Player Specific</b></summary>
+These global variables are all arrays with a size of `MAXPLAYERS`, meaning they're specific per player, therefore should be used in a CLIENT script.
+
+| Name                  | Type    | Default        | Description |
+|-----------------------|---------|----------------|-------------|
+| minigame_instruction1 | **str** | `""`           | Instructions to display about the current minigame. |
+| minigame_instruction2 | **str** | `""`           | More instructions to display (best used for clarifying controls). |
+| minigame_instruction3 | **str** | `""`           | Even more instructions to display. |
+| player_answer1        | **int** | `0`            | A generic player variable for minigames. |
+| player_answer2[4]     | **int** | `{0, 0, 0, 0}` | A generic player variable for minigames, but can store more than one value. |
+| player_viewsprite     | **str** | `""`           | A sprite lump to display on the player's HUD, as if it were a fake weapon. |
+</details>
 
 ## Internal Functions and Scripts
 This section contains a list of internal functions and scripts used by DoomWare. You should have very little reason to use them, but they're here for documentation's sake.
