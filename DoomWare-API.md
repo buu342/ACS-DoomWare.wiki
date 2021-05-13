@@ -4,7 +4,7 @@
 The following contains a list of scripts and functions which you can use to assist you during the development of new minigames for DoomWare
 
 <details><summary><b>Minigame Functions</b></summary>
-The following functions are to be used to handle basic Minigame logic.
+The following scripts are to be used to handle basic Minigame logic.
 
 | Name                            | Type   | Arguments     | Return | Description |
 |---------------------------------|--------|---------------|--------|-------------|
@@ -15,6 +15,7 @@ The following functions are to be used to handle basic Minigame logic.
 </details>
 
 <details><summary><b>Player Manipulation</b></summary>
+The following functions are used to manipulate player states and abilities.
 
 | Name                            | Type     | Arguments | Return | Description |
 |---------------------------------|----------|-----------|--------|-------------|
@@ -28,7 +29,8 @@ The following functions are to be used to handle basic Minigame logic.
 | Give_Achievement                | Function | | | |
 </details>
 
-<details><summary><b>Information</b></summary>
+<details><summary><b>Player Information</b></summary>
+The following functions are used to retrieve information about players.
 
 | Name                            | Type     | Arguments | Return | Description |
 |---------------------------------|----------|-----------|--------|-------------|
@@ -41,6 +43,7 @@ The following functions are to be used to handle basic Minigame logic.
 </details>
 
 <details><summary><b>Observer System</b></summary>
+The following functions relate to the observer system
 
 | Name                            | Type     | Arguments | Return | Description |
 |---------------------------------|----------|-----------|--------|-------------|
@@ -49,6 +52,7 @@ The following functions are to be used to handle basic Minigame logic.
 </details>
 
 <details><summary><b>Miscellaneous</b></summary>
+The following functions don't fit in any other category, but can otherwise prove useful.
 
 | Name                            | Type     | Arguments | Return | Description |
 |---------------------------------|----------|-----------|--------|-------------|
@@ -59,41 +63,41 @@ The following functions are to be used to handle basic Minigame logic.
 </details>
 
 <details><summary><b>DECORATE</b></summary>
+The following scripts are solely used in DECORATE.
 
 | Name                            | Type   | Arguments | Return | Description |
 |---------------------------------|--------|-----------|--------|-------------|
-| DoomWare_Entity_MarkCleanup     | Script | | | |
-| DoomWare_Entity_CheckCleanup    | Script | | | |
+| DoomWare_Entity_MarkCleanup     | Script | | - | |
+| DoomWare_Entity_CheckCleanup    | Script | | - | |
 </details>
 
 
 ## Global Variables
 The following contains a list of global variables which you can modify during the execution of your minigame.
 
-TODO
-
 
 ## Internal Functions and Scripts
 This section contains a list of internal functions and scripts used by DoomWare. You should have very little reason to use them, but they're here for documentation's sake.
 
 <details><summary><b>Server Logic</b></summary>
+The following scripts and functions relate to the initialization of the gamemode, as well as the main gamemode logic.
 
 | Name                                 | Type     | Arguments | Return | Description |
 |--------------------------------------|----------|-----------|--------|-------------|
-| DoomWare_Server_Boot                 |  Script  | | | |
-| DoomWare_Server_Initialize           |  Script  | | | |
-| DoomWare_Server_InitMap              |  Script  | | | |
-| DoomWare_Server_InitHints            |  Script  | | | |
+| DoomWare_Server_Boot                 |  Script  | | - | |
+| DoomWare_Server_Initialize           |  Script  | | - | |
+| DoomWare_Server_InitMap              |  Script  | | - | |
+| DoomWare_Server_InitHints            |  Script  | | - | |
 | SoloBanList                          | Function | | | |
-| DoomWare_Server_InitRounds           |  Script  | | | |
-| DoomWare_Server_InitHighscores       |  Script  | | | |
-| DoomWare_Server_InitGlobals          |  Script  | | | |
-| DoomWare_Server_GameLogic            |  Script  | | | |
-| DoomWare_Server_UpdateDB             |  Script  | | | |
-| DoomWare_Server_SyncGlobals          |  Script  | | | |
+| DoomWare_Server_InitRounds           |  Script  | | - | |
+| DoomWare_Server_InitHighscores       |  Script  | | - | |
+| DoomWare_Server_InitGlobals          |  Script  | | - | |
+| DoomWare_Server_GameLogic            |  Script  | | - | |
+| DoomWare_Server_SyncGlobals          |  Script  | | - | |
 </details>
 
 <details><summary><b>Client Logic</b></summary>
+The following scripts relate to the initialization of the player, as well as the main player gamemode logic.
 
 | Name                                 | Type   | Arguments | Return | Description |
 |--------------------------------------|--------|-----------|--------|-------------|
@@ -107,6 +111,7 @@ This section contains a list of internal functions and scripts used by DoomWare.
 </details>
 
 <details><summary><b>Checking Functions</b></summary>
+The following functions are used for checking various gamemode states
 
 | Name                                 | Type     | Arguments | Return | Description |
 |--------------------------------------|----------|-----------|--------|-------------|
@@ -117,6 +122,7 @@ This section contains a list of internal functions and scripts used by DoomWare.
 </details>
 
 <details><summary><b>Wackymods</b></summary>
+The following scripts and functions handle wacky modifier logic.
 
 | Name                                 | Type     | Arguments | Return | Description |
 |--------------------------------------|----------|-----------|--------|-------------|
@@ -126,6 +132,7 @@ This section contains a list of internal functions and scripts used by DoomWare.
 </details>
 
 <details><summary><b>Data Networking</b></summary>
+The following functions relate to the networking of global variables to CLIENTSIDE scripts.
 
 | Name                                 | Type     | Arguments | Return | Description |
 |--------------------------------------|----------|-----------|--------|-------------|
@@ -138,60 +145,65 @@ This section contains a list of internal functions and scripts used by DoomWare.
 </details>
 
 <details><summary><b>Database Handling</b></summary>
+The following scripts and functions relate to [player stat tracking](Player-Stats).
 
 | Name                                 | Type     | Arguments | Return | Description |
 |--------------------------------------|----------|-----------|--------|-------------|
+| DoomWare_Server_UpdateDB             |  Script  | | - | |
 | DB_NetworkStats                      | Function | | | |
 | Load_PlayerDB                        | Function | | | |
 </details>
 
 <details><summary><b>Highscore Table</b></summary>
+The following scripts handle the highscore table.
 
 | Name                                 | Type   | Arguments | Return | Description |
 |--------------------------------------|--------|-----------|--------|-------------|
-| 257                                  | Script | | | |
-| DoomWare_Server_CalcHighscore        | Script | | | |
-| DoomWare_Client_DrawHighscore        | Script | | | |
+| 257                                  | Script | | - | |
+| DoomWare_Server_CalcHighscore        | Script | | - | |
+| DoomWare_Client_DrawHighscore        | Script | | - | |
 </details>
 
 <details><summary><b>Observer System</b></summary>
+The following scripts handle the observer system.
 
 | Name                                 | Type   | Arguments | Return | Description |
 |--------------------------------------|--------|-----------|--------|-------------|
-| 988                                  | Script | | | |
-| DoomWare_Server_ClearObservers       | Script | | | |
+| 988                                  | Script | | - | |
+| DoomWare_Server_ClearObservers       | Script | | - | |
 </details>
 
 <details><summary><b>DoomWare Menu</b></summary>
+The following scripts are related to the DoomWare menu.
 
 | Name                                 | Type     | Arguments | Return | Description |
 |--------------------------------------|----------|-----------|--------|-------------|
-| 999                                  |  Script  | | | |
-| DoomWare_Client_DrawMenu             |  Script  | | | |
+| 999                                  |  Script  | | - | |
+| DoomWare_Client_DrawMenu             |  Script  | | - | |
 | Handle_Menu_Option                   | Function | | | |
 | Handle_Menu_Achievement              | Function | | | |
 </details>
 
 <details><summary><b>Player Hats</b></summary>
+The following scripts and functions handle player hats.
 
 | Name                                 | Type     | Arguments | Return | Description |
 |--------------------------------------|----------|-----------|--------|-------------|
 | IsBetaTester                         | Function | | | |
-| DoomWare_Server_Hats                 |  Script  | | | |
+| DoomWare_Server_Hats                 |  Script  | | - | |
 </details>
 
 <details><summary><b>Miscellaneous</b></summary>
+The following scripts did not fit into any other category, but are used in some way by the gamemode.
 
 | Name                                 | Type   | Arguments | Return | Description |
 |--------------------------------------|--------|-----------|--------|-------------|
-| DoomWare_Entity_Cleanup              | Script | | | |
-| DoomWare_Entity_SetPlayerTranslation | Script | | | |
-| DoomWare_DoLightning                 | Script | | | |
-| DoomWare_AchievementLog              | Script | | | |
+| DoomWare_Entity_Cleanup              | Script | | - | |
+| DoomWare_Entity_SetPlayerTranslation | Script | | - | |
+| DoomWare_DoLightning                 | Script | | - | |
+| DoomWare_AchievementLog              | Script | | - | |
 </details>
 
 
 ## Internal Global Variables
 This section contains a list of internal global variables used by DoomWare. Modifying these variables during gameplay can cause problems with the gamemode, therefore they should be treated as **READ ONLY**.
-
-TODO
