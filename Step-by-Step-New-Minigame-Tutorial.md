@@ -24,7 +24,7 @@
 ## How a minigame works
 DoomWare uses three main "threads" to handle the game logic. These threads are essentially three ACS scripts which are always running in the background:
 * A purely CLIENTSIDE script, which handles the actual drawing of HUD elements. You will probably never need to touch these.
-* A CLIENT script, which runs an individual copy for each player, where said player is the activator of the script. These scripts are best used for things which are going to affect a player individually.
+* A CLIENT script, which runs an individual copy for each player, where said player is the activator of the script. These scripts are best used for things which are going to affect a player individually, as you have easy access to the [PlayerNumber()](https://zdoom.org/wiki/PlayerNumber) function.
 * A SERVER script, which has no activator and typically handles things which affect all players and/or the map.
 
 When a minigame starts, every player in the game is placed in a global array called `player_midround[]`. Players have two ways of winning minigames, either they:
