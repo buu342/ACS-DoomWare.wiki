@@ -75,6 +75,7 @@ The following scripts are solely used in DECORATE.
 The following contains a list of global variables which you can modify during the execution of your minigame.
 
 <details><summary><b>Minigame Settings</b></summary>
+
 These global variables should be used to modify minigame settings. Best used in a SERVER script and treated as **READ ONLY** on CLIENT scripts.
 
 | Name                   | Type     | Default | Description |
@@ -91,6 +92,7 @@ These global variables should be used to modify minigame settings. Best used in 
 </details>
 
 <details><summary><b>Player Specific</b></summary>
+
 These global variables are all arrays with a size of `MAXPLAYERS`, meaning they're specific per player, therefore should be used in a CLIENT script.
 
 | Name                  | Type    | Default        | Description |
@@ -231,6 +233,90 @@ The following scripts did not fit into any other category, but are used in some 
 
 
 ## Internal Global Variables
-This section contains a list of internal global variables used by DoomWare. Modifying these variables during gameplay can cause problems with the gamemode, therefore they should be treated as **READ ONLY**.
+This section contains a list of internal global variables used by DoomWare. Modifying these variables during gameplay can cause undefined behaviour, therefore they should be treated as **READ ONLY**.
 
-TODO
+<details><summary><b>Gamemode State</b></summary>
+
+The following global variables contain information about the gamemode's state.
+
+| Name                        | Type     | Description |
+|-----------------------------|----------|-------------|
+| game_score[MAXPLAYERS]      | **int**  | A list of each player's score. |
+| game_scoreteams[MAXTEAMS]   | **int**  | A list of each team's score. |
+| game_highscores[MAXPLAYERS] | **int**  | The global highscore table sorted by winner first. |
+| game_highnames[MAXPLAYERS]  | **int**  | The global highscore table of player names sorted by winner first. |
+| game_roundnum               | **int**  | A number containing the current round. |
+| game_status                 | **int**  | A number containing the status of the gamemode's logic, typically one of the `STATUS_` macros. |
+| game_speed                  | **int**  | A value that represents how fast the gamemode is going, ranging from 0 to `MAXSPEEDUPS`. |
+| game_over                   | **int**  | The reason the game ended, typically one of the `OVER_` macros. |
+| game_solo                   | **bool** | Is someone playing alone? |
+| game_wackymod               | **int**  | The currently active wacky modifier, usually one of the `WACKYMOD_` number macros. |
+| game_skin                   | **int**  | The currently active map seasonal skin, typically one of the `MAPSKIN_` macros. |
+| game_teams                  | **bool** | Whether a team game is happening. |
+
+</details>
+
+<details><summary><b>Round State</b></summary>
+
+The following global variables contain information about the current round's state.
+
+| Name                          | Type     | Description |
+|-------------------------------|----------|-------------|
+| round_current[MAXROUNDS]      | **int**  | An array containing a list of all minigames to be played/that have been played. |
+| round_hints[MAXSPEEDUPS]      | **str**  | An array containing a list of all hints to be/that have been displayed. |
+| round_tiebreaker              | **int**  | The number value of the tiebreaker round are we playing. |
+| round_is1vmtiebreaker         | **bool** | Are we playing a 1VM Tiebreaker round? |
+| round_observers[NUMOBSERVERS] | **int**  | An array containing all the possible observer TID's. |
+
+</details>
+
+<details><summary><b>Minigame State</b></summary>
+
+The following global variables contain information about the current minigame's state.
+
+| Name                | Type     | Description |
+|---------------------|----------|-------------|
+| minigame_timer      | **str**  | The current minigame time, or either `TIMER_OFF` or `TIMER_EARLY`. |
+| minigame_canmove    | **bool** | Used to signal that players can move in tiebreaker rounds. |
+| minigame_canobserve | **bool** | Whether players can observe this minigame. |
+
+</details>
+
+<details><summary><b>Player Specific</b></summary>
+
+These global variables are all arrays with a size of `MAXPLAYERS`, meaning they're specific per player.
+
+| Name                  | Type     | Description |
+|-----------------------|----------|-------------|
+| player_wonround       | **bool** | Players put here have won the round. |
+| player_lostround      | **bool** | Players in here have lost the round. |
+| player_midround       | **bool** | All players are put in here at the start of each round. |
+| player_viewingscore   | **bool** | List of players looking at the highscore. |
+| player_viewingmenu    | **bool** | List of players looking at the DoomWare Menu. |
+| player_musicwaiting   | **bool** | List of whether players are hearing the waiting/speedup music. |
+| player_musicwinlose   | **bool** | List of whether players are hearing the win/lose music. |
+| player_musicgameover  | **bool** | List of whether players are hearing the game over music. |
+| player_observe        | **int**  | List of what camera players are observing. |
+| player_frozen         | **bool** | List of what players have APROP_TOTALLYFROZEN. |
+| player_haswackyscript | **bool** | List of what players that have a wackymod script running. |
+| player_position[3]    | **int**  | List player's XYZ pos before a minigame starts. |
+| player_teleporter     | **int**  | Helper array to keep track of randomized player spawns. |
+| player_frags          | **int**  | List of each player's frags. |
+
+</details>
+
+<details><summary><b>Database</b></summary>
+
+The following global variables are all arrays with a size of `MAXPLAYERS`, which store player stats.
+
+| Name           | Type    | Description |
+|----------------|---------|-------------|
+| data_points    | **int** | List of points each player has received in total |
+| data_wins      | **int** | List of wins each player has achieved in total |
+| data_deaths    | **int** | List of deaths each player suffered in total |
+| data_1ups      | **int** | List of 1Ups each player got in total |
+| data_role      | **int** | List of each player's role |
+| data_achieve   | **int** | Bit field each player's achievements |
+| data_bosskills | **int** | List of each player's boss kills |
+
+</details>
