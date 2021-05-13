@@ -17,58 +17,57 @@ The following scripts are to be used to handle basic minigame logic.
 <details><summary><b>Player Manipulation</b></summary>
 The following functions are used to manipulate player states and abilities.
 
-| Name                            | Type     | Arguments      | Return | Description |
-|---------------------------------|----------|----------------|--------|-------------|
-| Player_Win                      | Function | **int** plynum | -      | Makes the player with PlayerNumber `plynum` win the current minigame. |
-| Player_Lose                     | Function | **int** plynum<br />**bool** silent | - | Makes the player with PlayerNumber `plynum` lose the current minigame. |
-| Player_SavePosition             | Function | **int** plynum | -      | Saves the position of the player with PlayerNumber `plynum` (Used internally by `DoomWare_Server_TeleportPlayers`). |
-| Player_InvalidatePosition       | Function | **int** plynum | -      | Clears the stored position of the player with PlayerNumber `plynum`. |
-| Player_Morph                    | Function | **int** plynum<br />**str** class | - | Morphs the player with PlayerNumber `plynum` into the actor `class`. |
-| Player_FreezeTotally            | Function | **int** who    | -      | Freezes the player totally. Set `who` to 1 to affect all players, or 0 to affect the activator. |
-| Player_UnFreezeTotally          | Function | **int** who    | -      | Unfreezes the player totally. Set `who` to 1 to affect all players, or 0 to affect the activator. |
-| Give_Achievement                | Function | **int** plynum<br />**int** achievement | - | Gives the player with PlayerNumber `plynum` the achievement with id `achievement`.|
+| Name                      | Type     | Arguments      | Return | Description |
+|---------------------------|----------|----------------|--------|-------------|
+| Player_Win                | Function | **int** plynum | -      | Makes the player with PlayerNumber `plynum` win the current minigame. |
+| Player_Lose               | Function | **int** plynum<br />**bool** silent | - | Makes the player with PlayerNumber `plynum` lose the current minigame. |
+| Player_SavePosition       | Function | **int** plynum | -      | Saves the position of the player with PlayerNumber `plynum` (Used internally by `DoomWare_Server_TeleportPlayers`). |
+| Player_InvalidatePosition | Function | **int** plynum | -      | Clears the stored position of the player with PlayerNumber `plynum`. |
+| Player_Morph              | Function | **int** plynum<br />**str** class | - | Morphs the player with PlayerNumber `plynum` into the actor `class`. |
+| Player_FreezeTotally      | Function | **int** who    | -      | Freezes the player totally. Set `who` to 1 to affect all players, or 0 to affect the activator. |
+| Player_UnFreezeTotally    | Function | **int** who    | -      | Unfreezes the player totally. Set `who` to 1 to affect all players, or 0 to affect the activator. |
+| Give_Achievement          | Function | **int** plynum<br />**int** achievement | - | Gives the player with PlayerNumber `plynum` the achievement with id `achievement`.|
 </details>
 
 <details><summary><b>Player Information</b></summary>
 The following functions are used to retrieve information about players.
 
-| Name                            | Type     | Arguments | Return | Description |
-|---------------------------------|----------|-----------|--------|-------------|
-| Check_LMS                       | Function | | | |
-| Check_LMS_MVMTie                | Function | | | |
-| Check_Player_Won                | Function | | | |
-| Check_Player_Lost               | Function | | | |
-| Check_WonRoundItem              | Function | | | |
-| Check_FailRoundItem             | Function | | | |
+| Name                | Type     | Arguments      | Return   | Description |
+|---------------------|----------|----------------|----------|-------------|
+| Check_LMS           | Function | -              | -        | Iterates through all players and checks if there is only one last man standing. If so, automtically calls `Player_Win` on them. |
+| Check_WonRoundItem  | Function | -              | -        | Iterates through all players and calls `Player_Win` on the ones who have `"WonRoundItem"` in their inventory. |
+| Check_FailRoundItem | Function | -              | -        | Iterates through all players and calls `Player_Lose` on the ones who have `"FailRoundItem"` in their inventory. |
+| Check_Player_Won    | Function | **int** plynum | **bool** | Checks if the player with PlayerNumber `plynum` has won this round. |
+| Check_Player_Lost   | Function | **int** plynum | **bool** | Checks if the player with PlayerNumber `plynum` has lost this round. |
 </details>
 
 <details><summary><b>Observer System</b></summary>
 The following functions relate to the observer system
 
-| Name                            | Type     | Arguments | Return | Description |
-|---------------------------------|----------|-----------|--------|-------------|
-| Add_Observer                    | Function | | | |
-| Force_Observe                   | Function | | | |
+| Name          | Type     | Arguments      | Return | Description |
+|---------------|----------|----------------|--------|-------------|
+| Add_Observer  | Function | **int** TID    | -      | Adds a camera with ThingID `TID` to the observers list. |
+| Force_Observe | Function | **int** plynum | -      | Forces the player with PlayerNumber `plynum` to use the observers camera. At least one camera needs to be in the observers list for this to work! |
 </details>
 
 <details><summary><b>Miscellaneous</b></summary>
 The following functions don't fit in any other category, but can otherwise prove useful.
 
-| Name                            | Type     | Arguments | Return | Description |
-|---------------------------------|----------|-----------|--------|-------------|
-| Calc_Speed                      | Function | | | |
-| Distance                        | Function | | | |
-| Max                             | Function | | | |
-| AToI                            | Function | | | |
+| Name       | Type     | Arguments                      | Return  | Description |
+|------------|----------|--------------------------------|---------|-------------|
+| Calc_Speed | Function | **int** xvel<br />**int** yvel | **int** | Returns the speed from the given x and y velocities `xvel` & `yvel`. The returned value is in  **Fixed Point** format. |
+| Distance   | Function | **int** tid1<br />**int** tid2 | **int** | Returns the distance between the actor with `tid1` and `tid2` in **Fixed Point** format. |
+| Max        | Function | **int** a<br />**int** b       | **int** | Returns the largest number between `a` and `b` |
+| AToI       | Function | **str** s                      | **int** | Converts the string `s` to an integer. |
 </details>
 
 <details><summary><b>DECORATE</b></summary>
 The following scripts are solely used in DECORATE.
 
-| Name                            | Type   | Arguments | Return | Description |
-|---------------------------------|--------|-----------|--------|-------------|
-| DoomWare_Entity_MarkCleanup     | Script | | - | |
-| DoomWare_Entity_CheckCleanup    | Script | | - | |
+| Name                         | Type   | Arguments | Return | Description |
+|------------------------------|--------|-----------|--------|-------------|
+| DoomWare_Entity_MarkCleanup  | Script | -         | -      | Changes the calling entity's ThingID to TID_REMOVE |
+| DoomWare_Entity_CheckCleanup | Script | -         | -      | Checks if a minigame is ocurring, and if it isn't, it removes this entity. This is needed because sometimes the initial TID_REMOVE cleanup fails. |
 </details>
 
 
