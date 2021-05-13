@@ -1,2 +1,2 @@
-Here is a list of known bugs in DoomWare:
+Here is a list of known bugs in DoomWare:  
 * After the boss battle ends, the next game will be Deathmatch, regardless if the server was originally configured as Team Deathmatch. Therefore, the boss battle wacky modifier is disabled during team play.
