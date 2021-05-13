@@ -9,3 +9,8 @@ DoomWare is a fast paced, competitive multiplayer WAD for Zandronum. Similar to 
 * Achievements
 * Plenty of CVars for both players and servers
 * Fully documented source code and Wiki
+* Attempts at comedy
+* Lore so complex that it'll overwhelm even the most die-hard Kingdom Hearts fan
+* Great ways to lose friends
+* Internet memes and references to WADs older than the average internet user
+* Possible violations of the Geneva conventions
