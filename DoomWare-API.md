@@ -253,7 +253,6 @@ The following global variables contain information about the gamemode's state.
 | game_wackymod               | **int**  | The currently active wacky modifier, usually one of the `WACKYMOD_` number macros. |
 | game_skin                   | **int**  | The currently active map seasonal skin, typically one of the `MAPSKIN_` macros. |
 | game_teams                  | **bool** | Whether a team game is happening. |
-
 </details>
 
 <details><summary><b>Round State</b></summary>
@@ -267,7 +266,6 @@ The following global variables contain information about the current round's sta
 | round_tiebreaker              | **int**  | The number value of the tiebreaker round are we playing. |
 | round_is1vmtiebreaker         | **bool** | Are we playing a 1VM Tiebreaker round? |
 | round_observers[NUMOBSERVERS] | **int**  | An array containing all the possible observer TID's. |
-
 </details>
 
 <details><summary><b>Minigame State</b></summary>
@@ -279,7 +277,6 @@ The following global variables contain information about the current minigame's 
 | minigame_timer      | **str**  | The current minigame time, or either `TIMER_OFF` or `TIMER_EARLY`. |
 | minigame_canmove    | **bool** | Used to signal that players can move in tiebreaker rounds. |
 | minigame_canobserve | **bool** | Whether players can observe this minigame. |
-
 </details>
 
 <details><summary><b>Player Specific</b></summary>
@@ -297,12 +294,11 @@ These global variables are all arrays with a size of `MAXPLAYERS`, meaning they'
 | player_musicwinlose   | **bool** | List of whether players are hearing the win/lose music. |
 | player_musicgameover  | **bool** | List of whether players are hearing the game over music. |
 | player_observe        | **int**  | List of what camera players are observing. |
-| player_frozen         | **bool** | List of what players have APROP_TOTALLYFROZEN. |
+| player_frozen         | **bool** | List of what players have `APROP_TOTALLYFROZEN`. |
 | player_haswackyscript | **bool** | List of what players that have a wackymod script running. |
 | player_position[3]    | **int**  | List player's XYZ pos before a minigame starts. |
 | player_teleporter     | **int**  | Helper array to keep track of randomized player spawns. |
 | player_frags          | **int**  | List of each player's frags. |
-
 </details>
 
 <details><summary><b>Database</b></summary>
@@ -315,8 +311,7 @@ The following global variables are all arrays with a size of `MAXPLAYERS`, which
 | data_wins      | **int** | List of wins each player has achieved in total |
 | data_deaths    | **int** | List of deaths each player suffered in total |
 | data_1ups      | **int** | List of 1Ups each player got in total |
-| data_role      | **int** | List of each player's role |
+| data_role      | **int** | List of each player's role, typically one of the `ROLE_` macros. |
 | data_achieve   | **int** | Bit field each player's achievements |
 | data_bosskills | **int** | List of each player's boss kills |
-
 </details>
