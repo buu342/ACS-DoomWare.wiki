@@ -127,7 +127,7 @@ The following scripts and functions relate to the initialization of the gamemode
 | DoomWare_Server_InitWackymods  |  Script  | -         | -       | Initializes the wacky modifiers. |
 | DoomWare_Server_GameLogic      |  Script  | -         | -       | Main game logic "thread". |
 | DoomWare_Server_SyncGlobals    |  Script  | -         | -       | Global variable networking "thread". |
-| 18                             |  Script  | -         | **int** lineid<br />**int** angle | Makes the arena wall with ID `lineid` bounce players in the angle `angle`. |
+| 255                            |  Script  | -         | **int** lineid<br />**int** angle | Makes the arena wall with ID `lineid` bounce players in the angle `angle`. |
 </details>
 
 <details><summary><b>Client Logic</b></summary>
