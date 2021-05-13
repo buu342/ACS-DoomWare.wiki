@@ -4,7 +4,7 @@
 The following contains a list of scripts and functions which you can use to assist you during the development of new minigames for DoomWare
 
 <details><summary><b>Minigame Functions</b></summary>
-The following scripts are to be used to handle basic Minigame logic.
+The following scripts are to be used to handle basic minigame logic.
 
 | Name                            | Type   | Arguments     | Return | Description |
 |---------------------------------|--------|---------------|--------|-------------|
@@ -17,16 +17,16 @@ The following scripts are to be used to handle basic Minigame logic.
 <details><summary><b>Player Manipulation</b></summary>
 The following functions are used to manipulate player states and abilities.
 
-| Name                            | Type     | Arguments | Return | Description |
-|---------------------------------|----------|-----------|--------|-------------|
-| Player_Win                      | Function | | | |
-| Player_Lose                     | Function | | | |
-| Player_SavePosition             | Function | | | |
-| Player_InvalidatePosition       | Function | | | |
-| Player_Morph                    | Function | | | |
-| Player_FreezeTotally            | Function | | | |
-| Player_UnFreezeTotally          | Function | | | |
-| Give_Achievement                | Function | | | |
+| Name                            | Type     | Arguments      | Return | Description |
+|---------------------------------|----------|----------------|--------|-------------|
+| Player_Win                      | Function | **int** plynum | -      | Makes the player with PlayerNumber `plynum` win the current minigame. |
+| Player_Lose                     | Function | **int** plynum<br />**bool** silent | - | Makes the player with PlayerNumber `plynum` lose the current minigame. |
+| Player_SavePosition             | Function | **int** plynum | -      | Saves the position of the player with PlayerNumber `plynum` (Used internally by `DoomWare_Server_TeleportPlayers`). |
+| Player_InvalidatePosition       | Function | **int** plynum | -      | Clears the stored position of the player with PlayerNumber `plynum`. |
+| Player_Morph                    | Function | **int** plynum<br />**str** class | - | Morphs the player with PlayerNumber `plynum` into the actor `class`. |
+| Player_FreezeTotally            | Function | **int** who    | -      | Freezes the player totally. Set `who` to 1 to affect all players, or 0 to affect the activator. |
+| Player_UnFreezeTotally          | Function | **int** who    | -      | Unfreezes the player totally. Set `who` to 1 to affect all players, or 0 to affect the activator. |
+| Give_Achievement                | Function | **int** plynum<br />**int** achievement | - | Gives the player with PlayerNumber `plynum` the achievement with id `achievement`.|
 </details>
 
 <details><summary><b>Player Information</b></summary>
@@ -75,6 +75,7 @@ The following scripts are solely used in DECORATE.
 ## Global Variables
 The following contains a list of global variables which you can modify during the execution of your minigame.
 
+TODO
 
 ## Internal Functions and Scripts
 This section contains a list of internal functions and scripts used by DoomWare. You should have very little reason to use them, but they're here for documentation's sake.
@@ -207,3 +208,5 @@ The following scripts did not fit into any other category, but are used in some 
 
 ## Internal Global Variables
 This section contains a list of internal global variables used by DoomWare. Modifying these variables during gameplay can cause problems with the gamemode, therefore they should be treated as **READ ONLY**.
+
+TODO
