@@ -3,3 +3,4 @@ Here is a list of known bugs in DoomWare:
 * When playing with Teams, some small text saying the number of allies and enemies appears on the bottom of the screen, which blocks the view of the 
 wacky modifier text and/or the round timer. This text is built into Zandronum and there is no way to hide it.
 * The score shown at the end of the game is completely unrelated to each player's actual DoomWare score. There is sadly no way to modify the number of frags a player has in Zandronum...
+* The platforms on Reach the End (Void) don't reset on round end, due to being unable to modify heights with (or disable) `Floor_Waggle`.
