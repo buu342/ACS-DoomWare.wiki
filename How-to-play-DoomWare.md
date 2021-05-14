@@ -2,11 +2,11 @@ Playing DoomWare is easy, as the only thing you need is the [latest DoomWare WAD
 
 ## Controls
 DoomWare uses the default Doom controls, but it's highly recommended to have jumping and freelook enabled. There are also DoomWare specific binds, which can be modified in the ESC menu:
-| Bind             | Default Key |
-|------------------|-------------|
-| View Highscores  | I           |
-| Observe Minigame | O           |
-| DoomWare Menu    | P           |
+| Bind             | Default Key | Bind Name  |
+|------------------|-------------|------------|
+| View Highscores  | I           | +dwscores  |
+| Observe Minigame | O           | +dwobserve |
+| DoomWare Menu    | P           | +dwmenu    |
 
 
 ## Basic Mechanics
