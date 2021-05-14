@@ -14,8 +14,9 @@ Players start their potentially short life in the main lobby:
 
 <img src="https://raw.githubusercontent.com/buu342/ACS-DoomWare/master/wiki_assets/Lobby.png" width="400" height="225">
 
+The game starts proper once there are at least two players, or the game is initialized as a solo game.
 
-After a very small intermission, the next minigame starts, with the instructions presented on the center of the screen and (somtimes) a timer on the bottom. Players have a limited time to complete the task, being awarded with a single point upon successful completion. 
+After a very small intermission, the minigame starts, with the instructions presented on the center of the screen and (somtimes) a timer on the bottom. Players have a limited time to complete the task, being awarded with a single point upon successful completion. After another intermission, another minigame starts.
 
 Some minigames allow players to rack up more points by killing other players or by finding (sometimes hidden) 1UP mushrooms:
 
