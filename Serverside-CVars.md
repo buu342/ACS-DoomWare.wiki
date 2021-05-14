@@ -18,6 +18,6 @@ DoomWare supports the following serverside console commands for customizing your
 DoomWare also provides you with the following pukable scripts (called via the `pukename` console command):
 |Script Name|Arguments|Explanation|
 |-----------|---------|-----------|
-|DoomWare_Console_ListPlayers| |Lists all the players and their playernumbers|
-|DoomWare_Console_AssignRole|int plynum<br />int role |Assigns a player with a given playernumber a database role with number `role`. Don't use unless you know what you're doing|
-|DoomWare_Console_ForceEnd| |Forces a game to end|
+|DoomWare_Console_ListPlayers|-|Lists all the players and their playernumbers|
+|DoomWare_Console_AssignRole|**int** plynum<br />**int** role |Assigns a player with a given playernumber a database role with number `role`. Don't use unless you know what you're doing|
+|DoomWare_Console_ForceEnd|-|Forces a game to end|
