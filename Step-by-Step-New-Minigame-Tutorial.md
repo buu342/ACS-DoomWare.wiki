@@ -282,7 +282,7 @@ For the most part, any global variable that you changed does not need to be rese
 * Upon spawning/respawning, all players are assigned a TID with value `TID_PLAYER` plus their `PlayerNumber()`, so the first player will have TID with a value of `TID_PLAYER`, the second will have `TID_PLAYER+1`, etc...
 * If you need to freeze players totally, use the `Player_FreezeTotally()` function as opposed to `SetPlayerProperty` to ensure you don't break freezing when players are using the DoomWare Menu (among other things). Similarly, use `Player_UnFreezeTotally` to unfreeze them.
 * If you want your minigame to award 1ups for frags, set the global variable `minigame_fragpoints` to `true`.
-* Because DoomWare features Solo play, deathmatch games are a bit awkward since they're not really playable. You can prevent these games from being available during solo play by adding them to the ban list string in the `SoloBanList()` function.
+* Because DoomWare features Solo play, deathmatch games are a bit awkward since they're not really playable. You can prevent these games from being available during solo play by adding them to the ban list string in the `BANNEDSOLOGAMES` macro.
 * The hats that appear above players (like who's in the lead) can sometimes block people's views. You can turn them invisible by setting the global variable `minigame_invisiblehats` to true.
 * You can use the `player_answer1[]` and `player_answer2[][]` global arrays to store data player data for minigames, which you can use to sync values between the SERVER and CLIENT scripts.
 * If you want to display a fake weapon sprite, you can do so by changing the value of the string array `player_viewsprite[]` to the lump name of the weapon sprite. 
