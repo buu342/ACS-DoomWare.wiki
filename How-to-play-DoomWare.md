@@ -1,4 +1,4 @@
-Playing DoomWare is easy, as the only thing you need is the [latest DoomWare WAD](../releases). You can play it in both singleplayer and in multiplayer, with the option of playing solo in multiplayer available as well. If you want to play in singleplayer, it is recommended you either use bots, or play in solo mode. If using solo mode, type `multiplayer` into the console to allow respawning, otherwise the game will reset upon death.
+Playing DoomWare is easy, as the only thing you need is the [latest DoomWare WAD](../releases). You can play it in both singleplayer and in multiplayer, with the option of playing solo in multiplayer available as well. If you want to play in singleplayer, it is recommended you either use bots, or play in solo mode. If using solo mode in singleplayer, type `multiplayer` into the console to allow respawning, otherwise the game will reset upon death (which is not the intended experience).
 
 ## Controls
 DoomWare uses the default Doom controls, but it's highly recommended to have jumping and freelook enabled. There are also DoomWare specific binds, which can be modified in the ESC menu:
