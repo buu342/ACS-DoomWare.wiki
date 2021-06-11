@@ -62,6 +62,7 @@ The following functions don't fit in any other category, but can otherwise prove
 | Calc_Speed | Function | **int** xvel<br />**int** yvel | **int** | Returns the speed from the given x and y velocities `xvel` & `yvel`. The returned value is in  **Fixed Point** format. |
 | Distance   | Function | **int** tid1<br />**int** tid2 | **int** | Returns the distance between the actor with `tid1` and `tid2` in **Fixed Point** format. |
 | Max        | Function | **int** a<br />**int** b       | **int** | Returns the largest number between `a` and `b`. |
+| Abs        | Function | **int** n                      | **int** | Returns the absolute value of `n`. |
 | AToI       | Function | **str** s                      | **int** | Converts the string `s` to an integer. |
 </details>
 
@@ -133,15 +134,16 @@ The following scripts and functions relate to the initialization of the gamemode
 <details><summary><b>Client Logic</b></summary>
 The following scripts relate to the initialization of the player, as well as the main player gamemode logic.
 
-| Name                       | Type   | Arguments    | Return | Description |
-|----------------------------|--------|--------------|--------|-------------|
-| DoomWare_Client_Join       | Script | -            | -      | Called when a player joins. Initializes the player and creates "threads". |
-| DoomWare_Client_Initialize | Script | -            | -      | Initializes variables related to the player. |
-| DoomWare_Client_Death      | Script | -            | -      | Called when a player dies. Awards or punishes the player during a minigame. |
-| DoomWare_Client_Disconnect | Script | **int** gone | -      | Called when the player with PlayerNumber `gone` leaves. Cleans up after them. |
-| DoomWare_Client_Respawn    | Script | -            | -      | Called when a player respawns. Clears their inventory, resets their TID, and performs other fixes. |
-| DoomWare_Client_GameLogic  | Script | -            | -      | Main client gamemode logic "thread". |
-| DoomWare_Client_DrawHUD    | Script | -            | -      | HUD drawing "thread". |
+| Name                          | Type   | Arguments    | Return | Description |
+|-------------------------------|--------|--------------|--------|-------------|
+| DoomWare_Client_Join          | Script | -            | -      | Called when a player joins. Initializes the player and creates "threads". |
+| DoomWare_Client_Initialize    | Script | -            | -      | Initializes variables related to the player. |
+| DoomWare_Client_InitializeMap | Script | -            | -      | Initializes parts of the map that only work CLIENTSIDE in Multiplayer. |
+| DoomWare_Client_Death         | Script | -            | -      | Called when a player dies. Awards or punishes the player during a minigame. |
+| DoomWare_Client_Disconnect    | Script | **int** gone | -      | Called when the player with PlayerNumber `gone` leaves. Cleans up after them. |
+| DoomWare_Client_Respawn       | Script | -            | -      | Called when a player respawns. Clears their inventory, resets their TID, and performs other fixes. |
+| DoomWare_Client_GameLogic     | Script | -            | -      | Main client gamemode logic "thread". |
+| DoomWare_Client_DrawHUD       | Script | -            | -      | HUD drawing "thread". |
 </details>
 
 <details><summary><b>Checking Functions</b></summary>
