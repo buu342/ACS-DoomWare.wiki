@@ -10,4 +10,5 @@ wacky modifier text and/or the round timer. This text is built into Zandronum an
 * Players taking a bit too long to teleport to an arena
 * The game detecting which weapon the player is equipping incorrectly
 * Sections of the map with custom Skyboxes bleeding and showing the normal skybox
+
 Among others
