@@ -17,7 +17,7 @@ If the Kamikazi is chasing you, lure him onto other players to get them killed.
 ## Credits
 **Created by:** Buu342  
 **Sprites:** Capitain Toenail (Inspired by the Beheaded Kamikazi from Serious Sam)  
-**Sound:** From a Trouble In Terrorist Town mod (Unsure of the original source of the sound)  
+**Sound:** A Jihad Bomb mod for Trouble In Terrorist Town (Unsure of the original source of the sound)  
 **Music:** Primary Colored Suicide Bombing Love Song - Ishii Yasushi
 <br><br>
 
