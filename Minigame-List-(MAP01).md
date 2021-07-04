@@ -1,4 +1,4 @@
-This page contains a full list of minigames currently available in DoomWare, with links to pages dedicated to the minigame.
+This page contains a full list of minigames currently available in DoomWare's MAP01, with links to pages dedicated to the minigame.
 
 | Internal Number | Minigame Name                                        | Alternative Minigame                                 |
 |-----------------|------------------------------------------------------|------------------------------------------------------|
