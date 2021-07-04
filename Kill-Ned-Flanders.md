@@ -18,7 +18,7 @@ Jump over all the Ned's and enter the small hole on the right, there's a 1UP her
 **Created by:** Buu342  
 **MAP:** Section inspired by MAP08 - Doom 2  
 **Sprites, Sounds, Textures** - Ultimate Simpsons Doom - Myk Friedman  
-**Music:** - MIDI version of Lum no Love Song (Used in MAP08 of Ultimate Simpsons Doom) - Myk Friedman. Original song by Urusei Yatsura  
+**Music:** - MIDI version of Lum no Love Song (Used in MAP08 of Ultimate Simpsons Doom) - Myk Friedman. Original song by Urusei Yatsura
 <br><br>
 
 ## Trivia/References
