@@ -17,7 +17,7 @@ Your "gun" is a really fast melee weapon. Use it to push other players into the 
 ## Credits
 **Created by:** Buu342  
 **Sprites, textures, etc...:** Corridor 7: Alien Isolation - Capstone Software  
-**Music:** Floor 01 - Corridor 7: Alien Isolation  
+**Music:** Floor 01 - Corridor 7: Alien Isolation
 <br><br>
 
 ## Trivia/References
