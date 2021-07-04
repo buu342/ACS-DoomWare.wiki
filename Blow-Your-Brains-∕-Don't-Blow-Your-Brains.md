@@ -7,7 +7,7 @@
 <br><br>
 
 ## Description
-If the game says so, end your miserable life by shooting.
+If the game says so, end your miserable life by shooting your pistol.
 <br><br>
 
 ## Tips and Tricks
