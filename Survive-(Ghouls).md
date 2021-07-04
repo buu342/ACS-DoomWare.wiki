@@ -20,4 +20,4 @@ The best strategy is to run to the edge of the arena and walk in circles. If oth
 <br><br>
 
 ## Trivia/References
-This is a reference to the 2007 Horror WAD [The Ghouls Forest 3](https://zdoom.org/wiki/The_Ghoul%27s_Forest_series)
+This is a reference to the 2007 Horror WAD [The Ghouls Forest 3](https://zdoom.org/wiki/The_Ghoul%27s_Forest_series).
