@@ -18,7 +18,7 @@ The green barrel, which spawns in the center, is a 1UP. Get it before anyone els
 **Created by:** Buu342  
 **Sprites and Sounds:** Hexen - Raven Software  
 **Widescreen weapon sprite edits:** Doorhenge  
-**Music:** - Congo Jungle Theme - Super Smash Bros 64  
+**Music:** - Congo Jungle Theme - Super Smash Bros 64
 <br><br>
 
 ## Trivia/References
