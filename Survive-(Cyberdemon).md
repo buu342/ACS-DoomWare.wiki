@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/buu342/ACS-DoomWare/master/wiki_assets/mg02.png" width="400" height="225">
+
 ## Information
 **Internal number:** 2  
 **Available in:** MAP01  
