@@ -7,16 +7,16 @@
 <br><br>
 
 ## Description
-1 to 3 Cyberdemons spawn in the main arena, with the number being dependent on the game's speed.
+The game will tell you to stop moving... Or not! If you don't do as the game says, you will die.
 <br><br>
 
 ## Tips and Tricks
-Circle strafe like mad. If you are being targeted by a Cyberdemon, try to lure his rockets onto other players to get them killed.
+At higher game speeds, the wording will try to trip you up! Focus on counting the negative words to figure out what the instructions are actually telling you.
 <br><br>
 
 ## Credits
 **Created by:** Buu342  
-**Music:** Cyberdemon - Doom 2016
+**Music:** Keep It Up - Mario Party 7
 <br><br>
 
 ## Trivia/References
