@@ -3,7 +3,7 @@ This page contains a full list of minigames currently available in DoomWare, wit
 | Internal Number | Minigame Name                                        | Alternative Minigame                                 |
 |-----------------|------------------------------------------------------|------------------------------------------------------|
 | 1               | [The Floor is Lava](The-Floor-∕-Air-is-Lava)         | [The Air is Lava](The-Floor-∕-Air-is-Lava)           |
-| 2               | [Survive (Cyberdemons)](Survive-(Cyberdemons))       |                                                      |
+| 2               | [Survive (Cyberdemon)](Survive-(Cyberdemon))         |                                                      |
 | 3               | [Survive (Forest)](Survive-(Forest))                 |                                                      |
 | 4               | [Survive (Archviles)](Survive-(Archviles))           |                                                      |
 | 5               | [Stop Moving](Stop-Moving)                           | [Don't Stop Moving](Stop-Moving)                     |
