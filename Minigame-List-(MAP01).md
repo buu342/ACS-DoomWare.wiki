@@ -4,9 +4,9 @@ This page contains a full list of minigames currently available in DoomWare's MA
 |-----------------|------------------------------------------------------|------------------------------------------------------|
 | 1               | [The Floor is Lava](The-Floor-∕-Air-is-Lava)         | [The Air is Lava](The-Floor-∕-Air-is-Lava)           |
 | 2               | [Survive (Cyberdemon)](Survive-(Cyberdemon))         |                                                      |
-| 3               | [Survive (Forest)](Survive-(Forest))                 |                                                      |
+| 3               | [Survive (Ghouls)](Survive-(Ghouls))                 |                                                      |
 | 4               | [Survive (Archviles)](Survive-(Archviles))           |                                                      |
-| 5               | [Stop Moving](Stop-Moving)                           | [Don't Stop Moving](Stop-Moving)                     |
+| 5               | [Stop Moving](Stop-Moving-∕-Don't-Stop-Moving)       | [Don't Stop Moving](Stop-Moving-∕-Don't-Stop-Moving) |
 | 6               | [Reach The End (Corridor 7)](Reach-End-C7)           |                                                      |
 | 7               | [Kill Ned Flanders](Kill-Ned-Flanders)               |                                                      |
 | 8               | [Destroy a Barrel](Destroy-a-Barrel)                 |                                                      |
