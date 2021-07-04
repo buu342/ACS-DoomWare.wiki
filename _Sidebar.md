@@ -14,13 +14,15 @@
  [Player Stats](Player-Stats)
 
 
-# Minigames
- [Minigame List](Minigame-List)
+# Minigames (MAP01)
+### MAP01
+ [Minigame List](Minigame-List-(MAP01))
 
- [1v1 TieBreakers List](1v1-TieBreakers-List)
+ [1v1 TieBreakers List](1v1-TieBreakers-List-(MAP01))
 
- [1vM TieBreakers List](1vM-TieBreakers-List)
+ [1vM TieBreakers List](1vM-TieBreakers-List-(MAP01))
 
+### Other
  [Wacky Modifiers List](Wacky-Modifiers-List)
 
 
