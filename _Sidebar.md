@@ -14,7 +14,7 @@
  [Player Stats](Player-Stats)
 
 
-# Minigames (MAP01)
+# Minigames
 ### MAP01
  [Minigame List](Minigame-List-(MAP01))
 
