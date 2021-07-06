@@ -60,7 +60,7 @@ The following functions don't fit in any other category, but can otherwise prove
 | Name       | Type     | Arguments                      | Return  | Description |
 |------------|----------|--------------------------------|---------|-------------|
 | Calc_Speed | Function | **int** xvel<br />**int** yvel | **int** | Returns the speed from the given x and y velocities `xvel` & `yvel`. The returned value is in  **Fixed Point** format. |
-| Distance   | Function | **int** tid1<br />**int** tid2 | **int** | Returns the distance between the actor with `tid1` and `tid2` in **Fixed Point** format. |
+| Distance   | Function | **int** tid1<br />**int** tid2 | **int** | Returns the distance between the actor with `tid1` and `tid2` as an integer. |
 | Max        | Function | **int** a<br />**int** b       | **int** | Returns the largest number between `a` and `b`. |
 | Abs        | Function | **int** n                      | **int** | Returns the absolute value of `n`. |
 | AToI       | Function | **str** s                      | **int** | Converts the string `s` to an integer. |
