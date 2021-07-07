@@ -78,7 +78,7 @@ This page contains a full list of minigames currently available in DoomWare's MA
 | 74              | [Reach the End (Eclipse)](Reach-the-End-(Eclipse))                |                                                      |
 | 75              | [Reach the End (Automap)](Reach-the-End-(Automap))                |                                                      |
 | 76              | [Score a Basket](Score-a-Basket)                                  |                                                      |
-| 77              | [Reach the End (Jumping Scroller)](Reach the End (Jumping Scroller)) |                                                   |
+| 77              | [Reach the End (Jumping Scroller)](Reach-the-End-(Jumping-Scroller)) |                                                   |
 | 78              | [Shoot the Apple Off the Imp's Head](Shoot-the-Apple-Off-the-Imp's-Head) |                                               |
 | 79              | [Shoot an Imp](Shoot-an-Imp)                                      |                                                      |
 | 80              | [Survive (Pyoro)](Survive-(Pyoro))                                |                                                      |
