@@ -74,7 +74,7 @@ This page contains a full list of minigames currently available in DoomWare's MA
 | 70              | [Eat Food](Eat-Food)                                              |                                                      |
 | 71              | [Catch a Pokémon](Catch-a-Pokémon)                                |                                                      |
 | 72              | [Survive (Disappearing Floor)](Survive-(Disappearing-Floor))      |                                                      |
-| 73              | [Mine an Ore](Mine an Ore)                                        |                                                      |
+| 73              | [Mine an Ore](Mine-an-Ore)                                        |                                                      |
 | 74              | [Reach the End (Eclipse)](Reach-the-End-(Eclipse))                |                                                      |
 | 75              | [Reach the End (Automap)](Reach-the-End-(Automap))                |                                                      |
 | 76              | [Score a Basket](Score-a-Basket)                                  |                                                      |
