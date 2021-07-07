@@ -14,8 +14,8 @@ This page contains a full list of minigames currently available in DoomWare's MA
 | 10              | [Survive (Kamikazi)](Survive-(Kamikazi))                          |                                                      |
 | 11              | [Survive (Super Shotguns)](Survive-(Super-Shotguns))              |                                                      |
 | 12              | [Blow Your Brains Out](Blow-Your-Brains-∕-Don't-Blow-Your-Brains) | [Don't Blow Your Brains Out](Blow-Your-Brains-∕-Don't-Blow-Your-Brains)            |
-| 13              |  |  |
-| 14              |  |  |
+| 13              | [Enter the Door](Enter-the-Door)                                  |                                                      |
+| 14              | [Meet the Worm](Meet-the-Worm)                                    |                                                      |
 | 15              |  |  |
 | 16              |  |  |
 | 17              |  |  |
