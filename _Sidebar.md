@@ -25,6 +25,8 @@
 ### Other
  [Wacky Modifiers List](Wacky-Modifiers-List)
 
+ [Speedup Hints List](Speedup-Hints-List)
+
 
 # DoomWare Modding
  [DoomWare API](DoomWare-API)
