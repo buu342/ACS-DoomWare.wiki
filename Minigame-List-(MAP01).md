@@ -93,7 +93,7 @@ This page contains a full list of minigames currently available in DoomWare's MA
 | 89              | [Abandon Ship](Abandon-Ship)                                      |                                                      |
 | 90              | [Survive (Captain Falcon)](Survive-(Captain-Falcon))              |                                                      |
 | 91              | [Reach the End (Golden Idol)](Reach-the-End-(Golden-Idol))        |                                                      |
-| 92              | [Pet Daisy :)](Pet-Daisy-:))                                      |                                                      |
+| 92              | [Pet Daisy :)](Pet-Daisy-%3A%29)                                  |                                                      |
 | 93              | [Choose a Port](Choose-a-Port)                                    |                                                      |
 | 94              | [Survive (Meteors)](Survive-(Meteors))                            |                                                      |
 | 95              | [Survive (F.E.A.R. Deathmatch)](Survive-(F.E.A.R.-Deathmatch))    |                                                      |
