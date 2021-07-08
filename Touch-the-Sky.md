@@ -7,7 +7,7 @@
 <br><br>
 
 ## Description
-Keep jumping until you touch the top of the skybox.
+Hit your jump button repeatedly until you touch the top of the skybox.
 <br><br>
 
 ## Tips and Tricks
