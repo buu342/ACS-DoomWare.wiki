@@ -13,3 +13,6 @@ A player can view their own stats and achievements, as well as the global stats,
 ![image](https://raw.githubusercontent.com/buu342/ACS-DoomWare/master/wiki_assets/StatsMenu.png)
 
 The global stats and top stats are only updated on the start of each game, for performance and networking reasons.
+
+## Achievements
+Along with player starts, DoomWare also features an achievement system. You can view your unlocked achievements in the same page of the menu as the stats. A full list of achievements is available [here](Achievements-List).
