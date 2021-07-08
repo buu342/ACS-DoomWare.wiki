@@ -16,7 +16,7 @@ None
 
 ## Credits
 **Created by:** Buu342  
-**Idea by:** Ichor
+**Idea by:** Ichor  
 **Music:** Underwater Level - Super Mario Bros
 <br><br>
 
