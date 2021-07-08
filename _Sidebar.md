@@ -25,6 +25,8 @@
 ### Other
  [Wacky Modifiers List](Wacky-Modifiers-List)
 
+ [Achievements List](Achievements-List)
+
  [Speedup Hints List](Speedup-Hints-List)
 
 
