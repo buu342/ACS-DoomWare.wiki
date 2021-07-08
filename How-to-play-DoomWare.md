@@ -32,7 +32,7 @@ DoomWare has its own point system, and while only the player with the highest sc
 
 
 ## Wacky Modifiers
-If you're lucky, at the start of a game, a wacky modifier will be rolled out. This modifier will change how all subsequent rounds in this game will play, potentially making it easier or harder for you to earn your sweet spot on the top of the scoreboard.
+If you're lucky, at the start of a game, a wacky modifier will be rolled out. This modifier will change how all subsequent rounds in this game will play, potentially making it easier or harder for you to earn your sweet spot on the top of the scoreboard. A full list of Wacky Modifiers is available [here](Wacky-Modifiers-List).
 
 
 ## Observing Minigames
@@ -45,3 +45,5 @@ DoomWare has a built in observer camera system, which allows you to spectate the
 DoomWare features a GUI menu that lets you learn more about the game, modify clientside options, and view your stats and achievements. The menu is opened on every player's first time playing DoomWare, and can be accessed at anytime by pressing your **DoomWare Menu** bind.
 
 <img src="https://raw.githubusercontent.com/buu342/ACS-DoomWare/master/wiki_assets/Menu.png">
+
+A full list of achievements is available [here](Achievements-List).
