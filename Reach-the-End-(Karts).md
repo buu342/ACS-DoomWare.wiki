@@ -16,8 +16,8 @@ There is a 1-Up mushroom on the left side, just before the slope at the start of
 
 ## Credits
 **Created by:** Buu342  
-**Sprites:** Kart taken from Super Mario Kart (SNES) - Nintendo
-**Kart Sounds:** Diddy Kong Racing - RareWare
+**Sprites:** Kart taken from Super Mario Kart (SNES) - Nintendo  
+**Kart Sounds:** Diddy Kong Racing - RareWare  
 **Music:** Ancient Lake - Diddy Kong Racing
 <br><br>
 
