@@ -45,5 +45,3 @@ DoomWare has a built in observer camera system, which allows you to spectate the
 DoomWare features a GUI menu that lets you learn more about the game, modify clientside options, and view your stats and achievements. The menu is opened on every player's first time playing DoomWare, and can be accessed at anytime by pressing your **DoomWare Menu** bind.
 
 <img src="https://raw.githubusercontent.com/buu342/ACS-DoomWare/master/wiki_assets/Menu.png">
-
-A full list of achievements is available [here](Achievements-List).
