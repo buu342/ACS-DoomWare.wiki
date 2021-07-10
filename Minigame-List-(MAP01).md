@@ -40,7 +40,7 @@ This page contains a full list of minigames currently available in DoomWare's MA
 | 36              | [Get On the Colored Circle](Get-On-the-Colored-Circle)            |                                                                 |
 | 37              | [Dive Down](Dive-Down)                                            |                                                                 |
 | 38              | [Repeat the Pattern](Repeat-the-Pattern)                          |                                                                 |
-| 39              | [Storm-the-Beach](Storm-the-Beach)                                |                                                                 |
+| 39              | [Storm the Beach](Storm-the-Beach)                                |                                                                 |
 | 40              | [Survive (Dark Corridor)](Survive-(Dark-Corridor))                |                                                                 |
 | 41              | [Go to the Light](Go-to-the-Light)                                |                                                                 |
 | 42              | [Survive (Rockets)](Survive-(Rockets))                            |                                                                 |
