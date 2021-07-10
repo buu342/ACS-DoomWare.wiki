@@ -10,7 +10,7 @@ This page contains a full list of minigames currently available in DoomWare's MA
 | 6               | [Reach The End (Corridor 7)](Reach-the-End-(Corridor-7))          |                                                      |
 | 7               | [Kill Ned Flanders](Kill-Ned-Flanders)                            |                                                      |
 | 8               | [Destroy a Barrel](Destroy-a-Barrel)                              |                                                      |
-| 9               | [Hit a Target](Hit-a-Target)                                      |                                                      |
+| 9               | [Shoot a Target](Shoot-a-Target)                                  |                                                      |
 | 10              | [Survive (Kamikazi)](Survive-(Kamikazi))                          |                                                      |
 | 11              | [Survive (Super Shotguns)](Survive-(Super-Shotguns))              |                                                      |
 | 12              | [Blow Your Brains Out](Blow-Your-Brains-∕-Don't-Blow-Your-Brains) | [Don't Blow Your Brains Out](Blow-Your-Brains-∕-Don't-Blow-Your-Brains)            |
