@@ -39,14 +39,14 @@ This page contains a full list of minigames currently available in DoomWare's MA
 | 35              | [Climb the Colossus](Climb-the-Colossus)                          |                                                                 |
 | 36              | [Get On the Colored Circle](Get-On-the-Colored-Circle)            |                                                                 |
 | 37              | [Dive Down](Dive-Down)                                            |                                                                 |
-| 38              | [Watch/Repeat](Watch-∕-Repeat)                                    |                                                                 |
+| 38              | [Repeat the Pattern](Repeat-the-Pattern)                          |                                                                 |
 | 39              | [Storm-the-Beach](Storm-the-Beach)                                |                                                                 |
 | 40              | [Survive (Dark Corridor)](Survive-(Dark-Corridor))                |                                                                 |
 | 41              | [Go to the Light](Go-to-the-Light)                                |                                                                 |
 | 42              | [Survive (Rockets)](Survive-(Rockets))                            |                                                                 |
 | 43              | [Zorch a Flemoid](Zorch-a-Flemoid)                                |                                                                 |
 | 44              | [Reach the End (Void)](Reach-the-End-(Void))                      |                                                                 |
-| 45              | [Finish A Lap (Rainbow Road)](Finish-a-Lap-(Rainbow-Road))        |                                                                 |
+| 45              | [Finish a Lap (Rainbow Road)](Finish-a-Lap-(Rainbow-Road))        |                                                                 |
 | 46              | [Reach the End (Bigger Swapping Boxes)](Reach-the-End-(Bigger-Swapping-Boxes)) |                                                    |
 | 47              | [Survive (Banana)](Survive-(Banana))                              |                                                                 |
 | 48              | [Survive (Spikes)](Survive-(Spikes))                              |                                                                 |
@@ -69,36 +69,36 @@ This page contains a full list of minigames currently available in DoomWare's MA
 | 65              | [Spam the Indicated Button](Spam-the-Indicated-Button)            |                                                                 |
 | 66              | [Don't Get Wet](Don't-Get-Wet)                                    |                                                                 |
 | 67              | [Reach the End (Factory Line)](Reach-the-End-(Factory-Line))      |                                                                 |
-| 68              | [Collect the Assigned Key](Collect-the-Assigned-Key)              |                                                                 |
+| 68              | [Pickup the Key](Pickup-the-Key)                                  |                                                                 |
 | 69              | [Survive (Hell Deathmatch)](Survive-(Hell-Deathmatch))            |                                                                 |
 | 70              | [Eat Food](Eat-Food)                                              |                                                                 |
-| 71              | [Catch a Pokémon](Catch-a-Pokémon)                                |                                                                 |
+| 71              | [Find a Pokemon](Find-a-Pokemon)                                  |                                                                 |
 | 72              | [Survive (Disappearing Floor)](Survive-(Disappearing-Floor))      |                                                                 |
 | 73              | [Mine an Ore](Mine-an-Ore)                                        |                                                                 |
 | 74              | [Reach the End (Eclipse)](Reach-the-End-(Eclipse))                |                                                                 |
 | 75              | [Reach the End (Automap)](Reach-the-End-(Automap))                |                                                                 |
-| 76              | [Score a Basket](Score-a-Basket)                                  |                                                                 |
+| 76              | [Score a Basketball](Score-a-Basketball)                          |                                                                 |
 | 77              | [Reach the End (Jumping Scroller)](Reach-the-End-(Jumping-Scroller)) |                                                              |
 | 78              | [Shoot the Apple Off the Imp's Head](Shoot-the-Apple-Off-the-Imp's-Head) |                                                          |
 | 79              | [Shoot an Imp](Shoot-an-Imp)                                      |                                                                 |
 | 80              | [Survive (Pyoro)](Survive-(Pyoro))                                |                                                                 |
 | 81              | [Dodge the Car](Dodge-the-Car)                                    |                                                                 |
-| 82              | [Whack a Mole](Whack-a-Mole)                                      |                                                                 |
-| 83              | [Charge Your Laz0r](Charge-Your-Laz0r)                            |                                                                 |
+| 82              | [Whack a Diglett](Whack-a-Diglett)                                |                                                                 |
+| 83              | [Charge ur Laz0r](Charge-ur-Laz0r)                                |                                                                 |
 | 84              | [Stay on the Road](Stay-on-the-Road)                              |                                                                 |
 | 85              | [Survive (Time Freeze)](Survive-(Time-Freeze))                    |                                                                 |
 | 86              | [Reach the End (Chasm)](Reach-the-End-(Chasm))                    |                                                                 |
 | 87              | [Be the Highest Player](Be-the-Highest-Player)                    |                                                                 |
-| 88              | [Pick a Side](Pick-a-Side)                                        |                                                                 |
+| 88              | [Choose a Side](Choose-a-Side)                                    |                                                                 |
 | 89              | [Abandon Ship](Abandon-Ship)                                      |                                                                 |
 | 90              | [Survive (Captain Falcon)](Survive-(Captain-Falcon))              |                                                                 |
 | 91              | [Reach the End (Golden Idol)](Reach-the-End-(Golden-Idol))        |                                                                 |
 | 92              | [Pet Daisy :)](Pet-Daisy-%3A%29)                                  |                                                                 |
-| 93              | [Choose a Port](Choose-a-Port)                                    |                                                                 |
+| 93              | [Choose a Source Port](Choose-a-Source -Port)                     |                                                                 |
 | 94              | [Survive (Meteors)](Survive-(Meteors))                            |                                                                 |
 | 95              | [Survive (F.E.A.R. Deathmatch)](Survive-(F.E.A.R.-Deathmatch))    |                                                                 |
 | 96              | [Survive (Mr. Shifty Deathmatch)](Survive-(Mr.-Shifty-Deathmatch))|                                                                 |
 | 97              | [Survive (Rocket Pattern)](Survive-(Rocket-Pattern))              |                                                                 |
 | 98              | [Reach the End (Batman)](Reach-the-End-(Batman))                  |                                                                 |
 | 99              | [Put Yourself Out](Put-Yourself-Out)                              |                                                                 |
-| 100             | [Make the Monster](Make-the-Monster)                              |                                                                 |
+| 100             | [Match the Demon](Match-the-Demon)                                |                                                                 |
