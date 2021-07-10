@@ -19,7 +19,7 @@ This page contains a full list of minigames currently available in DoomWare's MA
 | 15              | [Reach the End (Swapping Boxes)](Reach-the-End-(Swapping-Boxes))  |                                                                 |
 | 16              | [Touch the Sky](Touch-the-Sky)                                    |                                                                 |
 | 17              | [Reach the End (Karts)](Reach-the-End-(Karts))                    |                                                                 |
-| 18              | [Equip Weapon](Don't-∕-Equip-Weapon)                              | [Don't Equip Weapon](Don't-∕-Equip-Weapon)                      |
+| 18              | [Equip Weapon](Equip-∕-Don't-Equip-Weapon)                        | [Don't Equip Weapon](Equip-∕-Don't-Equip-Weapon)                |
 | 19              | [Reach Surface](Reach-Surface)                                    |                                                                 |
 | 20              | [Reach the End (Factory)](Reach-the-End-(Factory))                |                                                                 |
 | 21              | [Survive (Grenades)](Survive-(Grenades))                          |                                                                 |
