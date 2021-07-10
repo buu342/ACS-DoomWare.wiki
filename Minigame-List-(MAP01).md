@@ -11,7 +11,7 @@ This page contains a full list of minigames currently available in DoomWare's MA
 | 7               | [Kill Ned Flanders](Kill-Ned-Flanders)                            |                                                      |
 | 8               | [Destroy a Barrel](Destroy-a-Barrel)                              |                                                      |
 | 9               | [Shoot a Target](Shoot-a-Target)                                  |                                                      |
-| 10              | [Survive (Kamikazi)](Survive-(Kamikazi))                          |                                                      |
+| 10              | [Evade the Kamikazi](Evade-the-Kamikazi)                          |                                                      |
 | 11              | [Survive (Super Shotguns)](Survive-(Super-Shotguns))              |                                                      |
 | 12              | [Blow Your Brains Out](Blow-Your-Brains-∕-Don't-Blow-Your-Brains) | [Don't Blow Your Brains Out](Blow-Your-Brains-∕-Don't-Blow-Your-Brains)            |
 | 13              | [Enter the Door](Enter-the-Door)                                  |                                                      |
