@@ -24,7 +24,7 @@ This page contains a full list of minigames currently available in DoomWare's MA
 | 20              | [Reach the End (Factory)](Reach-the-End-(Factory))                |                                                                 |
 | 21              | [Survive (Grenades)](Survive-(Grenades))                          |                                                                 |
 | 22              | [Collect 10 Rings](Collect-10-Rings)                              |                                                                 |
-| 23              | [Stay-Off-the-Ground](Stay-Off-∕-On-the-Ground)                    | [Stay-On-the-Ground](Stay-Off-∕-On-the-Ground)                 |
+| 23              | [Stay Off the Ground](Stay-Off-∕-On-the-Ground)                   | [Stay On the Ground](Stay-Off-∕-On-the-Ground)                 |
 | 24              | [Grab a Balloon](Grab-a-Balloon)                                  |                                                                 |
 | 25              | [Shoot the Target (Popup)](Shoot-the-Target-(Popup))              |                                                                 |
 | 26              | [Survive (Boxing)](Survive-(Boxing))                              |                                                                 |
