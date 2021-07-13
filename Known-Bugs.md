@@ -9,6 +9,6 @@ wacky modifier text and/or the round timer. This text is built into Zandronum an
 \* There is the occasional random bug that can occur which I have no control over or an easy way to track down. I usually just describe these as Zandronum Jank:tm:. This includes but is not limited to:
 * Players taking a bit too long to teleport to an arena
 * The game detecting which weapon the player is equipping incorrectly
-* Sections of the map with custom Skyboxes bleeding and showing the normal skybox
+* Sections of the map with custom skyboxes bleeding and showing the normal skybox. [Although this is supposedly fixed in the next Zandronum build](https://zandronum.com/tracker/view.php?id=2515).
 
 Among others
