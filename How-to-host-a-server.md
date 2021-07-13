@@ -29,7 +29,7 @@ Other important server settings:
 * Optinally, I'd recommend enabling chasecam (`sv_chasecam true`), as it can be helpful for some minigames.
 
 My preferred settings are:
-* `dmflags 1610613056`
+* `dmflags 1610612992`
 * `dmflags2 6291456`
 * `zadmflags 48`
 <br><br>
