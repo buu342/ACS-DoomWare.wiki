@@ -64,7 +64,7 @@ The following functions don't fit in any other category, but can otherwise prove
 | Max                     | Function | **int** a<br />**int** b       | **int** | Returns the largest number between `a` and `b`. |
 | Abs                     | Function | **int** n                      | **int** | Returns the absolute value of `n`. |
 | AToI                    | Function | **str** s                      | **int** | Converts the string `s` to an integer. |
-| SpawnSpotForcedEx       | Function | **str** class<br />**int** spottid<br />**int** tid<br />**int** angle | **void** | Works exactly like [SpawnSpotForcedEx](https://zdoom.org/wiki/SpawnSpotForced), but applies Wacky Mods to monsters. Click [here](Step-by-Step-New-Minigame-Tutorial#wacky-mods) for more info. |
+| SpawnSpotForcedEx       | Function | **str** class<br />**int** spottid<br />**int** tid<br />**int** angle | **void** | Works exactly like [SpawnSpotForced](https://zdoom.org/wiki/SpawnSpotForced), but applies Wacky Mods to monsters. Click [here](Step-by-Step-New-Minigame-Tutorial#wacky-mods) for more info. |
 | SpawnSpotFacingForcedEx | Function | **str** class<br />**int** spottid<br />**int** tid | **void** | See above |
 </details>
 
