@@ -17,6 +17,7 @@ None
 ## Credits
 **Created by:** Buu342  
 **Idea by:** Ichor  
+**Fish Sprites:** - Insaniquarium Deluxe - PopCap Games  
 **Music:** Underwater Level - Super Mario Bros
 <br><br>
 
