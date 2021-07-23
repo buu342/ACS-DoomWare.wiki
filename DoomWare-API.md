@@ -146,7 +146,7 @@ The following scripts relate to the initialization of the player, as well as the
 | DoomWare_Client_Respawn       | Script | -            | -      | Called when a player respawns. Clears their inventory, resets their TID, and performs other fixes. |
 | DoomWare_Client_GameLogic     | Script | -            | -      | Main client gamemode logic "thread". |
 | DoomWare_Client_DrawHUD       | Script | -            | -      | HUD drawing "thread". |
-| DoomWare_Client_HUDStatusBars | Void   | **int** CurrentRound<br />**int** hud_time<br />**int** hud_spindex<br />**int** status_w<br />**int** status_h<br />**bool** diedinround<br /> | -      | Handles drawing STATUSBARs in throwback minigames. |
+| DoomWare_Client_HUDStatusBars | Function | **int** CurrentRound<br />**int** hud_time<br />**int** hud_spindex<br />**int** status_w<br />**int** status_h<br />**bool** diedinround<br /> | -      | Handles drawing STATUSBARs in throwback minigames. |
 </details>
 
 <details><summary><b>Checking Functions</b></summary>
