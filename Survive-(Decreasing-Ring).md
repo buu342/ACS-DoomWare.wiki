@@ -16,7 +16,7 @@ None.
 
 ## Credits
 **Created by:** Buu342  
-**Pushing Stick Sprites:** From Heretic. Widescreen sprites by Doorhenge
+**Pushing Stick Sprites:** From Heretic. Widescreen sprites by Doorhenge  
 **Music:** Athletic - Super Mario Bros 3
 <br><br>
 
