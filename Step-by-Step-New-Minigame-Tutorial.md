@@ -1,3 +1,9 @@
+**Before you start reading, I'd like to mention something important.**
+
+DoomWare's "official" 100 minigames reside in MAP01, which is Doom in Hexen format. I have created a MAP02, which is in UDMF format, and I highly recommend that people willing to contribute to DoomWare make their minigames for *that* map instead, because not only is it a clean slate, you won't need to worry about having to fight against the many limits that I ran into due to the Doom in Hexen format.
+
+That is all. Good luck, and I hope you have a fun time modding DoomWare!
+
 ## Table of Contents
 [Prerequisite knowledge](#prerequisite-knowledge)  
 [How a minigame works](#how-a-minigame-works)  
