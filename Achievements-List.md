@@ -1,1 +1,22 @@
-TODO
+This page contains a full list of achievements that can be unlocked in DoomWare. Obtaining them all will net you a special hat.
+
+| Internal Number | Icon                                                                                           | Name                                       | Description                                               |
+|-----------------|------------------------------------------------------------------------------------------------|--------------------------------------------|-----------------------------------------------------------|
+| 1               | ![icon](https://raw.githubusercontent.com/buu342/ACS-DoomWare/master/wiki_assets/ACH_WINO.png) | Beginners Luck                             | Win a single game                                         |
+| 2               | ![icon](https://raw.githubusercontent.com/buu342/ACS-DoomWare/master/wiki_assets/ACH_WINT.png) | Just getting warmed up!                    | Win 10 games                                              |
+| 3               | ![icon](https://raw.githubusercontent.com/buu342/ACS-DoomWare/master/wiki_assets/ACH_WINH.png) | Bingo Bango Bongo Bish Bash Bosh           | Win 50 games                                              |
+| 4               | ![icon](https://raw.githubusercontent.com/buu342/ACS-DoomWare/master/wiki_assets/ACH_25PN.png) | Hoarder                                    | Finish a game with 25 points or more                      |
+| 5               | ![icon](https://raw.githubusercontent.com/buu342/ACS-DoomWare/master/wiki_assets/ACH_1V1W.png) | Fastest Gun in the West                    | Win a 1v1 tiebreaker match                                |
+| 6               | ![icon](https://raw.githubusercontent.com/buu342/ACS-DoomWare/master/wiki_assets/ACH_MVMW.png) | Darwinism                                  | Be the sole survivor of a non-1v1 combat tiebreaker match |
+| 7               | ![icon](https://raw.githubusercontent.com/buu342/ACS-DoomWare/master/wiki_assets/ACH_1UPF.png) | Poor Kids in Africa Could Have Eaten Those | Collect 50 1-ups                                          |
+| 8               | ![icon](https://raw.githubusercontent.com/buu342/ACS-DoomWare/master/wiki_assets/ACH_DEDH.png) | The Final Frontier                         | Die 100 times                                             |
+| 9               | ![icon](https://raw.githubusercontent.com/buu342/ACS-DoomWare/master/wiki_assets/ACH_300P.png) | DoomWare veteran                           | Earn a total of 300 points                                |
+| 10              | ![icon](https://raw.githubusercontent.com/buu342/ACS-DoomWare/master/wiki_assets/ACH_JUMP.png) | Future Legend of Rhythm Alien              | Beat the Jumping Scroller minigame (without flying)       |
+| 11              | ![icon](https://raw.githubusercontent.com/buu342/ACS-DoomWare/master/wiki_assets/ACH_1UPS.png) | Mike Powell                                | Get the 1-Up in the sonic minigame (without flying)       |
+| 12              | ![icon](https://raw.githubusercontent.com/buu342/ACS-DoomWare/master/wiki_assets/ACH_3FRG.png) | Point Man                                  | Frag 3 players in a deathmatch minigame                   |
+| 13              | ![icon](https://raw.githubusercontent.com/buu342/ACS-DoomWare/master/wiki_assets/ACH_BULL.png) | Mushihimesama                              | Survive the bullet hell minigame (without flying)         |
+| 14              | ![icon](https://raw.githubusercontent.com/buu342/ACS-DoomWare/master/wiki_assets/ACH_KART.png) | Tokyo Drifter                              | Finish first in a kart race                               |
+| 15              | ![icon](https://raw.githubusercontent.com/buu342/ACS-DoomWare/master/wiki_assets/ACH_ATST.png) | Dash Rendar                                | Destroy an AT-ST                                          |
+| 16              | ![icon](https://raw.githubusercontent.com/buu342/ACS-DoomWare/master/wiki_assets/ACH_WAIF.png) | The Perfect Waifu                          | Sucessfully match a fully scrambled Imp                   |
+| 17              | ![icon](https://raw.githubusercontent.com/buu342/ACS-DoomWare/master/wiki_assets/ACH_BOSS.png) | Deicide                                    | Defeated the final boss                                   |
+| 18              | ![icon](https://raw.githubusercontent.com/buu342/ACS-DoomWare/master/wiki_assets/ACH_FULL.png) | House party                                | Play on a full server                                     |
