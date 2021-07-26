@@ -7,7 +7,7 @@
 <br><br>
 
 ## Description
-Players spawn in an arena and fight each other with grenade launchers. Frags earn points.
+Players spawn in an arena and fight each other with grenade launchers. Frags earn points. Shooting before the signal will disqualify you.
 <br><br>
 
 ## Tips and Tricks
