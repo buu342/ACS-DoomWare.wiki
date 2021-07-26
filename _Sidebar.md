@@ -1,5 +1,5 @@
 # Home
- [What is DoomWare](What-is-DoomWare%3F)
+ [What is DoomWare?](What-is-DoomWare%3F)
 
  [How to play DoomWare](How-to-play-DoomWare)
 
