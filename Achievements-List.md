@@ -1,4 +1,4 @@
-This page contains a full list of achievements that can be unlocked in DoomWare. Obtaining them all will net you a special hat.
+This page contains a full list of achievements that can be unlocked in DoomWare. Achievements are hidden by default, therefore it can be challenging to find some of them without know how to. Obtaining them all will net you a special hat that you can show off to all your friends (who will then proceed to target you in every minigame).
 
 | Internal Number | Icon                                                                                           | Name                                       | Description                                               |
 |-----------------|------------------------------------------------------------------------------------------------|--------------------------------------------|-----------------------------------------------------------|
