@@ -100,6 +100,6 @@ This page contains a full list of all the hints that can appear during the game 
 | 96              | int i = \*((int\*)0);                                                                                 | [Dereferencing a null pointer](https://en.wikipedia.org/wiki/Null_pointer) |
 | 97              | Please keep all appendages and bodily fluids inside the ride at all times.                          | |
 | 98              | The Janitor that cleans up the lobby after every game gets paid above minimum wage.                 | |
-| 99              | I have altered the game speed, pray I don't alter it any further.                                   | Quote from [Star Wars Episode V: The Empire Strikes Back](https://www.youtube.com/watch?v=3D8TEJtQRhw) |
+| 99              | I have altered the game speed, pray I don't alter it any further.                                   | Modified quote from [Star Wars Episode V: The Empire Strikes Back](https://www.youtube.com/watch?v=3D8TEJtQRhw) |
 | 100             | Bames Nond's having a stronk, call a Bondulance.                                                    | Quote from [one of the best Tweets of all time](https://twitter.com/thepunningman/status/539714048246697986). |
                     
