@@ -15,8 +15,8 @@ Your biggest enemy in this minigame is other players, as the arena is designed t
 <br><br>
 
 ## Credits
-**Spike tube sprite:** Sonic The Hedgehog (1991) - SEGA
-**Spike Sound:** Mystical Ninja 2: Starring Goemon - Konami
+**Spike tube sprite:** Sonic The Hedgehog (1991) - SEGA  
+**Spike Sound:** Mystical Ninja 2: Starring Goemon - Konami  
 **Music:** Right There, Right On! - Sonic Rush
 <br><br>
 
