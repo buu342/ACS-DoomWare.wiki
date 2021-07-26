@@ -97,7 +97,7 @@ This page contains a full list of all the hints that can appear during the game 
 | 93              | Node Graph Out of Date. Rebuilding...                                                               | You've likely seen this whenever you played a Half-Life 2 or Garrys Mod map mod for the first time.|
 | 94              | This is an Anti-Skub household.                                                                     | [Which one are you?](https://pbfcomics.com/comics/skub/) |
 | 95              | If you are Scottish lord, then I am Mickey Mouse!                                                   | Really odd quote from [Indiana Jones and the Last Crusade](https://www.youtube.com/watch?v=WiZ8D9akdV4&t=56s) |
-| 96              | int i = *((int*)0);                                                                                 | [Dereferencing a null pointer](https://en.wikipedia.org/wiki/Null_pointer) |
+| 96              | int i = \*((int\*)0);                                                                                 | [Dereferencing a null pointer](https://en.wikipedia.org/wiki/Null_pointer) |
 | 97              | Please keep all appendages and bodily fluids inside the ride at all times.                          | |
 | 98              | The Janitor that cleans up the lobby after every game gets paid above minimum wage.                 | |
 | 99              | I have altered the game speed, pray I don't alter it any further.                                   | Quote from [Star Wars Episode V: The Empire Strikes Back](https://www.youtube.com/watch?v=3D8TEJtQRhw) |
