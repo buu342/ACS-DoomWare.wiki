@@ -63,7 +63,7 @@ This page contains a full list of all the hints that can appear during the game 
 | 59              | I finished Super Sonic Doom with a score of 2,282,450.                                              | You should play [Super Sonic Doom](https://doom.fandom.com/wiki/Super_Sonic_Doom) if you haven't. |
 | 60              | Pushing people doesn't give points, you're just being an asshole.                                   | |
 | 61              | Keikaku means plan.                                                                                 | [Death Note fan made subtitles meme](https://knowyourmeme.com/memes/just-according-to-keikaku) |
-| 62              | *insert movie reference here*                                                                       | |
+| 62              | \*insert movie reference here\*                                                                     | |
 | 63              | Achievement Get!                                                                                    | |
 | 64              | ALL THESE SQUARES MAKE A CIRCLE.                                                                    | Recurring joke from [Dragon ball Z Abridged Episode 40](https://www.youtube.com/watch?v=Qe2FaWzlquM&t=442s) |
 | 65              | I am hilarious and you will quote everything I say.                                                 | Recurring joke from [Dragon Ball Z Abridged Kai Episode 1](https://www.youtube.com/watch?v=Uo5Rhn8zuPA&t=75s) |
