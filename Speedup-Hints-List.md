@@ -62,7 +62,7 @@ This page contains a full list of all the hints that can appear during the game 
 | 58              | Still trying to figure out why the Major was a cyborg.                                              | [Hellsing Ultimate Abridged, Episode 10.](https://youtu.be/dKFunwOzEos&t=746s) |
 | 59              | I finished Super Sonic Doom with a score of 2,282,450.                                              | You should play [Super Sonic Doom](https://doom.fandom.com/wiki/Super_Sonic_Doom) if you haven't. |
 | 60              | Pushing people doesn't give points, you're just being an asshole.                                   | |
-| 61              | Keikaku means plan.                                                                                 | [Death Note Subs meme](https://knowyourmeme.com/memes/just-according-to-keikaku) |
+| 61              | Keikaku means plan.                                                                                 | [Death Note fan made subtitles meme](https://knowyourmeme.com/memes/just-according-to-keikaku) |
 | 62              | *insert movie reference here*                                                                       | |
 | 63              | Achievement Get!                                                                                    | |
 | 64              | ALL THESE SQUARES MAKE A CIRCLE.                                                                    | Recurring joke from [Dragon ball Z Abridged Episode 40](https://www.youtube.com/watch?v=Qe2FaWzlquM&t=442s) |
@@ -85,15 +85,15 @@ This page contains a full list of all the hints that can appear during the game 
 | 81              | You can scale the HUD using the DoomWare Menu, or the console command doomware_hudscale.            | |
 | 82              | This WAD contains Berserk references.                                                               | [It does.](Reach-the-End-(Eclipse)) |
 | 83              | You were always such a kidder, Steve.                                                               | Classic quote from [Harvester](https://en.wikipedia.org/wiki/Harvester_(video_game)). |
-| 84              | There are hidden SOMEMONG's in inaccessible areas.                                                  | SOMEMONG is a Skulltag texture that I place in places which the player shouldn't be able to see. |
+| 84              | There are hidden SOMEMONG's in inaccessible areas.                                                  | SOMEMONG is a Skulltag texture that I place in areas which the player shouldn't be able to see. |
 | 85              | I want to paint my house in FIREBLU.                                                                | FIREBLU is a Doom 1 texture, considered to be a meme due to its esotericness. |
 | 86              | Today's random number is: X                                                                         | X is a randomly generated number. |
 | 87              | This WAD contains war crimes, domestic abuse, and taxes.                                            | Considering that DoomWare's lore implies its a massive torture project, it does indeed contain a bit of everything. |
 | 88              | Chameleon Machine. Ride on now!                                                                     | Quote from the Jet Set Radio song [Mischievous Boy](https://www.youtube.com/watch?v=N9tid7n-uQA&t=24s) |
 | 89              | It's ok, Marphy Black isn't here, he can't hurt you.                                                | Marphy Black is a prominent Doom/Half-Life community member |
 | 90              | I tried to sneak through the door man! Can't make it, can't make it, the shit's stuck!              | Quote from [one of the best Counter Strike videos of all time](https://www.youtube.com/watch?v=VqB1uoDTdKM&t=8s) |
-| 91              | I seem to be wounded, but I can keep going                                                          | Qoute from the Scientists in [Half-Life](https://en.wikipedia.org/wiki/Half-Life_(video_game)) |
-| 92              | <Controversial Opinion about Star Wars Here>                                                        | No one hates Star Wars more than Star Wars fans. |
+| 91              | I seem to be wounded, but I can keep going                                                          | Quote from the Scientists in [Half-Life](https://en.wikipedia.org/wiki/Half-Life_(video_game)) |
+| 92              | \<Controversial Opinion about Star Wars Here\>                                                      | No one hates Star Wars more than Star Wars fans. |
 | 93              | Node Graph Out of Date. Rebuilding...                                                               | You've likely seen this whenever you played a Half-Life 2 or Garrys Mod map mod for the first time.|
 | 94              | This is an Anti-Skub household.                                                                     | [Which one are you?](https://pbfcomics.com/comics/skub/) |
 | 95              | If you are Scottish lord, then I am Mickey Mouse!                                                   | Really odd quote from [Indiana Jones and the Last Crusade](https://www.youtube.com/watch?v=WiZ8D9akdV4&t=56s) |
