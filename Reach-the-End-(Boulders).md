@@ -17,7 +17,7 @@ There is a 1-Up at the top of the slope, placed in the center, which is usually 
 ## Credits
 **Created by:** Buu342  
 **Boulder Sprites:** Doom Raider - Russel Pearson (Unable to contact for permission)  
-**Music - Sneakman:** Jet Set Radio
+**Music:** Sneakman - Jet Set Radio
 <br><br>
 
 ## Trivia/References
