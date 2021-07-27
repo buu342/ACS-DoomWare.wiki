@@ -1,0 +1,3 @@
+DoomWare has been in public beta since 2016, having been officially released in July of 2021, 5 years later. This GitHub only started being used at around December of 2020, therefore the [Releases](../releases) page is missing quite a lot of content, as it only contains builds from that point onwards.
+
+Fortunately, **most** beta WADs were archived by the WAD Archive, therefore if for whatever reason you need to grab an ancient copy of DoomWare, you can get them [here](https://www.wad-archive.com/search?q=DoomWare).
