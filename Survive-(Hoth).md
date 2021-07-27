@@ -18,8 +18,8 @@ Successfully destroying an AT-ST will earn you an achievement.
 
 ## Credits
 **Created by:** Buu342  
-**AT-ST Sprites:** Star Wars: Dark Forces - LucasArts
-**Cockpit sprites, Textures and Sound Effects:** Star Wars: Shadows Of The Empire - LucasArts
+**AT-ST Sprites:** Star Wars: Dark Forces - LucasArts  
+**Cockpit sprites, Textures and Sound Effects:** Star Wars: Shadows Of The Empire - LucasArts  
 **Music:** The Battle Of Hoth - Star Wars Episode V: The Empire Strikes Back
 <br><br>
 
