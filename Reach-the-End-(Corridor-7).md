@@ -3,7 +3,7 @@
 ## Information
 **Internal number:** 6  
 **Available in:** MAP01  
-**Version added:** Pre TestBeta 1.96.75
+**Version added:** TestBeta 1.96.75
 <br><br>
 
 ## Description
