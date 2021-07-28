@@ -16,7 +16,7 @@ None.
 
 ## Credits
 **Created by:** Buu342  
-**Idea:** Ichor
+**Idea:** Ichor  
 **Music:** The Healer Stalks - Doom 2
 <br><br>
 
