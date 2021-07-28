@@ -3,7 +3,7 @@
 ## Information
 **Internal number:** 42  
 **Available in:** MAP01  
-**Version added:** TestBeta 1.24
+**Version added:** TestBeta 1.32
 <br><br>
 
 ## Description
