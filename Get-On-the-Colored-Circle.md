@@ -11,7 +11,7 @@ You spawn in an arena with colored circles on the ground. After a second, the sc
 <br><br>
 
 ## Tips and Tricks
-I recommend you stand in the middle of the 4 circles so that you have enough time to get to the correct circle
+I recommend you stand in the middle of the 4 circles so that you have enough time to get to the correct circle.
 <br><br>
 
 ## Credits
