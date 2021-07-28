@@ -17,6 +17,7 @@ None.
 ## Credits
 **Created by:** Buu342  
 **Idea:** Ichor  
+**Submarine View Sprite:** Star Wars: Shadows Of The Empire - LucasArts
 **Fish Sprites:** Insaniquarium Deluxe - PopCap Games  
 **Submarine Sprites:** Lars Willmer  
 **Music:** Underwater Level - Super Mario Bros
