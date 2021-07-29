@@ -90,7 +90,7 @@ To make instructions easier to read, I color code button prompts like so:
 | Shoot  | Green | `"\cdShoot\cg"` |
 | Use    | Gray  |  `"\ccUse\cg"`  |
 | Jump   | Blue  | `"\chJump\cg"`  |
-| Strafe | Yellow| `"\ckShoot\cg"` |
+| Strafe | Yellow| `"\ckStrafe\cg"` |
 
 A full list of color codes is available on the [ZDoom Wiki](https://zdoom.org/wiki/Print#Colors).
 
