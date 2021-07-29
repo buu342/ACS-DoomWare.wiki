@@ -1,7 +1,7 @@
-<img src="https://raw.githubusercontent.com/buu342/ACS-DoomWare/master/wiki_assets/mg42.png" width="400" height="225">
+<img src="https://raw.githubusercontent.com/buu342/ACS-DoomWare/master/wiki_assets/mg43.png" width="400" height="225">
 
 ## Information
-**Internal number:** 42  
+**Internal number:** 43  
 **Available in:** MAP01  
 **Version added:** TestBeta 1.96.75c
 <br><br>
@@ -16,7 +16,7 @@ There is a hidden 1 up in this mingame. From the spawn area, do a 180 and go out
 
 ## Credits
 **Created by:** Buu342  
-**Textures, sounds, and sprites:** Chex Quest + Chex Quest 3 - Digital Café
+**Textures, sounds, and sprites:** Chex Quest + Chex Quest 3 - Digital Café  
 **Music:** E1M1 - Chex Quest - Digital Café
 <br><br>
 
