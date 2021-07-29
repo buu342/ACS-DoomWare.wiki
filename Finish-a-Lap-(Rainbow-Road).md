@@ -16,9 +16,9 @@ There are some really nasty sudden turns in this track. Use chasecam, and drive 
 
 ## Credits
 **Created by:** Buu342  
-Sprites - Kart taken from Super Mario Kart (SNES) - Nintendo  
-Kart Sounds - Diddy Kong Racing - RareWare  
-Music - Rainbow Road - Mario Kart Super Circuit
+**Sprites:** Kart taken from Super Mario Kart (SNES) - Nintendo  
+**Kart Sounds:** Diddy Kong Racing - RareWare  
+**Music:** Rainbow Road - Mario Kart Super Circuit
 <br><br>
 
 ## Trivia/References
