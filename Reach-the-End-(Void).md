@@ -23,4 +23,4 @@ There's a 1-Up on the oscilatting pillars near the starting area. After clearing
 <br><br>
 
 ## Trivia/References
-This minigame is a reference to Cyb's 2003 WAD [Void](https://doomwiki.org/wiki/Void)
+This minigame is a reference to Cyb's 2003 WAD [Void](https://doomwiki.org/wiki/Void).
