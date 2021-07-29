@@ -16,9 +16,9 @@ None.
 
 ## Credits
 **Created by:** Buu342  
-**Carpet Rug Texture:** I can't find the original source on this one, I had it lying around in my disk.
-**Weapon Sprites and Code:** Skulltag
-**TV Screen Texture:** Skulltag
+**Carpet Rug Texture:** I can't find the original source on this one, I had it lying around in my disk.  
+**Weapon Sprites and Code:** Skulltag  
+**TV Screen Texture:** Skulltag  
 **Music:** Ghostly Gold - WarioWare, Inc.: Mega Party Game$!
 <br><br>
 
