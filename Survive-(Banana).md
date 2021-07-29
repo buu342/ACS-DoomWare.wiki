@@ -24,4 +24,4 @@ The AVOID signs will typically huddle up to one side/corner of the lobby, so jus
 <br><br>
 
 ## Trivia/References
-The dancing banana exploding is based off of Alvin Earthworm's 2006 animation [C is for Cereal](https://www.newgrounds.com/portal/view/296050).
+The exploding dancing banana is based off of Alvin Earthworm's 2006 animation [C is for Cereal](https://www.newgrounds.com/portal/view/296050).
