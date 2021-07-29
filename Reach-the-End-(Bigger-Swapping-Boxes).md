@@ -7,17 +7,21 @@
 <br><br>
 
 ## Description
-This minigame plays exactly like [Reach the End (Swapping Boxes)](Reach-the-End-(Swapping-Boxes)), except it's on a bigger and tricker level.
+1 to 3 AVOID signs spawn in the lobby, with the amount being dependent on the game speed. After a few seconds, Banana men jump out of the avoid signs, roam for a little, and then explode. Try not to be caught in the blast radius.
 <br><br>
 
 ## Tips and Tricks
-In the center of the long blue/red boxes is a 1-Up mushroom. It's very difficult to reach, as you need to be [Straferunning](https://doom.fandom.com/wiki/Straferunning) to get to it.
+The AVOID signs will typically huddle up to one side/corner of the lobby, so just try to be on the opposite end.
 <br><br>
 
 ## Credits
-**Created by:** Buu342  
-**Music:** Beep Block Skyway - Super Mario 3D World  
+**Created by:** Buu342
+**Dancing Banana Sprite:** Trym Stene 
+**Explosion Sprite:** Metal Slug 3 - SNK  
+**Sound:** Original quote from Fosters' Home For Imaginary Friends.
+**AVOID sprite and sounds:** Mystical Ninja 2 Starring Goemon - Konami   
+**Music:** Rush Hour - WarioWare Smooth Moves
 <br><br>
 
 ## Trivia/References
-See [Trivia/References page of Reach the End (Swapping Boxes)](Reach-the-End-(Swapping-Boxes)#triviareferences).
+The dancing banana exploding is based off of Alvin Earthworm's 2006 animation [C is for Cereal](https://www.newgrounds.com/portal/view/296050).
