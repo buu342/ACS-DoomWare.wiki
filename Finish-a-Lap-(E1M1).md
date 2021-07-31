@@ -14,6 +14,8 @@ This plays exactly like [Reach the End (Karts)](Reach-the-End-(Karts)), except i
 While I understand you have a need for speed, you'll have an easier time reaching the end if you just take it slowly... There's plenty of time.
 
 The 1-Up is quite easy to see and reach, just make sure you're going fast enough to get to it first.
+
+If you manage to be the first to complete a lap, you earn the [Tokyo Drifter Achievement](Achievements-List).
 <br><br>
 
 ## Credits
