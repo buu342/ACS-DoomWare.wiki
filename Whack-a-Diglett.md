@@ -16,10 +16,10 @@ The shiny Diglett (The one with the blue nose) will give you a 1-Up if you hit h
 
 ## Credits
 **Created by:** Buu342  
-**Diglett sprite:**  JoshR691
-**Diglett Sounds:**  Pokemon Stadium - Nintendo
-**Diglett Damage Sound:** Super Mario World - Nintendo
-**Music:** Ekans Loop Hurl - Pokemon Stadium
+**Diglett sprite:**  JoshR691  
+**Diglett Sounds:**  Pokemon Stadium - Nintendo  
+**Diglett Damage Sound:** Super Mario World - Nintendo  
+**Music:** Ekans Loop Hurl - Pokemon Stadium  
 **Weapon Sprites and sounds:** Hexen
 <br><br>
 
