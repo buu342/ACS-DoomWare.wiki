@@ -1,7 +1,7 @@
-<img src="https://raw.githubusercontent.com/buu342/ACS-DoomWare/master/wiki_assets/mg56.png" width="400" height="225">
+<img src="https://raw.githubusercontent.com/buu342/ACS-DoomWare/master/wiki_assets/mg57.png" width="400" height="225">
 
 ## Information
-**Internal number:** 56  
+**Internal number:** 57  
 **Available in:** MAP01  
 **Version added:** TestBeta 1.6
 <br><br>
