@@ -16,9 +16,9 @@ Shooting the rare green Imp will give you a 1-Up.
 
 ## Credits
 **Created by:** Buu342  
-**Idea:** Ichor
-**Sprites:** Kart taken from Super Mario Kart (SNES)
-**Weapon Sprites:** Skulltag
+**Idea:** Ichor  
+**Sprites:** Kart taken from Super Mario Kart (SNES)  
+**Weapon Sprites:** Skulltag  
 **Music:** Wario Gold Mine - Mario Kart 8
 <br><br>
 
