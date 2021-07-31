@@ -16,8 +16,8 @@ There is a two button error buffer, so don't be afraid of making too many mistak
 
 ## Credits
 **Created by:** Buu342  
-**Mash-O-Meter:** Impossible Quiz - Splapp Me Do
-**Sound:** Pokémon Stadium - Nintendo
+**Mash-O-Meter:** Impossible Quiz - Splapp Me Do  
+**Sound:** Pokémon Stadium - Nintendo  
 **Music:** Thundering Dynamo - Pokémon Stadium
 <br><br>
 
