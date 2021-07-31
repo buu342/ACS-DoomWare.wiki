@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/buu342/ACS-DoomWare/master/wiki_assets/mg59.png" width="400" height="225">
+<img src="https://raw.githubusercontent.com/buu342/ACS-DoomWare/master/wiki_assets/mg60.png" width="400" height="225">
 
 ## Information
 **Internal number:** 60  
