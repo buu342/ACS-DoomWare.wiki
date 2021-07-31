@@ -7,11 +7,11 @@
 <br><br>
 
 ## Description
-You are teleported to an arena with Lilith facing you, spitting out projectiles like mad. Strafe to avoid getting hit! Surviving this minigame will give you the Mushihimesama achievement.
+You are teleported to an arena with Lilith facing you, spitting out projectiles like mad. Strafe to avoid getting hit! 
 <br><br>
 
 ## Tips and Tricks
-None.
+Surviving this minigame will give you the [Mushihimesama achievement](Achievements-List).
 <br><br>
 
 ## Credits
