@@ -11,7 +11,7 @@ You spawn in a dark room, and the ceiling is slowly dropping down. Get to the li
 <br><br>
 
 ## Tips and Tricks
-[Straferun](https://doom.fandom.com/wiki/Straferunning) to guarantee you get to the destination in time.
+[Straferun](https://doom.fandom.com/wiki/Straferunning) to guarantee you get to the destination in time. Also, you're holding a nice stick. It'd be a shame if it met with someone's face...
 <br><br>
 
 ## Credits
