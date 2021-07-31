@@ -16,7 +16,7 @@ Use your girthy rod to push other players to their demise.
 
 ## Credits
 **Created by:** Buu342  
-**Sounds:** Half-Life 1 and Batman Cartoon Maker - Valve and Knowledge Adventure
+**Sounds:** Half-Life 1 and Batman Cartoon Maker - Valve and Knowledge Adventure  
 **Music:** Think - Jeopardy
 <br><br>
 
