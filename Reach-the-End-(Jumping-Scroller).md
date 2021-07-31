@@ -16,7 +16,7 @@ The jumps are timed to the music. Use that to your advantage. Ping makes this mi
 
 ## Credits
 **Created by:** Buu342  
-**Idea:** Ichor
+**Idea:** Ichor  
 **Music:** To The Beach - From CoTeCiO's Town Infection WAD (This guy makes awesome music go listen to it)
 <br><br>
 
