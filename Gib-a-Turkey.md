@@ -1,7 +1,7 @@
-<img src="https://raw.githubusercontent.com/buu342/ACS-DoomWare/master/wiki_assets/mg51.png" width="400" height="225">
+<img src="https://raw.githubusercontent.com/buu342/ACS-DoomWare/master/wiki_assets/mg52.png" width="400" height="225">
 
 ## Information
-**Internal number:** 51  
+**Internal number:** 52  
 **Available in:** MAP01  
 **Version added:** TestBeta 1.6
 <br><br>
@@ -16,8 +16,8 @@ All turkeys take 4 hits to kill. With that knowledge, you can very easily be a d
 
 ## Credits
 **Created by:** Buu342  
-**Idea:** Marcaek
-**Music and Spries:** Super Turbo Turkey Puncher 3 - Doom 3
+**Idea:** Marcaek  
+**Music and Spries:** Super Turbo Turkey Puncher 3 - Doom 3  
 **Map:** based off E4M9 - Ultimate Doom
 <br><br>
 
