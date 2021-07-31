@@ -13,7 +13,7 @@ You are teleported to the Temple of Warriors. Get to the golden key without acci
 ## Tips and Tricks
 Watch the scene from the original movie, there's a trick to getting past the stairs.
 
-If you turn 90 degrees from the spawn point, you should see a 1-Up. Getting to it requires a very tricky strafe jump
+If you turn 90 degrees from the spawn point, you should see a 1-Up. Getting to it requires a very tricky strafe jump.
 <br><br>
 
 ## Credits
