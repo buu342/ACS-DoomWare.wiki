@@ -11,7 +11,7 @@ Time is frozen for a bit, use the opportunity to shoot some grenades. After the 
 <br><br>
 
 ## Tips and Tricks
-Use the time you have before the grenades move at full speed to check where they're going to travel to and dodge them. Preferably, don't stand in the middle.
+Use the time you have before the grenades move at full speed to check where they're going to travel to and dodge them. Preferably don't stand in the middle of the lobby, as most grenades will probably cross through there.
 <br><br>
 
 ## Credits
