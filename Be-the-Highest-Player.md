@@ -16,7 +16,7 @@ Jump at the last second, because this puts you higher than everyone else.
 
 ## Credits
 **Created by:** Buu342  
-Music - Night of Fate - Kingdom Hearts
+**Music:** Night of Fate - Kingdom Hearts
 <br><br>
 
 ## Trivia/References
