@@ -7,7 +7,7 @@
 <br><br>
 
 ## Description
-Linguica, the infamous Hissy Hogger, is keeping Hissy captive next to his homework. Reach Hissy to win!
+Linguica, the infamous Hissy Hogger, is keeping Hissy captive next to his homework. Reach Hissy to win! The faster the game speed, the more Linguica's there are.
 <br><br>
 
 ## Tips and Tricks
