@@ -16,7 +16,7 @@ None.
 
 ## Credits
 **Created by:** Buu342  
-**Can Model:** Team Fortress 2 - Valve  
+**Can Model:** Team Fortress 2 - Valve Software  
 **Music:** Running The Giant Wheel - Mystical Ninja 2 Starring Goemon
 <br><br>
 
