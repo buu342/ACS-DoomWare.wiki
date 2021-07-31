@@ -11,7 +11,7 @@ The scientists reveal to you their newest abomination. Memorize it quickly, beca
 <br><br>
 
 ## Tips and Tricks
-None.
+Correctly assembling a fully scrambled Imp will net you the [The Perfect Waifu](Achievements-List) achievement.
 <br><br>
 
 ## Credits
