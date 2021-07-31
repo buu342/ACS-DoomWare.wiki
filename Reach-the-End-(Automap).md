@@ -12,6 +12,8 @@ You're completely blind. Use your automap to navigate to the end.
 
 ## Tips and Tricks
 You can use your scroll wheel to zoom in the automap.
+
+There is a 1-Up on the top left section of the arena, past the finish line.
 <br><br>
 
 ## Credits
