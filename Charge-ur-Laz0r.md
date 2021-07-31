@@ -7,7 +7,7 @@
 <br><br>
 
 ## Description
-You feel a sudden power surge through you. Charge your Laz0r by spamming your shoot key to win. Killing another player will earn you a 1-Up.
+You feel a sudden power surge through you. Charge ur Laz0r by spamming your shoot key to win. Killing another player will earn you a 1-Up.
 <br><br>
 
 ## Tips and Tricks
@@ -23,4 +23,4 @@ Don't stand still, it makes you an easy target.
 <br><br>
 
 ## Trivia/References
-None.
+Charging ur Laz0r is a reference to the [Shoop Da Whoop](https://knowyourmeme.com/memes/shoop-da-whoop) meme.
