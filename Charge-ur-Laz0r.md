@@ -16,9 +16,9 @@ Don't stand still, it makes you an easy target.
 
 ## Credits
 **Created by:** Buu342  
-**DBZ Aura and Smoke sprite:** TVnGames
-**Aura Sound Effects:** Dragon Ball Z - Akira Toriyama
-**Laz0r Sound Effect:** The Lazer Collection - Dom Fera
+**DBZ Aura and Smoke sprite:** TVnGames  
+**Aura Sound Effects:** Dragon Ball Z - Akira Toriyama  
+**Laz0r Sound Effect:** The Lazer Collection - Dom Fera  
 **Music:** Let the Powers Reign - Dragon Ball Z Budokai Tenkaichi 2
 <br><br>
 
