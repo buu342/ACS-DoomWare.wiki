@@ -7,7 +7,7 @@
 <br><br>
 
 ## Description
-The ceiling is falling down on you, but luckily there seems to be an umbrella sprite to protect you. Stay under the umbrella to win.
+The ceiling is falling down on you, but luckily there seems to be an umbrella sprite to protect you. Stay under the umbrella to win. This minigame pretty much plays like [Go to the Light](Go-to-the-Light).
 <br><br>
 
 ## Tips and Tricks
