@@ -24,4 +24,4 @@ None.
 <br><br>
 
 ## Trivia/References
-None.
+Daisy is DoomGuy's [pet rabbit](https://doom.fandom.com/wiki/Daisy).
