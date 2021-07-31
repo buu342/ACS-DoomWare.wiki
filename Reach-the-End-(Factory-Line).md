@@ -17,9 +17,9 @@ There is a 1-Up at the finish line.
 
 ## Credits
 **Created by:** Buu342  
-**Most textures:** Skulltag
-**Switch texture:** Star Wars: Shadows Of The Empire - LucasArts
-**Spike tube sprite:** Sonic The Hedgehog (1991) - SEGA
+**Most textures:** Skulltag  
+**Switch texture:** Star Wars: Shadows Of The Empire - LucasArts  
+**Spike tube sprite:** Sonic The Hedgehog (1991) - SEGA  
 **Music:** Nano Tech - Motherload: Goldium Edition
 <br><br>
 
