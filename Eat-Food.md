@@ -7,7 +7,7 @@
 <br><br>
 
 ## Description
-Man you're hungry for some Japanese, but there's a very specific thing you don't want to eat. Do as you're told.
+Man, you're hungry for some Japanese, but there's a very specific thing you don't want to eat. Do as you're told.
 <br><br>
 
 ## Tips and Tricks
