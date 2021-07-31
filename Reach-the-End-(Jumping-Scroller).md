@@ -11,7 +11,7 @@ You feel the need to keep running forward, regardless of what's ahead. Just make
 <br><br>
 
 ## Tips and Tricks
-The jumps are timed to the music. Use that to your advantage. Ping makes this minigame a bit tricky, but you have plenty of time before the first jump to estimate the input delay. Also, in some sections, it's easier to hold your jump button than trying to make each jump individually.
+The jumps are timed to the music. Use that to your advantage. Ping makes this minigame a bit tricky, but you have plenty of time before the first jump to estimate the input delay. Also, in some sections, it's easier to hold your jump button than trying to make each jump individually. Also, successfully completing this minigame earns you the [Future Legend of Rhythm Alien](Achievements-List) achievement.
 <br><br>
 
 ## Credits
