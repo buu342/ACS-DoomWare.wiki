@@ -16,8 +16,8 @@ It's a good idea to jump as last minute as you can, since by then you should hav
 
 ## Credits
 **Created by:** Buu342  
-**Sprites:** Warioware GBA - Nintendo
-**Sounds:** PowerPoint 1999 - Microsoft
+**Sprites:** Warioware GBA - Nintendo  
+**Sounds:** PowerPoint 1999 - Microsoft  
 **Music:** Wario's Microgames - Warioware Smooth Moves
 <br><br>
 
