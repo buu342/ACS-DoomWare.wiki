@@ -17,7 +17,7 @@ None.
 ## Credits
 **Created by:** Buu342  
 **Meteor Image:** I'm not sure I'm afraid. It's a really old image I had lying around my PC...  
-**AVOID sounds and sprite:** Mystical Ninja 2 Starring Goemon - Konami 
+**AVOID sounds and sprite:** Mystical Ninja 2 Starring Goemon - Konami  
 **Meteor Sound Effect:** Impossible Quiz - Splapp-me-do  
 **Music:** Ghost Hideout - RAGE
 <br><br>
