@@ -3,7 +3,7 @@
 ## Information
 **Internal number:** 86  
 **Available in:** MAP01  
-**Version added:** TestBeta 1.9F
+**Version added:** TestBeta 1.95
 <br><br>
 
 ## Description
