@@ -16,8 +16,8 @@ There is a hidden 1-Up behind the laptop. Getting to it is tricky, as there's al
 
 ## Credits
 **Created by:** Buu342  
-Sprites - Skulltag  
-Music - Taurus Demon - Dark Souls
+**Sprites:** Skulltag  
+**Music:** Taurus Demon - Dark Souls
 <br><br>
 
 ## Trivia/References
