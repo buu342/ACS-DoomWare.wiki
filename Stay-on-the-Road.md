@@ -16,7 +16,7 @@ None.
 
 ## Credits
 **Created by:** Buu342  
-**Bus Sprite:** The Simpsons: Road Rage - Radical Entertainment
+**Bus Sprite:** The Simpsons: Road Rage - Radical Entertainment  
 **Bus HUD and Sound:** Desert Bus - Penn & Teller's Smoke and Mirrors
 <br><br>
 
