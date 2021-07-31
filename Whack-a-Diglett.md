@@ -24,4 +24,4 @@ The shiny Diglett (The one with the blue nose) will give you a 1-Up if you hit h
 <br><br>
 
 ## Trivia/References
-None.
+This is a reference to the popular arcade game [Whac-a-Mole](https://en.wikipedia.org/wiki/Whac-A-Mole).
