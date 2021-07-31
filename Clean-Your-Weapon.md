@@ -16,7 +16,7 @@ None.
 
 ## Credits
 **Created by:** Buu342  
-**Sprites and Sounds:** Extreme Weapons Pack - Doggo120
+**Sprites and Sounds:** Extreme Weapons Pack - Doggo120  
 **Music:** Let's Try The Next One - Mystical Ninja 2 Starring Goemon
 <br><br>
 
