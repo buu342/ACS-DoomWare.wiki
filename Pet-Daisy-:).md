@@ -16,10 +16,10 @@ None.
 
 ## Credits
 **Created by:** Buu342  
-**Idea:** Samuel Pearson
-**Daisy Sprites:** Action Doom
-**Hand Sprites:** Not sure... It was either Marty Kirra, wildweasel, Cory Whittle, or Scuba Steve.
-**Widescreen hand sprites:** Scuba Steve (Thanks a lot man!)
+**Idea:** Samuel Pearson  
+**Daisy Sprites:** Action Doom  
+**Hand Sprites:** Not sure... It was either Marty Kirra, wildweasel, Cory Whittle, or Scuba Steve.  
+**Widescreen hand sprites:** Scuba Steve (Thanks a lot man!)  
 **Music:** Moo Moo Farm - Mario Kart 64
 <br><br>
 
