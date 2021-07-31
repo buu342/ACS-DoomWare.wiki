@@ -11,7 +11,7 @@ This minigame plays exactly like [Reach the End (Karts)](Reach-the-End-(Karts)),
 <br><br>
 
 ## Tips and Tricks
-There are some really nasty sudden turns in this track. Use chasecam, and drive slowly when going up slopes as they obscure your vision.
+There are some really nasty sudden turns in this track. Use chasecam, and drive slowly when going up slopes as they obscure your vision. If you manage to be the first to complete a lap, you earn the [Tokyo Drifter Achievement](Achievements-List).
 <br><br>
 
 ## Credits
