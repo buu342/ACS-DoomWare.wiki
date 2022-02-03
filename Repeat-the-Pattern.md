@@ -17,7 +17,7 @@ None.
 ## Credits
 **Created by:** Buu342  
 **Idea:** Ichor  
-**Music Note:** Note Block - Minecraft
+**Music Note:** Note Block - Minecraft  
 **Music:** The Healer Stalks - Doom 2
 <br><br>
 
