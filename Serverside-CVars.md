@@ -13,6 +13,7 @@ DoomWare supports the following serverside console commands for customizing your
 |doomware_bossfight        |**bool** |`true` |Allows the Boss Fight wacky modifier to occur.|
 |doomware_bossfightrespawn |**bool** |`true` |Allows players to respawn after a minigame in a boss fight.|
 |doomware_unsafedb         |**bool** |`false`|Allows database tracking without logging in (Using ingame player names).|
+|doomware_fakerandom       |**bool** |`true` |Makes the random number generation feel fairer by lying to you about how random it actually is|
 
 </br></br>
 
