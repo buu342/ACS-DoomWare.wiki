@@ -251,7 +251,6 @@ The following global variables contain information about the gamemode's state.
 
 | Name                            | Type     | Description |
 |---------------------------------|----------|-------------|
-| game_score[MAXPLAYERS]          | **int**  | A list of each player's score. |
 | game_scoreteams[MAXTEAMS]       | **int**  | A list of each team's score. |
 | game_extrascoreteams[MAXTEAMS+1]| **int**  | A list of each team's extra score (in case a team member disconnected). |
 | game_highscores[MAXPLAYERS]     | **int**  | The global highscore table sorted by winner first. |
