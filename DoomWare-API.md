@@ -133,6 +133,29 @@ The following scripts and functions relate to the initialization of the gamemode
 | 255                            |  Script  | -         | **int** lineid<br />**int** angle | Makes the arena wall with ID `lineid` bounce players in the angle `angle`. |
 </details>
 
+<details><summary><b>Shufflebags</b></summary>
+In order to make the random number generation "feel" more random, DoomWare implemented [shufflebags](https://gamedevelopment.tutsplus.com/tutorials/shuffle-bags-making-random-feel-more-random--gamedev-1249) for minigame and wackymod selection. The following shufflebag functions exist:
+| Name                           | Type     | Arguments | Return  | Description |
+|--------------------------------|----------|-----------|---------|-------------|
+| DoomWare_InitShuffleBags       | Function | -         | -       | Initializes the shufflebags for the first time. |
+| DoomWare_CheckSBag_WackyMod    | Function | -         | -       | Checks if the wackymods shufflebag's limit is reached, and shuffles it if so. |
+| DoomWare_CheckSBag_WackyChance | Function | -         | -       | Checks if the wackymodschance shufflebag's limit is reached, and shuffles it if so. |
+| DoomWare_CheckSBag_Minigames   | Function | -         | -       | Checks if the minigame shufflebag's limit is reached, and shuffles it if so. |
+| DoomWare_CheckSBag_1V1         | Function | -         | -       | Checks if the 1V1 minigame shufflebag's limit is reached, and shuffles it if so. |
+| DoomWare_CheckSBag_1VM         | Function | -         | -       | Checks if the 1VM minigame shufflebag's limit is reached, and shuffles it if so. |
+| DoomWare_Shuffle_WackyMod      | Function | -         | -       | Shuffles the wackymods shufflebag. |
+| DoomWare_Shuffle_Wackychance   | Function | -         | -       | Shuffles the wackymodschance shufflebag. |
+| DoomWare_Shuffle_Minigames     | Function | -         | -       | Shuffles the minigames shufflebag. |
+| DoomWare_Shuffle_1V1           | Function | -         | -       | Shuffles the 1V1 minigames shufflebag. |
+| DoomWare_Shuffle_1VM           | Function | -         | -       | Shuffles the 1VM minigames shufflebag. |
+| DoomWare_SBagNext_WackyMod     | Function | -         | **int** | Get the next value in the Wackymods shufflebag. |
+| DoomWare_SBagNext_WackyChance  | Function | -         | **int** | Get the next value in the Wackymodschance shufflebag. |
+| DoomWare_SBagNext_Minigames    | Function | -         | **int** | Get the next value in the minigames shufflebag. |
+| DoomWare_SBagNext_1V1          | Function | -         | **int** | Get the next value in the 1V1 minigames shufflebag. |
+| DoomWare_SBagNext_1VM          | Function | -         | **int** | Get the next value in the 1VM minigames shufflebag. |
+
+</details>
+
 <details><summary><b>Client Logic</b></summary>
 The following scripts relate to the initialization of the player, as well as the main player gamemode logic.
 
