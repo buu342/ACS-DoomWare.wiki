@@ -135,6 +135,7 @@ The following scripts and functions relate to the initialization of the gamemode
 
 <details><summary><b>Shufflebags</b></summary>
 In order to make the random number generation "feel" more random, DoomWare implemented [shufflebags](https://gamedevelopment.tutsplus.com/tutorials/shuffle-bags-making-random-feel-more-random--gamedev-1249) for minigame and wackymod selection. The following shufflebag functions exist:
+
 | Name                           | Type     | Arguments | Return  | Description |
 |--------------------------------|----------|-----------|---------|-------------|
 | DoomWare_InitShuffleBags       | Function | -         | -       | Initializes the shufflebags for the first time. |
