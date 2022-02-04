@@ -134,7 +134,8 @@ The following scripts and functions relate to the initialization of the gamemode
 </details>
 
 <details><summary><b>Shufflebags</b></summary>
-In order to make the random number generation "feel" more random, DoomWare implemented [shufflebags](https://gamedevelopment.tutsplus.com/tutorials/shuffle-bags-making-random-feel-more-random--gamedev-1249) for minigame and wackymod selection. The following shufflebag functions exist:
+
+In order to make the random number generation "feel" more random, DoomWare implemented [shufflebags](https://gamedevelopment.tutsplus.com/tutorials/shuffle-bags-making-random-feel-more-random--gamedev-1249/) for minigame and wackymod selection. The following shufflebag functions exist:
 
 | Name                           | Type     | Arguments | Return  | Description |
 |--------------------------------|----------|-----------|---------|-------------|
@@ -154,7 +155,6 @@ In order to make the random number generation "feel" more random, DoomWare imple
 | DoomWare_SBagNext_Minigames    | Function | -         | **int** | Get the next value in the minigames shufflebag. |
 | DoomWare_SBagNext_1V1          | Function | -         | **int** | Get the next value in the 1V1 minigames shufflebag. |
 | DoomWare_SBagNext_1VM          | Function | -         | **int** | Get the next value in the 1VM minigames shufflebag. |
-
 </details>
 
 <details><summary><b>Client Logic</b></summary>
