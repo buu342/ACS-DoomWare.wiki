@@ -17,7 +17,7 @@ Make use of the map's verticality and ceilings to bounce grenades around corners
 ## Credits
 **Created by:** Buu342  
 **Weapon Sprites and Code:** Skulltag  
-**Music:** Garage Battle - F.E.A.R.
+**Music:** Interplanetary Spark - Yakuza 0
 <br><br>
 
 ## Trivia/References
