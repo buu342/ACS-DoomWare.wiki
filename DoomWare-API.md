@@ -135,7 +135,7 @@ The following scripts and functions relate to the initialization of the gamemode
 
 <details><summary><b>Shufflebags</b></summary>
 
-In order to make the random number generation "feel" more random, DoomWare implemented [shufflebags](https://gamedevelopment.tutsplus.com/tutorials/shuffle-bags-making-random-feel-more-random--gamedev-1249/) for minigame and wackymod selection. The following shufflebag functions exist:
+In order to make the random number generation "feel" more random, DoomWare implemented [shufflebags](https://gamedevelopment.tutsplus.com/tutorials/shuffle-bags-making-random-feel-more-random--gamedev-1249/) for minigame and wackymod selection (although this might change to weighted distribution in the future). The following shufflebag functions exist:
 
 | Name                           | Type     | Arguments | Return  | Description |
 |--------------------------------|----------|-----------|---------|-------------|
@@ -348,4 +348,27 @@ The following global variables are all arrays with a size of `MAXPLAYERS`, which
 | data_role      | **int** | List of each player's role, typically one of the `ROLE_` macros. |
 | data_achieve   | **int** | Bit field each player's achievements |
 | data_bosskills | **int** | List of each player's boss kills |
+</details>
+
+
+
+<details><summary><b>Shufflebags</b></summary>
+
+The following global variables contain information about the shufflebags.
+
+| Name                       | Type              | Description |
+|----------------------------|-------------------|-------------|
+| sbag_wackymods[]           | **global int 01** | The entire wackymods shufflebag. |
+| sbag_wackymodschance[]     | **global int 02** | The entire wackymodschance shufflebag. |
+| sbag_minigames[]           | **global int 03** | The entire minigames shufflebag. |
+| sbag_1v1[]                 | **global int 04** | The entire 1V1 minigames shufflebag. |
+| sbag_1vm[]                 | **global int 05** | The entire 1VM minigames shufflebag. |
+| sbag_track_wackymods       | **global int 06** | Tracks where we are currently in the wackymods shufflebag. |
+| sbag_track_wackymodschance | **global int 07** | Tracks where we are currently in the wackymodschance shufflebag. |
+| sbag_track_minigames       | **global int 08** | Tracks where we are currently in the minigames shufflebag. |
+| sbag_track_1v1             | **global int 09** | Tracks where we are currently in the 1V1 minigames shufflebag. |
+| sbag_track_1vm             | **global int 10** | Tracks where we are currently in the 1VM minigames shufflebag. |
+| sbag_limit_minigames       | **global int 11** | Checks the last upper limit of the minigames shufflebag. |
+| sbag_limit_1v1             | **global int 12** | Checks the last upper limit of the 1V1 minigames shufflebag. |
+| sbag_limit_1vm             | **global int 13** | Checks the last upper limit of the 1VM minigames shufflebag. |
 </details>
