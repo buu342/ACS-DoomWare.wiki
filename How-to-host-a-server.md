@@ -27,11 +27,13 @@ Other important server settings:
 * Crouching disabled (`SV_NoCrouch true`) to prevent exploits.
 * Disable same level (`SV_SameLevel false`) to allow for the special MAP30 event to happen.
 * Optinally, I'd recommend enabling chasecam (`sv_chasecam true`), as it can be helpful for some minigames.
+* Send full button info (`Compat_ClientsSendFullButtonInfo 1`) to fix some minigames 
 
 My preferred settings are:
 * `dmflags 1610612992`
 * `dmflags2 6291456`
 * `zadmflags 48`
+* `zacompatflags 2`
 <br><br>
 
 ## Databases
