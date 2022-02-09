@@ -16,7 +16,7 @@ You don't have to kill anyone... But doing so gives you points! Hmm... Decisions
 
 ## Credits
 **Created by:** Buu342  
-**Music:** F A T A L   C O N F L I C T - Yakuza 0
+**Music:** F A T A L \ \ C O N F L I C T - Yakuza 0
 <br><br>
 
 ## Trivia/References
