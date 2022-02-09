@@ -9,7 +9,7 @@ DoomWare supports the following serverside console commands for customizing your
 |doomware_fakerandom       |**bool** |`true` |Makes the random number generation feel fairer by lying to you about how random it actually is|
 |doomware_gamestarttime    |**integer**|`5`  |Time to wait (in seconds) before starting a new game. |
 |doomware_wackymods        |**bool**  |`true`|Allows for [wacky modifiers](Wacky-Modifiers-List) to occur at the start of each new game.|
-|doomware_wackymodschance  |**integer** |`3` |The chance for a wacky modifier to occur at the start of a new game. Higher the number, the less chance of occurring. `0` makes it always happen.|
+|doomware_wackymodschance  |**integer** |`4` |The chance for a wacky modifier to occur at the start of a new game. Higher the number, the less chance of occurring. `0` makes it always happen.|
 |doomware_wackymodsmonsters|**bool** |`true` |Are monsters also affected by Wacky Mods?|
 |doomware_bossfight        |**bool** |`true` |Allows the Boss Fight wacky modifier to occur.|
 |doomware_bossfightrespawn |**bool** |`true` |Allows players to respawn after a minigame in a boss fight.|
