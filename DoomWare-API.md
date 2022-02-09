@@ -133,28 +133,19 @@ The following scripts and functions relate to the initialization of the gamemode
 | 255                            |  Script  | -         | **int** lineid<br />**int** angle | Makes the arena wall with ID `lineid` bounce players in the angle `angle`. |
 </details>
 
-<details><summary><b>Shufflebags</b></summary>
+<details><summary><b>Randomization</b></summary>
 
-In order to make the random number generation "feel" more random, DoomWare implemented [shufflebags](https://gamedevelopment.tutsplus.com/tutorials/shuffle-bags-making-random-feel-more-random--gamedev-1249/) for minigame and wackymod selection (although this might change to weighted distribution in the future). The following shufflebag functions exist:
+In order to make the random number generation "feel" more random, DoomWare implemented [weighted random sampling](http://utopia.duth.gr/~pefraimi/research/data/2007EncOfAlg.pdf) for minigame and wackymod selection, as well as [shufflebags](https://gamedevelopment.tutsplus.com/tutorials/shuffle-bags-making-random-feel-more-random--gamedev-1249/) for selecting when wacky rounds occur. The following RNG functions exist:
 
-| Name                           | Type     | Arguments | Return  | Description |
-|--------------------------------|----------|-----------|---------|-------------|
-| DoomWare_InitShuffleBags       | Function | -         | -       | Initializes the shufflebags for the first time. |
-| DoomWare_CheckSBag_WackyMod    | Function | -         | -       | Checks if the wackymods shufflebag's limit is reached, and shuffles it if so. |
-| DoomWare_CheckSBag_WackyChance | Function | -         | -       | Checks if the wackymodschance shufflebag's limit is reached, and shuffles it if so. |
-| DoomWare_CheckSBag_Minigames   | Function | -         | -       | Checks if the minigame shufflebag's limit is reached, and shuffles it if so. |
-| DoomWare_CheckSBag_1V1         | Function | -         | -       | Checks if the 1V1 minigame shufflebag's limit is reached, and shuffles it if so. |
-| DoomWare_CheckSBag_1VM         | Function | -         | -       | Checks if the 1VM minigame shufflebag's limit is reached, and shuffles it if so. |
-| DoomWare_Shuffle_WackyMod      | Function | -         | -       | Shuffles the wackymods shufflebag. |
-| DoomWare_Shuffle_Wackychance   | Function | -         | -       | Shuffles the wackymodschance shufflebag. |
-| DoomWare_Shuffle_Minigames     | Function | -         | -       | Shuffles the minigames shufflebag. |
-| DoomWare_Shuffle_1V1           | Function | -         | -       | Shuffles the 1V1 minigames shufflebag. |
-| DoomWare_Shuffle_1VM           | Function | -         | -       | Shuffles the 1VM minigames shufflebag. |
-| DoomWare_SBagNext_WackyMod     | Function | -         | **int** | Get the next value in the Wackymods shufflebag. |
-| DoomWare_SBagNext_WackyChance  | Function | -         | **int** | Get the next value in the Wackymodschance shufflebag. |
-| DoomWare_SBagNext_Minigames    | Function | -         | **int** | Get the next value in the minigames shufflebag. |
-| DoomWare_SBagNext_1V1          | Function | -         | **int** | Get the next value in the 1V1 minigames shufflebag. |
-| DoomWare_SBagNext_1VM          | Function | -         | **int** | Get the next value in the 1VM minigames shufflebag. |
+| Name                           | Type     | Arguments           | Return  | Description |
+|--------------------------------|----------|---------------------|---------|-------------|
+| DoomWare_InitRNG               | Function | -                   | -       | Initializes all the RNG stuff. |
+| DoomWare_WRng_Minigames        | Function | **int** totalrounds | -       | Fills the round_current array with MAXROUNDS games, using weighted RNG. |
+| DoomWare_WRng_1v1              | Function | -                   | **int** | Returns a randomly (weighted) selected value from the 1v1 minigames. |
+| DoomWare_WRng_1vM              | Function | -                   | **int** | Returns a randomly (weighted) selected value from the 1vM minigames. |
+| DoomWare_WRng_WackyMod         | Function | -                   | **int** | Returns a randomly (weighted) selected value from the WackyMods. |
+| DoomWare_SBagShuffle_NextWacky | Function | -                   | -       | Shuffles the nextwacky shufflebag. |
+| DoomWare_SBagNext_NextWacky    | Function | -                   | **int** | Gets the next value in the nextwacky shufflebag. |
 </details>
 
 <details><summary><b>Client Logic</b></summary>
@@ -271,7 +262,7 @@ This section contains a list of internal global variables used by DoomWare. Modi
 
 <details><summary><b>Gamemode State</b></summary>
 
-The following global variables contain information about the gamemode's state.
+The following global variables contain information about the gamemode's state:
 
 | Name                            | Type     | Description |
 |---------------------------------|----------|-------------|
@@ -291,7 +282,7 @@ The following global variables contain information about the gamemode's state.
 
 <details><summary><b>Round State</b></summary>
 
-The following global variables contain information about the current round's state.
+The following global variables contain information about the current round's state:
 
 | Name                          | Type     | Description |
 |-------------------------------|----------|-------------|
@@ -304,7 +295,7 @@ The following global variables contain information about the current round's sta
 
 <details><summary><b>Minigame State</b></summary>
 
-The following global variables contain information about the current minigame's state.
+The following global variables contain information about the current minigame's state:
 
 | Name                | Type     | Description |
 |---------------------|----------|-------------|
@@ -315,7 +306,7 @@ The following global variables contain information about the current minigame's 
 
 <details><summary><b>Player Specific</b></summary>
 
-These global variables are all arrays with a size of `MAXPLAYERS`, meaning they're specific per player.
+These global variables are all arrays with a size of `MAXPLAYERS`, meaning they're specific per player:
 
 | Name                  | Type     | Description |
 |-----------------------|----------|-------------|
@@ -337,7 +328,7 @@ These global variables are all arrays with a size of `MAXPLAYERS`, meaning they'
 
 <details><summary><b>Database</b></summary>
 
-The following global variables are all arrays with a size of `MAXPLAYERS`, which store player stats.
+The following global variables are all arrays with a size of `MAXPLAYERS`, which store player stats:
 
 | Name           | Type    | Description |
 |----------------|---------|-------------|
@@ -352,23 +343,20 @@ The following global variables are all arrays with a size of `MAXPLAYERS`, which
 
 
 
-<details><summary><b>Shufflebags</b></summary>
+<details><summary><b>Randomization</b></summary>
 
-The following global variables contain information about the shufflebags.
+The following global variables contain information about the weighted random number generation and shufflebags:
 
-| Name                       | Type              | Description |
-|----------------------------|-------------------|-------------|
-| sbag_wackymods[]           | **global int 01** | The entire wackymods shufflebag. |
-| sbag_wackymodschance[]     | **global int 02** | The entire wackymodschance shufflebag. |
-| sbag_minigames[]           | **global int 03** | The entire minigames shufflebag. |
-| sbag_1v1[]                 | **global int 04** | The entire 1V1 minigames shufflebag. |
-| sbag_1vm[]                 | **global int 05** | The entire 1VM minigames shufflebag. |
-| sbag_track_wackymods       | **global int 06** | Tracks where we are currently in the wackymods shufflebag. |
-| sbag_track_wackymodschance | **global int 07** | Tracks where we are currently in the wackymodschance shufflebag. |
-| sbag_track_minigames       | **global int 08** | Tracks where we are currently in the minigames shufflebag. |
-| sbag_track_1v1             | **global int 09** | Tracks where we are currently in the 1V1 minigames shufflebag. |
-| sbag_track_1vm             | **global int 10** | Tracks where we are currently in the 1VM minigames shufflebag. |
-| sbag_limit_minigames       | **global int 11** | Checks the last upper limit of the minigames shufflebag. |
-| sbag_limit_1v1             | **global int 12** | Checks the last upper limit of the 1V1 minigames shufflebag. |
-| sbag_limit_1vm             | **global int 13** | Checks the last upper limit of the 1VM minigames shufflebag. |
+| Name                  | Type              | Description |
+|-----------------------|-------------------|-------------|
+| wrng_minigames[]      | **global int 01** | Minigame weights for Weighted Random Number Generation. |
+| wrng_1v1[]            | **global int 02** | 1v1 minigame weights for Weighted Random Number Generation. |
+| wrng_1vM[]            | **global int 03** | 1vM minigame weights for Weighted Random Number Generation. |
+| wrng_wackymods[]      | **global int 04** | Wackymod weights for Weighted Random Number Generation. |
+| sbag_nextwacky[]      | **global int 05** | Shufflebag with the next wackyround. |
+| lastlimit_minigames   | **global int 06** | Stores the last minigame round limit (in case we change map). |
+| lastlimit_1v1         | **global int 07** | Stores the last 1v1 minigame round limit (in case we change map). |
+| lastlimit_1vM         | **global int 08** | Stores the last 1vM minigame round limit (in case we change map). |
+| lastlimit_wackychance | **global int 09** | Stores the last wackymod chance (in case the CVar changes). |
+| sbagtrack_nextwacky   | **global int 10** | Tracks where we are currently in the nextwacky shufflebag. |
 </details>
