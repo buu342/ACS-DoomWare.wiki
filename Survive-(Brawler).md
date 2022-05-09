@@ -16,7 +16,7 @@ None.
 
 ## Credits
 **Created by:** Buu342  
-**Fist Marine Sprite: Mark Quinn (Boingo the Clown)  
+**Fist Marine Sprite:** Mark Quinn (Boingo the Clown)  
 **Impact Effect Sprites:** Speed Brawl - Double Stallion Games  
 **Sound Effects:** Mr. Shifty - Team Shifty  
 **Music:** Threepenny League Throwdown - Vibe Avenue
