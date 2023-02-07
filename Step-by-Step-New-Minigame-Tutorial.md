@@ -67,6 +67,7 @@ Script "DoomWare_Client_Minigame101" (void)
 
 Script "DoomWare_Server_Minigame101" (void)
 {
+    // This HUDMessage is for logging the minigame in the console.
     HUDMessage(s:"Do something!"; HUDMSG_LOG, MSGID_CONSOLE, CR_BLACK, 2.0, 2.0, 0);
 
     // Set the music
